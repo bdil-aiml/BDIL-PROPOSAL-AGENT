@@ -1,0 +1,78 @@
+[
+  {
+    "test": "tests.test_auth_account_lifecycle::test_desktop_login_and_signup_render",
+    "reason": "tests\\test_auth_account_lifecycle.py:75: in test_desktop_login_and_signup_render\n    assert login.status_code == 200\nE   assert 401 == 200\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_signup_creates_pending_user_only",
+    "reason": "tests\\test_auth_account_lifecycle.py:94: in test_signup_creates_pending_user_only\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_signup_rejects_duplicate_and_mismatch",
+    "reason": "tests\\test_auth_account_lifecycle.py:129: in test_signup_rejects_duplicate_and_mismatch\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_pending_user_cannot_login_or_use_app",
+    "reason": "tests\\test_auth_account_lifecycle.py:168: in test_pending_user_cannot_login_or_use_app\n    response = _login(client, \"pending@example.com\", \"secure-pass-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:65: in _login\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_admin_login_and_approve_then_user_login",
+    "reason": "tests\\test_auth_account_lifecycle.py:194: in test_admin_login_and_approve_then_user_login\n    ok = _login(client, \"admin@example.com\", \"admin-pass-99\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:65: in _login\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_reject_blocks_login",
+    "reason": "tests\\test_auth_account_lifecycle.py:234: in test_reject_blocks_login\n    response = _login(client, \"rejectme@example.com\", \"secure-pass-1\")\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:65: in _login\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_user_cannot_approve_or_promote",
+    "reason": "tests\\test_auth_account_lifecycle.py:249: in test_user_cannot_approve_or_promote\n    _login(client, \"plain@example.com\", \"secure-pass-1\")\ntests\\test_auth_account_lifecycle.py:65: in _login\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_csrf_required_on_signup_and_approve",
+    "reason": "tests\\test_auth_account_lifecycle.py:323: in test_csrf_required_on_signup_and_approve\n    assert bad.status_code == 400\nE   assert 401 == 400\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_htmx_approve_returns_users_workspace_partial",
+    "reason": "tests\\test_auth_account_lifecycle.py:389: in test_htmx_approve_returns_users_workspace_partial\n    _login(client, \"hx-admin@example.com\", \"admin-pass-99\")\ntests\\test_auth_account_lifecycle.py:65: in _login\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_dashboard_shows_real_usage_and_pending_for_admin",
+    "reason": "tests\\test_auth_account_lifecycle.py:415: in test_dashboard_shows_real_usage_and_pending_for_admin\n    _login(client, \"dash-admin@example.com\", \"admin-pass-99\")\ntests\\test_auth_account_lifecycle.py:65: in _login\n    csrf = _extract_csrf(page.content)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests\\test_auth_account_lifecycle.py:41: in _extract_csrf\n    assert match\nE   assert None"
+  },
+  {
+    "test": "tests.test_auth_account_lifecycle::test_auth_pages_show_sign_in_and_sign_up_tabs",
+    "reason": "tests\\test_auth_account_lifecycle.py:424: in test_auth_pages_show_sign_in_and_sign_up_tabs\n    assert login.status_code == 200\nE   assert 401 == 200\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_signup_public_route::test_public_allowlist_includes_auth_surfaces",
+    "reason": "tests\\test_signup_public_route.py:43: in test_public_allowlist_includes_auth_surfaces\n    assert \"/login\" in PUBLIC_EXACT\nE   AssertionError: assert '/login' in frozenset({'/api/health'})"
+  },
+  {
+    "test": "tests.test_signup_public_route::test_anonymous_get_signup_returns_200",
+    "reason": "tests\\test_signup_public_route.py:55: in test_anonymous_get_signup_returns_200\n    assert response.status_code == 200\nE   assert 401 == 200\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_signup_public_route::test_anonymous_post_signup_with_csrf_reaches_handler",
+    "reason": "tests\\test_signup_public_route.py:62: in test_anonymous_post_signup_with_csrf_reaches_handler\n    assert page.status_code == 200\nE   assert 401 == 200\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_signup_public_route::test_anonymous_protected_and_admin_still_gated",
+    "reason": "tests\\test_signup_public_route.py:85: in test_anonymous_protected_and_admin_still_gated\n    assert proposals.status_code == 303\nE   assert 401 == 303\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_signup_public_route::test_login_create_account_and_signup_sign_in_hrefs",
+    "reason": "tests\\test_signup_public_route.py:95: in test_login_create_account_and_signup_sign_in_hrefs\n    assert login.status_code == 200\nE   assert 401 == 200\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_signup_public_route::test_no_signup_login_redirect_loop",
+    "reason": "tests\\test_signup_public_route.py:105: in test_no_signup_login_redirect_loop\n    assert signup.status_code == 200\nE   assert 401 == 200\nE    +  where 401 = <Response [401 Unauthorized]>.status_code"
+  },
+  {
+    "test": "tests.test_recorded_accounting.Correction::test_ui_never_defaults_unknown_cost_to_zero",
+    "reason": "tests\\test_recorded_accounting.py:119: in test_ui_never_defaults_unknown_cost_to_zero\n    s = (ROOT / \"src/proposal_ai_agent/web/templates/human_review_workspace.html\").read_text(\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1027: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1013: in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\HITANSHU\\\\BDIL_PROPOSAL_AGENT\\\\backend\\\\src\\\\proposal_ai_agent\\\\web\\\\templates\\\\human_review_workspace.html'"
+  },
+  {
+    "test": "tests.test_safe_structural_onboarding_e2e::test_structural_onboarding_e2e_upload_to_live_catalog",
+    "reason": "tests\\test_safe_structural_onboarding_e2e.py:343: in test_structural_onboarding_e2e_upload_to_live_catalog\n    _login(user_client, \"user@example.com\", \"pass-user-1\")\ntests\\test_safe_structural_onboarding_e2e.py:245: in _login\n    assert match\nE   assert None"
+  }
+]

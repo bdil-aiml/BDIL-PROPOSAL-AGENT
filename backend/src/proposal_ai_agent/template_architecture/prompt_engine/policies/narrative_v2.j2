@@ -1,0 +1,31 @@
+{# LEGACY_PROMPT_POLICY — not in DEFAULT_POLICIES. Production narrative uses narrative_v3.j2. #}
+SECTION:
+{{ section_display_name }}
+
+WRITING PURPOSE:
+{{ semantic_purpose }}
+
+MANDATORY COVERAGE:
+{% for item in required_coverage -%}
+- {{ item }}
+{% endfor %}
+
+VERIFIED FACTS ONLY:
+{% for fact in verified_facts -%}
+- {{ fact.label }}: {{ fact.value }}
+{% else -%}
+- None supplied
+{% endfor %}
+
+DELIVERY REQUIREMENTS:
+- {{ output_preamble }}
+- Write {{ minimum_paragraphs }} to {{ maximum_paragraphs }} paragraphs and prefer exactly {{ preferred_paragraphs }}.
+- Write close to {{ preferred_words }} words, never fewer than {{ minimum_words }} and never more than {{ maximum_words }}.
+- Before returning, silently check the word and paragraph limits and revise the draft if either limit is violated.
+- Treat schedules, milestones, testing, validation, sign-off, and delivery as planned activities unless a verified fact explicitly states a completed result.
+- Do not convert a planned activity into evidence that requirements were met, performance was verified, acceptance was achieved, risk was reduced, or operational readiness was established.
+- Do not infer components, specifications, dependencies, outcomes, guarantees, contractual criteria, or capabilities that are absent from the verified facts.
+- Discuss required coverage as process relationships grounded in the supplied facts; if a coverage concept has no separately verified detail, do not fabricate detail for it.
+{% for requirement in output_style_requirements -%}
+- {{ requirement }}
+{% endfor %}

@@ -1,0 +1,47 @@
+{
+  "section_types": [],
+  "break_paragraphs": [
+    {
+      "paragraph": 22,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    },
+    {
+      "paragraph": 24,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    },
+    {
+      "paragraph": 30,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    },
+    {
+      "paragraph": 43,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    },
+    {
+      "paragraph": 70,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    },
+    {
+      "paragraph": 123,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    },
+    {
+      "paragraph": 164,
+      "body_text_length": 0,
+      "manual_page_breaks": 1,
+      "page_break_before_present": false
+    }
+  ]
+}

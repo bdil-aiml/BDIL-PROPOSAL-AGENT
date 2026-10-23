@@ -1,0 +1,26 @@
+[
+  {
+    "page": 6,
+    "pdf": "output\\final_completion\\shipping_render\\page6.pdf",
+    "body_text_empty": true,
+    "all_text": "BDIL \u2014 {{ project_name_short }} \n \n \nStrictly Private & Confidential \u00b7 Page 6 of 14 \n \n \n \n",
+    "images": 2,
+    "source_saved": false
+  },
+  {
+    "page": 9,
+    "pdf": "output\\final_completion\\shipping_render\\page9.pdf",
+    "body_text_empty": true,
+    "all_text": "BDIL \u2014 {{ project_name_short }} \n \n \nStrictly Private & Confidential \u00b7 Page 9 of 14 \n \n \n",
+    "images": 1,
+    "source_saved": false
+  },
+  {
+    "page": 13,
+    "pdf": "output\\final_completion\\shipping_render\\page13.pdf",
+    "body_text_empty": true,
+    "all_text": "BDIL \u2014 {{ project_name_short }} \n \n \nStrictly Private & Confidential \u00b7 Page 13 of 14 \n \n \n",
+    "images": 2,
+    "source_saved": false
+  }
+]

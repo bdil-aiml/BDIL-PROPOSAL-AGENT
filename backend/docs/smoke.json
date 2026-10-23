@@ -1,0 +1,119 @@
+{
+  "python": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\.venv\\Scripts\\python.exe",
+  "package_paths": [
+    "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\src\\proposal_ai_agent"
+  ],
+  "app_root": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend",
+  "jobs_root": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\output\\application_jobs",
+  "editable_install": {
+    "dir_info": {
+      "editable": true
+    },
+    "url": "file:///C:/HITANSHU/BDIL_PROPOSAL_AGENT/backend"
+  },
+  "health_status": 200,
+  "removed_login_status": 401,
+  "unauthenticated_proposals_status": 401,
+  "openapi_status": 401,
+  "api_routes": [
+    "/api/admin/templates",
+    "/api/admin/templates/upload",
+    "/api/admin/templates/{template_id}/{version}/mapping",
+    "/api/admin/templates/{template_id}/{version}/mapping/{slot_id}",
+    "/api/admin/templates/{template_id}/{version}/{action}",
+    "/api/admin/users",
+    "/api/admin/users/{user_id}/{action}",
+    "/api/auth/csrf",
+    "/api/auth/login",
+    "/api/auth/logout",
+    "/api/auth/me",
+    "/api/auth/signup",
+    "/api/health",
+    "/api/proposals",
+    "/api/proposals/analyze",
+    "/api/proposals/{job_id}",
+    "/api/proposals/{job_id}/artifact",
+    "/api/proposals/{job_id}/review",
+    "/api/proposals/{job_id}/review/approve-document",
+    "/api/proposals/{job_id}/review/preview",
+    "/api/proposals/{job_id}/review/reject-document",
+    "/api/proposals/{job_id}/review/revisions",
+    "/api/proposals/{job_id}/review/revisions/{revision_id}/rollback",
+    "/api/proposals/{job_id}/review/slots/{slot_id}/approve",
+    "/api/proposals/{job_id}/review/slots/{slot_id}/correct-fact",
+    "/api/proposals/{job_id}/review/slots/{slot_id}/manual-edit",
+    "/api/proposals/{job_id}/review/slots/{slot_id}/rewrite",
+    "/api/templates",
+    "/api/templates/{template_id}/{version}/input-contract",
+    "/api/usage"
+  ],
+  "packages": [
+    {
+      "template": "project_pru",
+      "version": "2.0.10",
+      "status": "DRAFT",
+      "package_hash": "b64ddd01c1075b7df2c32daf0a5405484aa13182371040c05fe8f26397f731c2",
+      "analyzed_tables": 25
+    },
+    {
+      "template": "technical_proposal",
+      "version": "2.0.2",
+      "status": "DRAFT",
+      "package_hash": "be5981c7a151e38cf2adbb0731b03ced18c267ba93ca47e282a6bf602c0d9500",
+      "analyzed_tables": 10
+    },
+    {
+      "template": "shipping_policy_central",
+      "version": "2.0.2",
+      "status": "DRAFT",
+      "package_hash": "74205a62c6b91a5dbe7ec949462422d86f36b7b06dba6a16185b45045ff4ee37",
+      "analyzed_tables": 6
+    },
+    {
+      "template": "shipping_policy_state",
+      "version": "2.0.2",
+      "status": "DRAFT",
+      "package_hash": "2f0fbbe653ec088a0365b86bbb61dab06e6c587cf20d4ee28224b920cd7cb59e",
+      "analyzed_tables": 8
+    }
+  ],
+  "claude_configuration_only": {
+    "model": "claude-sonnet-5",
+    "generation_authorized": false
+  },
+  "paid_provider_calls": 0,
+  "registered_openapi_path_count": 30,
+  "registered_api_operation_count": 30,
+  "endpoints": [
+    "GET /api/health",
+    "GET /api/templates",
+    "GET /api/templates/{template_id}/{version}/input-contract",
+    "POST /api/proposals/analyze",
+    "POST /api/proposals",
+    "GET /api/proposals/{job_id}",
+    "GET /api/proposals/{job_id}/artifact",
+    "GET /api/proposals/{job_id}/review",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/approve",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/rewrite",
+    "POST /api/proposals/{job_id}/review/approve-document",
+    "POST /api/proposals/{job_id}/review/reject-document",
+    "GET /api/proposals/{job_id}/review/preview",
+    "GET /api/proposals/{job_id}/review/revisions",
+    "POST /api/proposals/{job_id}/review/revisions/{revision_id}/rollback",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/manual-edit",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/correct-fact",
+    "GET /api/usage",
+    "GET /api/admin/templates",
+    "GET /api/auth/csrf",
+    "POST /api/auth/login",
+    "POST /api/auth/signup",
+    "GET /api/auth/me",
+    "POST /api/auth/logout",
+    "GET /api/admin/users",
+    "POST /api/admin/users/{user_id}/{action}",
+    "POST /api/admin/templates/upload",
+    "GET /api/admin/templates/{template_id}/{version}/mapping",
+    "PATCH /api/admin/templates/{template_id}/{version}/mapping/{slot_id}",
+    "POST /api/admin/templates/{template_id}/{version}/{action}"
+  ]
+}

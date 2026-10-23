@@ -1,0 +1,12 @@
+{
+  "target": "offline-verification",
+  "paid_calls": 0,
+  "container": "bdil-final-offline-6282fbb7",
+  "container_id": "9b19179a39d032ddfa1780311ec116d0bdcd1c67186094163293599f709404a3",
+  "health_status": 200,
+  "uid": "10001",
+  "unauthenticated_status": 401,
+  "signup_status": 201,
+  "signup_approval_status": "PENDING",
+  "logs": "warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.\nINFO:     172.17.0.1:55318 - \"GET /api/health HTTP/1.1\" 200 OK\nINFO:     172.17.0.1:55322 - \"GET /api/templates HTTP/1.1\" 401 Unauthorized\nINFO:     172.17.0.1:55326 - \"GET /api/auth/csrf HTTP/1.1\" 200 OK\nINFO:     172.17.0.1:55338 - \"POST /api/auth/signup HTTP/1.1\" 201 Created\n"
+}

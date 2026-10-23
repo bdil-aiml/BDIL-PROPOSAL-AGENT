@@ -1,0 +1,117 @@
+{
+  "unchanged_files": 28,
+  "files": [
+    {
+      "path": "template_registry/project_pru/2.0.10/bindings.json",
+      "sha256": "5a41b0c5909822d4c5f653e34ffa2b357367aa7a61889807a223c8f8946c7cb7"
+    },
+    {
+      "path": "template_registry/project_pru/2.0.10/manifest.json",
+      "sha256": "0947d2d077fdba1b50cdacda4b71a26aec98acb738d71d4fa594bdbf1d43eb08"
+    },
+    {
+      "path": "template_registry/project_pru/2.0.10/requirements.json",
+      "sha256": "1a82e5e7f9a364e639b224536f5db04a0c6850491a62cdfbfed3f99048b5982d"
+    },
+    {
+      "path": "template_registry/project_pru/2.0.10/semantic_ir.json",
+      "sha256": "3c4ff6b07d0635ee447a675c86307aadb1961eeb4f31c930b84ba4ca9bcd35f4"
+    },
+    {
+      "path": "template_registry/project_pru/2.0.10/slots.json",
+      "sha256": "26b5c324510177964e1872db7b39f2fa43fe0418c8a6098dfd7237d7c071297d"
+    },
+    {
+      "path": "template_registry/project_pru/2.0.10/structural_ir.json",
+      "sha256": "c872f341d5719ec06203b4fc9885bf9c36600776c802c977116c29fe8a461a89"
+    },
+    {
+      "path": "template_registry/project_pru/2.0.10/template.docx",
+      "sha256": "1880d2438dd0e0c1934935d660712096f255884a9956dd9db06f046d870c6b76"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/bindings.json",
+      "sha256": "90e16c5bb5c3c9a351bb7b6d3f78b7b20891d91223d2620ad05cbae27dd3fd91"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/manifest.json",
+      "sha256": "6521811d8862a46911a8a847bad855cba66b09ec48fd81b58500111f813f4ffb"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/requirements.json",
+      "sha256": "39dc9eae870e14f3e889ee308daa44e78d3686ad73e90db81192faeb5659d0f6"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/semantic_ir.json",
+      "sha256": "c9fbf0747142249ec7112b50c8b8621ae131b5a8df5123aed79bd0281717f2c4"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/slots.json",
+      "sha256": "ca82f1ff4bbf3726d453ba0f77a3cebc198f40143f49121dce7339a8655a8911"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/structural_ir.json",
+      "sha256": "a63ee6eb08164a5fc41f4aa78127e0bfe08976b0e0f98b7792121b3fd77d8530"
+    },
+    {
+      "path": "template_registry/shipping_policy_central/2.0.2/template.docx",
+      "sha256": "884549c09931a03b36da6a2d9e16ed1eb809f7f0bbb5a9c0c4e363f7415c87bd"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/bindings.json",
+      "sha256": "dc6d37d52368544fe0ce826d3c927f9aeec0b4b74ff26a73c93f3f9d194b6857"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/manifest.json",
+      "sha256": "e0b1873e914003436aaed0e50b17a4c0a2aff1ae5a2452234afaef0bc24a6312"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/requirements.json",
+      "sha256": "c54b18cf1c59666994a30dda229af1f99082172d1dfa60a18557aa28678ec768"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/semantic_ir.json",
+      "sha256": "9194e2a6bb6cea0b08c2d8ec689c88137feeb410b988cedd61808993ee4fa356"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/slots.json",
+      "sha256": "2e7c9b115f89be8bed4bb6c3313b95cd16477732fac42cc3c0b3caea5a6e9900"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/structural_ir.json",
+      "sha256": "b438a7d42d40573fd417996caee94fc542fc24f005bdd78976ab2bb69139487b"
+    },
+    {
+      "path": "template_registry/shipping_policy_state/2.0.2/template.docx",
+      "sha256": "9d152cda0fc90c4e043f8a2e69cdfbce9ff5d9838750887b99420d1000ede2e1"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/bindings.json",
+      "sha256": "c141d388710b36b841c2fa99c581bb7cf173b4397b76f455c4071726ca5c0f59"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/manifest.json",
+      "sha256": "c33f0d802cec78f8dc170cbe8b6789afb6c48081cbcc6d208e4772899ed5a1a4"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/requirements.json",
+      "sha256": "0d651b5423d762e6cbb35edb78366ad92ea448cf0a227b0566bc3e9a88f93c4c"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/semantic_ir.json",
+      "sha256": "6cf2c6edb819115d9c36404f8248c90405250a04181ee0a55c464e5315e1c6a0"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/slots.json",
+      "sha256": "28ae7fbcf056f1bbc1a3fbb8b94914be8b044e78eaa489daf43cc233e528b326"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/structural_ir.json",
+      "sha256": "116963654cb0d6d38b8feb693b33e5e8a77753c5012d0f2d7a8b51cca986c359"
+    },
+    {
+      "path": "template_registry/technical_proposal/2.0.2/template.docx",
+      "sha256": "51ef7807113ca427d484e778ddb5e488873767d61d2c2327388dd7e4909da55d"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "job_id": "cbd176f698b64ea78d380db70a3a4699",
+  "logical_candidate_blocks": 19,
+  "captured_first_chunks": 19,
+  "conservative_initial_chunk_total_inr": "80.97415979294957608210620259",
+  "repair_and_additional_chunks_included": false,
+  "inr45_above_target_consent_required": true,
+  "paid_inference_calls_in_this_estimate": 0,
+  "rows": [
+    {
+      "slot": "block_physical_copy_1__c00",
+      "input_tokens_counted": 13808,
+      "output_tokens_upper_bound": 3788,
+      "one_attempt_reserved_inr": "8.829144924587237840249888443"
+    },
+    {
+      "slot": "block_physical_copy_1_2__c00",
+      "input_tokens_counted": 2846,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.85511417759928603302097278"
+    },
+    {
+      "slot": "block_physical_copy_1_3__c00",
+      "input_tokens_counted": 9429,
+      "output_tokens_upper_bound": 2600,
+      "one_attempt_reserved_inr": "6.041732515841142347166443552"
+    },
+    {
+      "slot": "block_packed_executive_summary__c00",
+      "input_tokens_counted": 9156,
+      "output_tokens_upper_bound": 2600,
+      "one_attempt_reserved_inr": "5.938185966979027219991075413"
+    },
+    {
+      "slot": "block_scope_scope_body__c00",
+      "input_tokens_counted": 15468,
+      "output_tokens_upper_bound": 4382,
+      "one_attempt_reserved_inr": "10.02201633913431503792949576"
+    },
+    {
+      "slot": "block_physical_copy_2__c00",
+      "input_tokens_counted": 9427,
+      "output_tokens_upper_bound": 2600,
+      "one_attempt_reserved_inr": "6.040973933065595716198125837"
+    },
+    {
+      "slot": "block_physical_copy_2_2__c00",
+      "input_tokens_counted": 2847,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.855493468987059348505131638"
+    },
+    {
+      "slot": "block_physical_copy_2_3__c00",
+      "input_tokens_counted": 5029,
+      "output_tokens_upper_bound": 1412,
+      "one_attempt_reserved_inr": "3.246354987951807228915662651"
+    },
+    {
+      "slot": "block_physical_copy_2_4__c00",
+      "input_tokens_counted": 7240,
+      "output_tokens_upper_bound": 2006,
+      "one_attempt_reserved_inr": "4.648215957161981258366800536"
+    },
+    {
+      "slot": "block_physical_copy_2_5__c00",
+      "input_tokens_counted": 2832,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.849804098170459616242748773"
+    },
+    {
+      "slot": "block_physical_copy_3__c00",
+      "input_tokens_counted": 9427,
+      "output_tokens_upper_bound": 2600,
+      "one_attempt_reserved_inr": "6.040973933065595716198125837"
+    },
+    {
+      "slot": "block_physical_copy_3_2__c00",
+      "input_tokens_counted": 2846,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.85511417759928603302097278"
+    },
+    {
+      "slot": "block_physical_copy_3_3__c00",
+      "input_tokens_counted": 2852,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.857389925925925925925925926"
+    },
+    {
+      "slot": "block_physical_copy_3_4__c00",
+      "input_tokens_counted": 2830,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.849045515394912985274431058"
+    },
+    {
+      "slot": "block_physical_copy_4__c00",
+      "input_tokens_counted": 9429,
+      "output_tokens_upper_bound": 2600,
+      "one_attempt_reserved_inr": "6.041732515841142347166443552"
+    },
+    {
+      "slot": "block_physical_copy_4_2__c00",
+      "input_tokens_counted": 2848,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.855872760374832663989290495"
+    },
+    {
+      "slot": "block_physical_copy_5__c00",
+      "input_tokens_counted": 7232,
+      "output_tokens_upper_bound": 2006,
+      "one_attempt_reserved_inr": "4.645181626059794734493529674"
+    },
+    {
+      "slot": "block_physical_copy_5_2__c00",
+      "input_tokens_counted": 2845,
+      "output_tokens_upper_bound": 818,
+      "one_attempt_reserved_inr": "1.854734886211512717536813922"
+    },
+    {
+      "slot": "block_physical_copy_6__c00",
+      "input_tokens_counted": 7237,
+      "output_tokens_upper_bound": 2006,
+      "one_attempt_reserved_inr": "4.647078082998661311914323963"
+    }
+  ]
+}

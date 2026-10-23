@@ -1,0 +1,2755 @@
+{
+  "sections": [
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r0 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R0 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r0_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.0.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r0_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r0 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R0 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r0_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.0.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r0_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r10 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R10 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r10_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.10.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r10_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r10 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R10 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r10_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.10.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r10_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r11 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R11 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r11_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.11.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r11_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r11 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R11 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r11_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.11.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r11_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r1 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R1 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r1_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.1.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r1_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r1 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R1 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r1_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.1.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r1_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r2 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R2 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r2_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.2.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r2_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r2 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R2 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r2_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.2.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r2_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r3 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R3 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r3_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.3.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r3_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r3 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R3 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r3_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.3.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r3_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r4 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R4 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r4_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.4.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r4_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r4 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R4 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r4_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.4.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r4_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r5 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R5 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r5_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.5.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r5_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r5 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R5 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r5_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.5.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r5_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r6 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R6 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r6_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.6.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r6_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r6 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R6 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r6_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.6.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r6_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r7 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R7 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r7_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.7.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r7_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r7 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R7 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r7_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.7.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r7_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r8 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R8 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r8_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.8.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r8_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r8 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R8 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r8_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.8.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r8_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r9 c0"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R9 C0",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r9_c0.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.9.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r9_c0"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "comparison r9 c1"
+      ],
+      "depends_on": [],
+      "display_name": "Comparison R9 C1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token comparison_r9_c1.",
+      "required_facts": [
+        "shipping_facts.comparison_matrix.9.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "comparison_r9_c1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "project name"
+      ],
+      "depends_on": [],
+      "display_name": "Project Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token project_name.",
+      "required_facts": [
+        "project_name"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "project_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "project name short"
+      ],
+      "depends_on": [],
+      "display_name": "Project Name Short Header",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token project_name_short.",
+      "required_facts": [
+        "project_name_short"
+      ],
+      "semantic_role": "document_identity",
+      "slot_id": "project_name_short_header"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase1 duration"
+      ],
+      "depends_on": [],
+      "display_name": "Phase1 Duration",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase1_duration.",
+      "required_facts": [
+        "shipping_facts.investment_phases.0.duration"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase1_duration"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase1 investment"
+      ],
+      "depends_on": [],
+      "display_name": "Phase1 Investment",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase1_investment.",
+      "required_facts": [
+        "shipping_facts.investment_phases.0.investment"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase1_investment"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase2 duration"
+      ],
+      "depends_on": [],
+      "display_name": "Phase2 Duration",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase2_duration.",
+      "required_facts": [
+        "shipping_facts.investment_phases.1.duration"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase2_duration"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase2 investment"
+      ],
+      "depends_on": [],
+      "display_name": "Phase2 Investment",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase2_investment.",
+      "required_facts": [
+        "shipping_facts.investment_phases.1.investment"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase2_investment"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase3 duration"
+      ],
+      "depends_on": [],
+      "display_name": "Phase3 Duration",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase3_duration.",
+      "required_facts": [
+        "shipping_facts.investment_phases.2.duration"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase3_duration"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase3 investment"
+      ],
+      "depends_on": [],
+      "display_name": "Phase3 Investment",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase3_investment.",
+      "required_facts": [
+        "shipping_facts.investment_phases.2.investment"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase3_investment"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase4 duration"
+      ],
+      "depends_on": [],
+      "display_name": "Phase4 Duration",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase4_duration.",
+      "required_facts": [
+        "shipping_facts.investment_phases.3.duration"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase4_duration"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase4 investment"
+      ],
+      "depends_on": [],
+      "display_name": "Phase4 Investment",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase4_investment.",
+      "required_facts": [
+        "shipping_facts.investment_phases.3.investment"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase4_investment"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase5 duration"
+      ],
+      "depends_on": [],
+      "display_name": "Phase5 Duration",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase5_duration.",
+      "required_facts": [
+        "shipping_facts.total_elapsed_duration"
+      ],
+      "semantic_role": "milestones",
+      "slot_id": "phase5_duration"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "phase5 investment"
+      ],
+      "depends_on": [],
+      "display_name": "Phase5 Investment",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token phase5_investment.",
+      "required_facts": [],
+      "semantic_role": "milestones",
+      "slot_id": "investment_total"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "A Scope 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token a_scope_1.",
+      "required_facts": [
+        "scope"
+      ],
+      "semantic_role": "scope_body",
+      "slot_id": "a_scope_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "A Scope 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token a_scope_2.",
+      "required_facts": [
+        "scope"
+      ],
+      "semantic_role": "scope_body",
+      "slot_id": "a_scope_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_1.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_2.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_3.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_4.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 5",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_5.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_5"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 6",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_6.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_6"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 7",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_7.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_7"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 8",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_8.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_8"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Aligning With The Hon Ble Defence Minist 9",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_9.",
+      "required_facts": [
+        "defence_application_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "aligning_with_the_hon_ble_defence_minist_9"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Ancillary Ecosystem Units 100 Acres 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token ancillary_ecosystem_units_100_acres_1.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.ancillary"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "ancillary_ecosystem_units_100_acres_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Ancillary Ecosystem Units 100 Acres 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token ancillary_ecosystem_units_100_acres_2.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.ancillary"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "ancillary_ecosystem_units_100_acres_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_1.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_2.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_3.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_4.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 5",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_5.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_5"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 6",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_6.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_6"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 7",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_7.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_7"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "B Funding Plan 8",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token b_funding_plan_8.",
+      "required_facts": [
+        "shipping_facts.metrics.funding_plan"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "b_funding_plan_8"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Conclusion 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token conclusion_1.",
+      "required_facts": [
+        "conclusion_facts"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "conclusion_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Conclusion 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token conclusion_2.",
+      "required_facts": [
+        "conclusion_facts"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "conclusion_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Execution Team Leadership 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token execution_team_leadership_1.",
+      "required_facts": [
+        "team_members"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "execution_team_leadership_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Execution Team Leadership 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token execution_team_leadership_2.",
+      "required_facts": [
+        "team_members"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "execution_team_leadership_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Executive Summary 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token executive_summary_1.",
+      "required_facts": [
+        "proposal_title"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "executive_summary_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Executive Summary 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token executive_summary_2.",
+      "required_facts": [
+        "proposal_title"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "executive_summary_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Executive Summary 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token executive_summary_3.",
+      "required_facts": [
+        "proposal_title"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "executive_summary_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Executive Summary 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token executive_summary_4.",
+      "required_facts": [
+        "proposal_title"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "executive_summary_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_1.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_2.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_3.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_4.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 5",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_5.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_5"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 6",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_6.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_6"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Expected Economic Strategic Impact 7",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_7.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "expected_economic_strategic_impact_7"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_1.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_2.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_3.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_4.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 5",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_5.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_5"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 6",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_6.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_6"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Maritime Amrit Kaal Vision 2047 7",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_7.",
+      "required_facts": [
+        "strategic_value_facts"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "maritime_amrit_kaal_vision_2047_7"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 1"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_1.",
+      "required_facts": [
+        "shipping_facts.metrics.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 2"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 2",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_2.",
+      "required_facts": [
+        "shipping_facts.metrics.2"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_2"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 3"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 3",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_3.",
+      "required_facts": [
+        "shipping_facts.metrics.3"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_3"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 4"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 4",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_4.",
+      "required_facts": [
+        "shipping_facts.metrics.4"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_4"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 5"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 5",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_5.",
+      "required_facts": [
+        "shipping_facts.metrics.5"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_5"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 6"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 6",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_6.",
+      "required_facts": [
+        "shipping_facts.metrics.6"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_6"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "metric value 7"
+      ],
+      "depends_on": [],
+      "display_name": "Metric Value 7",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token metric_value_7.",
+      "required_facts": [
+        "shipping_facts.metrics.7"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "metric_value_7"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Partnership Sought From The Government O 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_1.",
+      "required_facts": [
+        "collaboration_objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "partnership_sought_from_the_government_o_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Partnership Sought From The Government O 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_2.",
+      "required_facts": [
+        "collaboration_objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "partnership_sought_from_the_government_o_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Partnership Sought From The Government O 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_3.",
+      "required_facts": [
+        "collaboration_objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "partnership_sought_from_the_government_o_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Partnership Sought From The Government O 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_4.",
+      "required_facts": [
+        "collaboration_objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "partnership_sought_from_the_government_o_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Partnership Sought From The Government O 5",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_5.",
+      "required_facts": [
+        "collaboration_objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "partnership_sought_from_the_government_o_5"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Partnership Sought From The Government O 6",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_6.",
+      "required_facts": [
+        "collaboration_objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "partnership_sought_from_the_government_o_6"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "preferred locations 1"
+      ],
+      "depends_on": [],
+      "display_name": "Preferred Locations 1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token preferred_locations_1.",
+      "required_facts": [
+        "shipping_facts.proposed_locations.0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "preferred_locations_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Project Vision 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token project_vision_1.",
+      "required_facts": [
+        "purpose"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "project_vision_1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 1"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_1.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_0"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 10"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 10",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_10.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_9"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_10"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 2"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 2",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_2.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_2"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 3"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 3",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_3.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_2"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_3"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 4"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 4",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_4.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_3"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_4"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 5"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 5",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_5.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_4"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_5"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 6"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 6",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_6.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_5"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_6"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 7"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 7",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_7.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_6"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_7"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 8"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 8",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_8.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_7"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_8"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "shipyard facilities equipment 9"
+      ],
+      "depends_on": [],
+      "display_name": "Shipyard Facilities Equipment 9",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_9.",
+      "required_facts": [
+        "shipping_facts.facilities.proposed_8"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "shipyard_facilities_equipment_9"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Site Infrastructure Partnership Ask 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token site_infrastructure_partnership_ask_1.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.partnership"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_infrastructure_partnership_ask_1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 1"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_1.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 2"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 2",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_2.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.2"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_2"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 3"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 3",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_3.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.3"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_3"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 4"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 4",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_4.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.4"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_4"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 5"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 5",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_5.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.5"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_5"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 6"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 6",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_6.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.6"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_6"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "site requirement 7"
+      ],
+      "depends_on": [],
+      "display_name": "Site Requirement 7",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token site_requirement_7.",
+      "required_facts": [
+        "shipping_facts.site_requirement_values.7"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "site_requirement_7"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "stat value 1"
+      ],
+      "depends_on": [],
+      "display_name": "Stat Value 1",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token stat_value_1.",
+      "required_facts": [
+        "shipping_facts.metrics.1"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "stat_value_1"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "stat value 2"
+      ],
+      "depends_on": [],
+      "display_name": "Stat Value 2",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token stat_value_2.",
+      "required_facts": [
+        "shipping_facts.metrics.2"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "stat_value_2"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "stat value 3"
+      ],
+      "depends_on": [],
+      "display_name": "Stat Value 3",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token stat_value_3.",
+      "required_facts": [
+        "shipping_facts.metrics.3"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "stat_value_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Strategic Objectives 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token strategic_objectives_1.",
+      "required_facts": [
+        "objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "strategic_objectives_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Strategic Objectives 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token strategic_objectives_2.",
+      "required_facts": [
+        "objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "strategic_objectives_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Strategic Objectives 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token strategic_objectives_3.",
+      "required_facts": [
+        "objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "strategic_objectives_3"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Strategic Objectives 4",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token strategic_objectives_4.",
+      "required_facts": [
+        "objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "strategic_objectives_4"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Strategic Objectives 5",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token strategic_objectives_5.",
+      "required_facts": [
+        "objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "strategic_objectives_5"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "Strategic Objectives 6",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token strategic_objectives_6.",
+      "required_facts": [
+        "objective"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "strategic_objectives_6"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "The Project A Greenfield Smart Anchor Sh 1",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token the_project_a_greenfield_smart_anchor_sh_1.",
+      "required_facts": [
+        "scope"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "the_project_a_greenfield_smart_anchor_sh_1"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "The Project A Greenfield Smart Anchor Sh 2",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token the_project_a_greenfield_smart_anchor_sh_2.",
+      "required_facts": [
+        "scope"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "the_project_a_greenfield_smart_anchor_sh_2"
+    },
+    {
+      "content_type": "narrative",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [],
+      "depends_on": [],
+      "display_name": "The Project A Greenfield Smart Anchor Sh 3",
+      "expected_output_type": "professional narrative",
+      "purpose": "DRAFT destination for physical token the_project_a_greenfield_smart_anchor_sh_3.",
+      "required_facts": [
+        "scope"
+      ],
+      "semantic_role": "executive_summary",
+      "slot_id": "the_project_a_greenfield_smart_anchor_sh_3"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "recipient channel"
+      ],
+      "depends_on": [],
+      "display_name": "Recipient Channel",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token recipient_channel.",
+      "required_facts": [
+        "recipient_channel"
+      ],
+      "semantic_role": "document_identity",
+      "slot_id": "recipient_channel"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "recipient jurisdiction"
+      ],
+      "depends_on": [],
+      "display_name": "Recipient Jurisdiction",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token recipient_jurisdiction.",
+      "required_facts": [
+        "recipient_jurisdiction"
+      ],
+      "semantic_role": "document_identity",
+      "slot_id": "recipient_jurisdiction"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "recipient name title"
+      ],
+      "depends_on": [],
+      "display_name": "Recipient Name Title",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token recipient_name_title.",
+      "required_facts": [
+        "recipient_name_title"
+      ],
+      "semantic_role": "document_identity",
+      "slot_id": "recipient_name_title"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 10 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 10 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_10_designation.",
+      "required_facts": [
+        "team_members.9.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_10_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 10 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 10 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_10_experience_years.",
+      "required_facts": [
+        "team_members.9.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_10_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 10 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 10 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_10_name.",
+      "required_facts": [
+        "team_members.9.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_10_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 11 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 11 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_11_designation.",
+      "required_facts": [
+        "team_members.10.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_11_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 11 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 11 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_11_experience_years.",
+      "required_facts": [
+        "team_members.10.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_11_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 11 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 11 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_11_name.",
+      "required_facts": [
+        "team_members.10.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_11_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 12 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 12 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_12_designation.",
+      "required_facts": [
+        "team_members.11.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_12_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 12 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 12 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_12_experience_years.",
+      "required_facts": [
+        "team_members.11.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_12_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 12 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 12 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_12_name.",
+      "required_facts": [
+        "team_members.11.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_12_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 13 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 13 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_13_designation.",
+      "required_facts": [
+        "team_members.12.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_13_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 13 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 13 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_13_experience_years.",
+      "required_facts": [
+        "team_members.12.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_13_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 13 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 13 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_13_name.",
+      "required_facts": [
+        "team_members.12.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_13_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 14 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 14 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_14_designation.",
+      "required_facts": [
+        "team_members.13.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_14_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 14 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 14 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_14_experience_years.",
+      "required_facts": [
+        "team_members.13.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_14_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 14 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 14 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_14_name.",
+      "required_facts": [
+        "team_members.13.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_14_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 1 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 1 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_1_designation.",
+      "required_facts": [
+        "team_members.0.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_1_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 1 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 1 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_1_experience_years.",
+      "required_facts": [
+        "team_members.0.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_1_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 1 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 1 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_1_name.",
+      "required_facts": [
+        "team_members.0.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_1_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 2 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 2 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_2_designation.",
+      "required_facts": [
+        "team_members.1.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_2_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 2 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 2 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_2_experience_years.",
+      "required_facts": [
+        "team_members.1.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_2_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 2 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 2 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_2_name.",
+      "required_facts": [
+        "team_members.1.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_2_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 3 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 3 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_3_designation.",
+      "required_facts": [
+        "team_members.2.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_3_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 3 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 3 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_3_experience_years.",
+      "required_facts": [
+        "team_members.2.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_3_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 3 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 3 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_3_name.",
+      "required_facts": [
+        "team_members.2.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_3_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 4 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 4 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_4_designation.",
+      "required_facts": [
+        "team_members.3.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_4_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 4 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 4 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_4_experience_years.",
+      "required_facts": [
+        "team_members.3.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_4_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 4 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 4 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_4_name.",
+      "required_facts": [
+        "team_members.3.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_4_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 5 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 5 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_5_designation.",
+      "required_facts": [
+        "team_members.4.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_5_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 5 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 5 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_5_experience_years.",
+      "required_facts": [
+        "team_members.4.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_5_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 5 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 5 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_5_name.",
+      "required_facts": [
+        "team_members.4.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_5_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 6 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 6 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_6_designation.",
+      "required_facts": [
+        "team_members.5.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_6_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 6 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 6 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_6_experience_years.",
+      "required_facts": [
+        "team_members.5.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_6_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 6 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 6 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_6_name.",
+      "required_facts": [
+        "team_members.5.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_6_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 7 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 7 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_7_designation.",
+      "required_facts": [
+        "team_members.6.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_7_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 7 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 7 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_7_experience_years.",
+      "required_facts": [
+        "team_members.6.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_7_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 7 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 7 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_7_name.",
+      "required_facts": [
+        "team_members.6.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_7_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 8 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 8 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_8_designation.",
+      "required_facts": [
+        "team_members.7.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_8_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 8 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 8 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_8_experience_years.",
+      "required_facts": [
+        "team_members.7.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_8_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 8 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 8 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_8_name.",
+      "required_facts": [
+        "team_members.7.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_8_name"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 9 designation"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 9 Designation",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_9_designation.",
+      "required_facts": [
+        "team_members.8.designation"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_9_designation"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 9 experience years"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 9 Experience Years",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_9_experience_years.",
+      "required_facts": [
+        "team_members.8.experience"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_9_experience_years"
+    },
+    {
+      "content_type": "scalar",
+      "coverage_evidence_paths": {},
+      "coverage_provenance": {},
+      "coverage_requirements": [
+        "team member 9 name"
+      ],
+      "depends_on": [],
+      "display_name": "Team Member 9 Name",
+      "expected_output_type": "plain text value",
+      "purpose": "DRAFT destination for physical token team_member_9_name.",
+      "required_facts": [
+        "team_members.8.name"
+      ],
+      "semantic_role": "strategic_alignment",
+      "slot_id": "team_member_9_name"
+    }
+  ]
+}

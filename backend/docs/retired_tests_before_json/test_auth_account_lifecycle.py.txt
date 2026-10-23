@@ -1,0 +1,432 @@
+"""Auth account lifecycle — signup, approval, promotion, last-admin protection."""
+
+from __future__ import annotations
+
+import re
+from pathlib import Path
+
+import pytest
+from fastapi.testclient import TestClient
+
+from proposal_ai_agent.api.app import create_app
+from proposal_ai_agent.application.auth.passwords import verify_password
+from proposal_ai_agent.application.auth.users import (
+    ApprovalStatus,
+    Role,
+    authenticate_with_status,
+    count_active_admins,
+    create_user,
+    get_user_by_email,
+    get_user_by_id,
+    register_public_signup,
+)
+from proposal_ai_agent.application.config import reset_settings_cache
+from proposal_ai_agent.application.persistence.db import (
+    get_connection,
+    initialize_database,
+    reset_db_state,
+)
+from proposal_ai_agent.application.services import account_admin_service as aas
+from proposal_ai_agent.application.services.exceptions import ApplicationException
+
+_CSRF_RE = re.compile(
+    r'name=["\']csrf_token["\'][^>]*value=["\']([^"\']+)["\']'
+    r'|value=["\']([^"\']+)["\'][^>]*name=["\']csrf_token["\']'
+)
+
+
+def _extract_csrf(html: bytes | str) -> str:
+    text = html.decode() if isinstance(html, bytes) else html
+    match = _CSRF_RE.search(text)
+    assert match
+    return match.group(1) or match.group(2)
+
+
+@pytest.fixture()
+def app_env(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    monkeypatch.setenv("PROPOSAL_APP_DB_PATH", str(tmp_path / "auth_life.db"))
+    monkeypatch.setenv("PROPOSAL_APP_SESSION_SECRET", "test-auth-lifecycle-secret")
+    monkeypatch.setenv("PROPOSAL_APP_COOKIE_SECURE", "false")
+    reset_settings_cache()
+    reset_db_state()
+    initialize_database()
+    yield tmp_path
+    reset_db_state()
+    reset_settings_cache()
+
+
+@pytest.fixture()
+def client(app_env) -> TestClient:
+    return TestClient(create_app())
+
+
+def _login(client: TestClient, email: str, password: str):
+    page = client.get("/login")
+    csrf = _extract_csrf(page.content)
+    return client.post(
+        "/login",
+        data={"email": email, "password": password, "csrf_token": csrf, "next": "/"},
+        follow_redirects=False,
+    )
+
+
+def test_desktop_login_and_signup_render(client: TestClient) -> None:
+    login = client.get("/login")
+    assert login.status_code == 200
+    assert b"auth-frame" in login.content
+    assert b"auth.css" in login.content
+    assert b"auth-tabs" in login.content
+    assert b"Sign Up" in login.content
+    assert b"Sign In" in login.content
+    assert b'max-width:480px;margin:0 auto' not in login.content
+
+    signup = client.get("/signup")
+    assert signup.status_code == 200
+    assert b"auth-frame" in signup.content
+    assert b"auth-tabs" in signup.content
+    assert b"Create account" in signup.content
+    assert b"Full Name" in signup.content
+    assert b"Confirm Password" in signup.content
+
+
+def test_signup_creates_pending_user_only(client: TestClient, app_env) -> None:
+    page = client.get("/signup")
+    csrf = _extract_csrf(page.content)
+    response = client.post(
+        "/signup",
+        data={
+            "name": "Pat Operator",
+            "email": "  Pat@Example.COM ",
+            "password": "secure-pass-1",
+            "password_confirm": "secure-pass-1",
+            "csrf_token": csrf,
+            "role": "ADMIN",  # injection attempt — must be ignored
+        },
+        follow_redirects=False,
+    )
+    assert response.status_code == 303
+    assert "notice=pending" in response.headers["location"]
+
+    user = get_user_by_email("pat@example.com")
+    assert user is not None
+    assert user.email == "Pat@Example.COM".strip() or user.email  # stored cleaned
+    assert user.role is Role.USER
+    assert user.approval_status is ApprovalStatus.PENDING
+    assert user.is_active is False
+    assert user.password_hash
+    assert "secure-pass-1" not in user.password_hash
+    assert verify_password("secure-pass-1", user.password_hash)
+
+
+def test_signup_rejects_duplicate_and_mismatch(client: TestClient, app_env) -> None:
+    register_public_signup(
+        name="One",
+        email="dup@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    page = client.get("/signup")
+    csrf = _extract_csrf(page.content)
+    dup = client.post(
+        "/signup",
+        data={
+            "name": "Two",
+            "email": "dup@example.com",
+            "password": "secure-pass-1",
+            "password_confirm": "secure-pass-1",
+            "csrf_token": csrf,
+        },
+    )
+    assert dup.status_code == 400
+    assert b"already" in dup.content.lower()
+
+    mismatch = client.post(
+        "/signup",
+        data={
+            "name": "Three",
+            "email": "three@example.com",
+            "password": "secure-pass-1",
+            "password_confirm": "different-pass",
+            "csrf_token": _extract_csrf(client.get("/signup").content),
+        },
+    )
+    assert mismatch.status_code == 400
+    assert b"match" in mismatch.content.lower()
+
+
+def test_pending_user_cannot_login_or_use_app(client: TestClient, app_env) -> None:
+    register_public_signup(
+        name="Pending",
+        email="pending@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    outcome = authenticate_with_status("pending@example.com", "secure-pass-1")
+    assert outcome.failure == "pending"
+    assert outcome.user is None
+
+    response = _login(client, "pending@example.com", "secure-pass-1")
+    assert response.status_code == 401
+    assert b"awaiting administrator approval" in response.content
+
+    blocked = client.get("/proposals", follow_redirects=False)
+    assert blocked.status_code == 303
+    assert "/login" in blocked.headers["location"]
+
+
+def test_admin_login_and_approve_then_user_login(client: TestClient, app_env) -> None:
+    admin = create_user(
+        name="Admin",
+        email="admin@example.com",
+        password="admin-pass-99",
+        role=Role.ADMIN,
+    )
+    assert admin.approval_status is ApprovalStatus.APPROVED
+    assert admin.is_active is True
+
+    pending = register_public_signup(
+        name="New User",
+        email="newbie@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+
+    ok = _login(client, "admin@example.com", "admin-pass-99")
+    assert ok.status_code == 303
+
+    page = client.get("/admin/users-usage")
+    assert page.status_code == 200
+    assert b"Pending Requests" in page.content
+    assert b"newbie@example.com" in page.content
+    csrf = _extract_csrf(page.content)
+    approve = client.post(
+        f"/admin/users/{pending.id}/approve",
+        data={"csrf_token": csrf},
+        follow_redirects=False,
+    )
+    assert approve.status_code == 303
+
+    refreshed = get_user_by_id(pending.id)
+    assert refreshed is not None
+    assert refreshed.approval_status is ApprovalStatus.APPROVED
+    assert refreshed.is_active is True
+
+    client.post("/logout", data={"csrf_token": _extract_csrf(client.get("/").content)})
+    user_login = _login(client, "newbie@example.com", "secure-pass-1")
+    assert user_login.status_code == 303
+    dash = client.get("/")
+    assert dash.status_code == 200
+
+
+def test_reject_blocks_login(client: TestClient, app_env) -> None:
+    admin = create_user(
+        name="Admin", email="admin2@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    pending = register_public_signup(
+        name="No",
+        email="rejectme@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    aas.reject_user(actor=admin, target_user_id=pending.id)
+    outcome = authenticate_with_status("rejectme@example.com", "secure-pass-1")
+    assert outcome.failure == "denied"
+    response = _login(client, "rejectme@example.com", "secure-pass-1")
+    assert response.status_code == 401
+    assert b"cannot sign in" in response.content.lower()
+
+
+def test_user_cannot_approve_or_promote(client: TestClient, app_env) -> None:
+    create_user(
+        name="User", email="plain@example.com", password="secure-pass-1", role=Role.USER
+    )
+    other = register_public_signup(
+        name="Other",
+        email="other@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    _login(client, "plain@example.com", "secure-pass-1")
+    page = client.get("/")
+    csrf = _extract_csrf(page.content)
+    assert (
+        client.post(
+            f"/admin/users/{other.id}/approve",
+            data={"csrf_token": csrf},
+            follow_redirects=False,
+        ).status_code
+        == 403
+    )
+    assert (
+        client.post(
+            f"/admin/users/{other.id}/promote",
+            data={"csrf_token": csrf},
+            follow_redirects=False,
+        ).status_code
+        == 403
+    )
+
+
+def test_promote_demote_and_last_admin_protection(app_env) -> None:
+    admin = create_user(
+        name="Admin", email="boss@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    user = create_user(
+        name="Op", email="op@example.com", password="secure-pass-1", role=Role.USER
+    )
+    promoted = aas.promote_to_admin(actor=admin, target_user_id=user.id)
+    assert promoted.role is Role.ADMIN
+
+    # Demote the second admin (safe)
+    demoted = aas.demote_to_user(actor=admin, target_user_id=promoted.id)
+    assert demoted.role is Role.USER
+
+    # Cannot demote the sole remaining admin
+    with pytest.raises(ApplicationException) as caught:
+        aas.demote_to_user(actor=admin, target_user_id=admin.id)
+    assert caught.value.error.code == "LAST_ADMIN_PROTECTED"
+    assert count_active_admins() == 1
+
+    # Promoted admin can authenticate after promotion
+    aas.promote_to_admin(actor=admin, target_user_id=user.id)
+    outcome = authenticate_with_status("op@example.com", "secure-pass-1")
+    assert outcome.ok
+    assert outcome.user is not None
+    assert outcome.user.role is Role.ADMIN
+
+
+def test_promote_requires_approved_active(app_env) -> None:
+    admin = create_user(
+        name="Admin", email="boss2@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    pending = register_public_signup(
+        name="Pend",
+        email="pend2@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    with pytest.raises(ApplicationException):
+        aas.promote_to_admin(actor=admin, target_user_id=pending.id)
+
+
+def test_csrf_required_on_signup_and_approve(client: TestClient, app_env) -> None:
+    bad = client.post(
+        "/signup",
+        data={
+            "name": "X",
+            "email": "x@example.com",
+            "password": "secure-pass-1",
+            "password_confirm": "secure-pass-1",
+            "csrf_token": "not-valid",
+        },
+    )
+    assert bad.status_code == 400
+
+    admin = create_user(
+        name="Admin", email="csrf-admin@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    pending = register_public_signup(
+        name="Y",
+        email="y@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    _login(client, "csrf-admin@example.com", "admin-pass-99")
+    # Missing/invalid CSRF for authenticated mutation should fail closed.
+    response = client.post(
+        f"/admin/users/{pending.id}/approve",
+        data={"csrf_token": "bad"},
+        follow_redirects=False,
+    )
+    assert response.status_code in {303, 403}
+    still = get_user_by_id(pending.id)
+    assert still is not None
+    assert still.approval_status is ApprovalStatus.PENDING
+    assert admin.role is Role.ADMIN
+
+
+def test_approval_column_migration_idempotent(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("PROPOSAL_APP_DB_PATH", str(tmp_path / "migrate.db"))
+    monkeypatch.setenv("PROPOSAL_APP_SESSION_SECRET", "migrate-secret")
+    monkeypatch.setenv("PROPOSAL_APP_COOKIE_SECURE", "false")
+    reset_settings_cache()
+    reset_db_state()
+    initialize_database()
+    initialize_database()
+    cols = {
+        row[1] for row in get_connection().execute("PRAGMA table_info(users)").fetchall()
+    }
+    assert "approval_status" in cols
+
+
+def test_activate_deactivate_and_last_admin_protection(app_env) -> None:
+    admin = create_user(
+        name="Admin", email="act-admin@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    user = create_user(
+        name="Op", email="act-op@example.com", password="secure-pass-1", role=Role.USER
+    )
+    deactivated = aas.deactivate_user(actor=admin, target_user_id=user.id)
+    assert deactivated.is_active is False
+    reactivated = aas.activate_user(actor=admin, target_user_id=user.id)
+    assert reactivated.is_active is True
+
+    with pytest.raises(ApplicationException) as caught:
+        aas.deactivate_user(actor=admin, target_user_id=admin.id)
+    assert caught.value.error.code == "LAST_ADMIN_PROTECTED"
+
+
+def test_htmx_approve_returns_users_workspace_partial(client: TestClient, app_env) -> None:
+    create_user(
+        name="Admin", email="hx-admin@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    pending = register_public_signup(
+        name="Pending",
+        email="hx-pend@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    _login(client, "hx-admin@example.com", "admin-pass-99")
+    page = client.get("/admin/users-usage")
+    csrf = _extract_csrf(page.text)
+    response = client.post(
+        f"/admin/users/{pending.id}/approve",
+        data={"csrf_token": csrf},
+        headers={"HX-Request": "true"},
+    )
+    assert response.status_code == 200
+    assert 'id="users-workspace"' in response.text
+    assert "User approved" in response.text or "data-toast-message" in response.text
+    updated = get_user_by_id(pending.id)
+    assert updated is not None
+    assert updated.approval_status is ApprovalStatus.APPROVED
+
+
+def test_dashboard_shows_real_usage_and_pending_for_admin(client: TestClient, app_env) -> None:
+    create_user(
+        name="Admin", email="dash-admin@example.com", password="admin-pass-99", role=Role.ADMIN
+    )
+    register_public_signup(
+        name="Pending",
+        email="dash-pend@example.com",
+        password="secure-pass-1",
+        password_confirm="secure-pass-1",
+    )
+    _login(client, "dash-admin@example.com", "admin-pass-99")
+    page = client.get("/")
+    assert page.status_code == 200
+    assert "Pending signups" in page.text or "pending" in page.text.lower()
+    assert "Welcome" in page.text
+
+
+def test_auth_pages_show_sign_in_and_sign_up_tabs(client: TestClient, app_env) -> None:
+    login = client.get("/login")
+    assert login.status_code == 200
+    assert "Sign In" in login.text
+    assert "Sign Up" in login.text
+    assert "auth-tabs" in login.text
+    signup = client.get("/signup")
+    assert signup.status_code == 200
+    assert "Sign In" in signup.text
+    assert "Sign Up" in signup.text
+    assert "Full Name" in signup.text or "full name" in signup.text.lower()

@@ -1,0 +1,3303 @@
+{
+  "canonical_decision_hash": "3f626ecabb987485ef2cbcda7d73e74be94e8fc4582606d4029221a0010a113f",
+  "compiler_policy_version": "coverage_provenance_certification_v2_explicit",
+  "coverage_provenance_model": "coverage_provenance + coverage_evidence_paths",
+  "decision_type": "CROSS_TEMPLATE_COVERAGE_PROVENANCE_CORRECTION",
+  "generic_root_cause": "Registration mechanically promoted physical token identifiers into mandatory model-facing factual coverage.",
+  "reviewer": "PENDING_HUMAN_REVIEW",
+  "reviewer_decision": "DRAFT_CORRECTIONS_PENDING_REVIEW",
+  "standing_rule": "Only explicitly EVIDENCE_SEMANTIC requirements supported by the destination own authorized evidence contract may be mandatory factual coverage.",
+  "templates": [
+    {
+      "affected_destinations": [
+        "token_10_1_quantum_secure_communication_synerg_1",
+        "token_10_2_scientific_instrumentation_1",
+        "token_10_2_scientific_instrumentation_2",
+        "token_10_2_scientific_instrumentation_3",
+        "token_10_3_commercialisation_framing_1",
+        "token_10_dual_use_broader_applications_1",
+        "token_11_1_mapping_to_aditi_4_0_problem_statem_1",
+        "token_11_2_timeline_compliance_flagged_as_a_bl_1",
+        "token_11_3_primary_source_gap_also_flagged_1",
+        "token_11_4_export_control_scomet_implications_1",
+        "token_11_4_export_control_scomet_implications_2",
+        "token_1_1_what_quantum_radar_means_technically_1",
+        "token_1_1_what_quantum_radar_means_technically_2",
+        "token_1_1_what_quantum_radar_means_technically_3",
+        "token_1_1_what_quantum_radar_means_technically_4",
+        "token_1_1_what_quantum_radar_means_technically_5",
+        "token_1_2_quantum_radar_vs_classical_radar_the_1",
+        "token_1_2_quantum_radar_vs_classical_radar_the_2",
+        "token_1_3_1_export_control_exposure_of_the_und_1",
+        "token_1_3_2_strategic_autonomy_and_technology_1",
+        "token_1_3_3_alignment_with_india_s_own_quantum_1",
+        "token_1_3_why_sovereign_indigenous_capability_1",
+        "token_1_4_the_specific_operational_gap_1",
+        "token_1_4_the_specific_operational_gap_2",
+        "token_1_4_the_specific_operational_gap_3",
+        "token_1_4_the_specific_operational_gap_4",
+        "token_2_1_global_research_status_comparative_s_1",
+        "token_2_2_1_entangled_pair_generation_1",
+        "token_2_2_2_idler_retention_and_receiver_archi_1",
+        "token_2_2_3_detector_technology_1",
+        "token_2_2_3_detector_technology_2",
+        "token_2_2_3_detector_technology_3",
+        "token_2_2_core_physics_of_the_quantum_illumina_1",
+        "token_2_3_1_entanglement_decoherence_over_prop_1",
+        "token_2_3_2_demonstrated_range_lab_vs_field_a_1",
+        "token_2_3_3_signal_processing_and_hardware_com_1",
+        "token_2_4_honest_technology_readiness_level_tr_1",
+        "token_2_4_honest_technology_readiness_level_tr_2",
+        "token_3_1_system_architecture_1",
+        "token_3_2_choice_of_scheme_justification_1",
+        "token_3_2_choice_of_scheme_justification_2",
+        "token_3_2_choice_of_scheme_justification_3",
+        "token_3_2_choice_of_scheme_justification_4",
+        "token_3_3_frequency_band_and_infrastructure_in_1",
+        "token_3_3_frequency_band_and_infrastructure_in_2",
+        "token_3_4_software_and_signal_processing_1",
+        "token_3_4_software_and_signal_processing_2",
+        "token_3_4_software_and_signal_processing_3",
+        "token_4_1_where_this_proposal_s_scope_ends_1",
+        "token_4_2_metrics_discipline_1",
+        "token_4_development_roadmap_trl_progression_1",
+        "token_5_1_skill_mix_observation_1",
+        "token_5_work_breakdown_structure_1",
+        "token_6_2_schedule_and_cost_risks_1",
+        "token_6_2_schedule_and_cost_risks_2",
+        "token_6_2_schedule_and_cost_risks_3",
+        "token_6_3_fallback_position_hybrid_quantum_cla_1",
+        "token_7_1_specialised_laboratory_equipment_1",
+        "token_7_2_testing_infrastructure_1",
+        "token_7_2_testing_infrastructure_2",
+        "token_7_2_testing_infrastructure_3",
+        "token_7_2_testing_infrastructure_4",
+        "token_7_3_manpower_plan_1",
+        "token_8_1_1_scomet_export_control_handling_for_1",
+        "token_8_2_ip_ownership_structure_and_patent_la_1",
+        "token_8_2_ip_ownership_structure_and_patent_la_2",
+        "token_8_2_ip_ownership_structure_and_patent_la_3",
+        "token_9_2_comparison_against_idex_disc_grant_t_1",
+        "token_9_3_funding_ceiling_tension_flagged_expl_1",
+        "token_9_budget_estimate_1"
+      ],
+      "destination_decisions": [
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "10 1 quantum secure communication synerg 1",
+          "current_classification_correct": "NO",
+          "destination": "token_10_1_quantum_secure_communication_synerg_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.10_1_quantum_secure_communication_synerg"
+            ],
+            "binding_token_id": "10_1_quantum_secure_communication_synerg_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "10 2 scientific instrumentation 1",
+          "current_classification_correct": "NO",
+          "destination": "token_10_2_scientific_instrumentation_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.10_2_scientific_instrumentation"
+            ],
+            "binding_token_id": "10_2_scientific_instrumentation_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "10 2 scientific instrumentation 2",
+          "current_classification_correct": "NO",
+          "destination": "token_10_2_scientific_instrumentation_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.10_2_scientific_instrumentation"
+            ],
+            "binding_token_id": "10_2_scientific_instrumentation_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "10 2 scientific instrumentation 3",
+          "current_classification_correct": "NO",
+          "destination": "token_10_2_scientific_instrumentation_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.10_2_scientific_instrumentation"
+            ],
+            "binding_token_id": "10_2_scientific_instrumentation_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "10 3 commercialisation framing 1",
+          "current_classification_correct": "NO",
+          "destination": "token_10_3_commercialisation_framing_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.10_3_commercialisation_framing"
+            ],
+            "binding_token_id": "10_3_commercialisation_framing_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "10 dual use broader applications 1",
+          "current_classification_correct": "NO",
+          "destination": "token_10_dual_use_broader_applications_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.10_dual_use_broader_applications"
+            ],
+            "binding_token_id": "10_dual_use_broader_applications_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "11 1 mapping to aditi 4 0 problem statem 1",
+          "current_classification_correct": "NO",
+          "destination": "token_11_1_mapping_to_aditi_4_0_problem_statem_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.11_1_mapping_to_aditi_4_0_problem_statem"
+            ],
+            "binding_token_id": "11_1_mapping_to_aditi_4_0_problem_statem_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "11 2 timeline compliance flagged as a bl 1",
+          "current_classification_correct": "NO",
+          "destination": "token_11_2_timeline_compliance_flagged_as_a_bl_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.11_2_timeline_compliance_flagged_as_a_bl"
+            ],
+            "binding_token_id": "11_2_timeline_compliance_flagged_as_a_bl_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "11 3 primary source gap also flagged 1",
+          "current_classification_correct": "NO",
+          "destination": "token_11_3_primary_source_gap_also_flagged_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.11_3_primary_source_gap_also_flagged"
+            ],
+            "binding_token_id": "11_3_primary_source_gap_also_flagged_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "11 4 export control scomet implications 1",
+          "current_classification_correct": "NO",
+          "destination": "token_11_4_export_control_scomet_implications_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.11_4_export_control_scomet_implications"
+            ],
+            "binding_token_id": "11_4_export_control_scomet_implications_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "11 4 export control scomet implications 2",
+          "current_classification_correct": "NO",
+          "destination": "token_11_4_export_control_scomet_implications_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.11_4_export_control_scomet_implications"
+            ],
+            "binding_token_id": "11_4_export_control_scomet_implications_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 1 what quantum radar means technically 1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_1_what_quantum_radar_means_technically_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_1_what_quantum_radar_means_technically"
+            ],
+            "binding_token_id": "1_1_what_quantum_radar_means_technically_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 1 what quantum radar means technically 2",
+          "current_classification_correct": "NO",
+          "destination": "token_1_1_what_quantum_radar_means_technically_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_1_what_quantum_radar_means_technically"
+            ],
+            "binding_token_id": "1_1_what_quantum_radar_means_technically_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 1 what quantum radar means technically 3",
+          "current_classification_correct": "NO",
+          "destination": "token_1_1_what_quantum_radar_means_technically_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_1_what_quantum_radar_means_technically"
+            ],
+            "binding_token_id": "1_1_what_quantum_radar_means_technically_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 1 what quantum radar means technically 4",
+          "current_classification_correct": "NO",
+          "destination": "token_1_1_what_quantum_radar_means_technically_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_1_what_quantum_radar_means_technically"
+            ],
+            "binding_token_id": "1_1_what_quantum_radar_means_technically_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 1 what quantum radar means technically 5",
+          "current_classification_correct": "NO",
+          "destination": "token_1_1_what_quantum_radar_means_technically_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_1_what_quantum_radar_means_technically"
+            ],
+            "binding_token_id": "1_1_what_quantum_radar_means_technically_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 2 quantum radar vs classical radar the 1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_2_quantum_radar_vs_classical_radar_the_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_2_quantum_radar_vs_classical_radar_the"
+            ],
+            "binding_token_id": "1_2_quantum_radar_vs_classical_radar_the_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 2 quantum radar vs classical radar the 2",
+          "current_classification_correct": "NO",
+          "destination": "token_1_2_quantum_radar_vs_classical_radar_the_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_2_quantum_radar_vs_classical_radar_the"
+            ],
+            "binding_token_id": "1_2_quantum_radar_vs_classical_radar_the_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 3 1 export control exposure of the und 1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_3_1_export_control_exposure_of_the_und_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_3_1_export_control_exposure_of_the_und"
+            ],
+            "binding_token_id": "1_3_1_export_control_exposure_of_the_und_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 3 2 strategic autonomy and technology  1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_3_2_strategic_autonomy_and_technology_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_3_2_strategic_autonomy_and_technology_"
+            ],
+            "binding_token_id": "1_3_2_strategic_autonomy_and_technology__1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 3 3 alignment with india s own quantum 1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_3_3_alignment_with_india_s_own_quantum_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_3_3_alignment_with_india_s_own_quantum"
+            ],
+            "binding_token_id": "1_3_3_alignment_with_india_s_own_quantum_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 3 why sovereign indigenous capability  1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_3_why_sovereign_indigenous_capability_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_3_why_sovereign_indigenous_capability_"
+            ],
+            "binding_token_id": "1_3_why_sovereign_indigenous_capability__1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 4 the specific operational gap 1",
+          "current_classification_correct": "NO",
+          "destination": "token_1_4_the_specific_operational_gap_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_4_the_specific_operational_gap"
+            ],
+            "binding_token_id": "1_4_the_specific_operational_gap_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 4 the specific operational gap 2",
+          "current_classification_correct": "NO",
+          "destination": "token_1_4_the_specific_operational_gap_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_4_the_specific_operational_gap"
+            ],
+            "binding_token_id": "1_4_the_specific_operational_gap_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 4 the specific operational gap 3",
+          "current_classification_correct": "NO",
+          "destination": "token_1_4_the_specific_operational_gap_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_4_the_specific_operational_gap"
+            ],
+            "binding_token_id": "1_4_the_specific_operational_gap_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "1 4 the specific operational gap 4",
+          "current_classification_correct": "NO",
+          "destination": "token_1_4_the_specific_operational_gap_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.1_4_the_specific_operational_gap"
+            ],
+            "binding_token_id": "1_4_the_specific_operational_gap_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 1 global research status comparative s 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_1_global_research_status_comparative_s_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_1_global_research_status_comparative_s"
+            ],
+            "binding_token_id": "2_1_global_research_status_comparative_s_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 2 1 entangled pair generation 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_2_1_entangled_pair_generation_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_2_1_entangled_pair_generation"
+            ],
+            "binding_token_id": "2_2_1_entangled_pair_generation_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 2 2 idler retention and receiver archi 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_2_2_idler_retention_and_receiver_archi_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_2_2_idler_retention_and_receiver_archi"
+            ],
+            "binding_token_id": "2_2_2_idler_retention_and_receiver_archi_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 2 3 detector technology 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_2_3_detector_technology_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_2_3_detector_technology"
+            ],
+            "binding_token_id": "2_2_3_detector_technology_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 2 3 detector technology 2",
+          "current_classification_correct": "NO",
+          "destination": "token_2_2_3_detector_technology_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_2_3_detector_technology"
+            ],
+            "binding_token_id": "2_2_3_detector_technology_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 2 3 detector technology 3",
+          "current_classification_correct": "NO",
+          "destination": "token_2_2_3_detector_technology_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_2_3_detector_technology"
+            ],
+            "binding_token_id": "2_2_3_detector_technology_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 2 core physics of the quantum illumina 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_2_core_physics_of_the_quantum_illumina_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_2_core_physics_of_the_quantum_illumina"
+            ],
+            "binding_token_id": "2_2_core_physics_of_the_quantum_illumina_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 3 1 entanglement decoherence over prop 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_3_1_entanglement_decoherence_over_prop_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_3_1_entanglement_decoherence_over_prop"
+            ],
+            "binding_token_id": "2_3_1_entanglement_decoherence_over_prop_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 3 2 demonstrated range lab vs field a  1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_3_2_demonstrated_range_lab_vs_field_a_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_3_2_demonstrated_range_lab_vs_field_a_"
+            ],
+            "binding_token_id": "2_3_2_demonstrated_range_lab_vs_field_a__1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 3 3 signal processing and hardware com 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_3_3_signal_processing_and_hardware_com_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_3_3_signal_processing_and_hardware_com"
+            ],
+            "binding_token_id": "2_3_3_signal_processing_and_hardware_com_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 4 honest technology readiness level tr 1",
+          "current_classification_correct": "NO",
+          "destination": "token_2_4_honest_technology_readiness_level_tr_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_4_honest_technology_readiness_level_tr"
+            ],
+            "binding_token_id": "2_4_honest_technology_readiness_level_tr_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "2 4 honest technology readiness level tr 2",
+          "current_classification_correct": "NO",
+          "destination": "token_2_4_honest_technology_readiness_level_tr_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.2_4_honest_technology_readiness_level_tr"
+            ],
+            "binding_token_id": "2_4_honest_technology_readiness_level_tr_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 1 system architecture 1",
+          "current_classification_correct": "NO",
+          "destination": "token_3_1_system_architecture_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_1_system_architecture"
+            ],
+            "binding_token_id": "3_1_system_architecture_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 2 choice of scheme justification 1",
+          "current_classification_correct": "NO",
+          "destination": "token_3_2_choice_of_scheme_justification_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_2_choice_of_scheme_justification"
+            ],
+            "binding_token_id": "3_2_choice_of_scheme_justification_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 2 choice of scheme justification 2",
+          "current_classification_correct": "NO",
+          "destination": "token_3_2_choice_of_scheme_justification_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_2_choice_of_scheme_justification"
+            ],
+            "binding_token_id": "3_2_choice_of_scheme_justification_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 2 choice of scheme justification 3",
+          "current_classification_correct": "NO",
+          "destination": "token_3_2_choice_of_scheme_justification_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_2_choice_of_scheme_justification"
+            ],
+            "binding_token_id": "3_2_choice_of_scheme_justification_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 2 choice of scheme justification 4",
+          "current_classification_correct": "NO",
+          "destination": "token_3_2_choice_of_scheme_justification_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_2_choice_of_scheme_justification"
+            ],
+            "binding_token_id": "3_2_choice_of_scheme_justification_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 3 frequency band and infrastructure in 1",
+          "current_classification_correct": "NO",
+          "destination": "token_3_3_frequency_band_and_infrastructure_in_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_3_frequency_band_and_infrastructure_in"
+            ],
+            "binding_token_id": "3_3_frequency_band_and_infrastructure_in_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 3 frequency band and infrastructure in 2",
+          "current_classification_correct": "NO",
+          "destination": "token_3_3_frequency_band_and_infrastructure_in_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_3_frequency_band_and_infrastructure_in"
+            ],
+            "binding_token_id": "3_3_frequency_band_and_infrastructure_in_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 4 software and signal processing 1",
+          "current_classification_correct": "NO",
+          "destination": "token_3_4_software_and_signal_processing_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_4_software_and_signal_processing"
+            ],
+            "binding_token_id": "3_4_software_and_signal_processing_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 4 software and signal processing 2",
+          "current_classification_correct": "NO",
+          "destination": "token_3_4_software_and_signal_processing_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_4_software_and_signal_processing"
+            ],
+            "binding_token_id": "3_4_software_and_signal_processing_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "3 4 software and signal processing 3",
+          "current_classification_correct": "NO",
+          "destination": "token_3_4_software_and_signal_processing_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.3_4_software_and_signal_processing"
+            ],
+            "binding_token_id": "3_4_software_and_signal_processing_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "4 1 where this proposal s scope ends 1",
+          "current_classification_correct": "NO",
+          "destination": "token_4_1_where_this_proposal_s_scope_ends_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.4_1_where_this_proposal_s_scope_ends"
+            ],
+            "binding_token_id": "4_1_where_this_proposal_s_scope_ends_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "4 2 metrics discipline 1",
+          "current_classification_correct": "NO",
+          "destination": "token_4_2_metrics_discipline_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.4_2_metrics_discipline"
+            ],
+            "binding_token_id": "4_2_metrics_discipline_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "4 development roadmap trl progression 1",
+          "current_classification_correct": "NO",
+          "destination": "token_4_development_roadmap_trl_progression_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.4_development_roadmap_trl_progression"
+            ],
+            "binding_token_id": "4_development_roadmap_trl_progression_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "5 1 skill mix observation 1",
+          "current_classification_correct": "NO",
+          "destination": "token_5_1_skill_mix_observation_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.5_1_skill_mix_observation"
+            ],
+            "binding_token_id": "5_1_skill_mix_observation_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "5 work breakdown structure 1",
+          "current_classification_correct": "NO",
+          "destination": "token_5_work_breakdown_structure_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.5_work_breakdown_structure"
+            ],
+            "binding_token_id": "5_work_breakdown_structure_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "6 2 schedule and cost risks 1",
+          "current_classification_correct": "NO",
+          "destination": "token_6_2_schedule_and_cost_risks_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.6_2_schedule_and_cost_risks"
+            ],
+            "binding_token_id": "6_2_schedule_and_cost_risks_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "6 2 schedule and cost risks 2",
+          "current_classification_correct": "NO",
+          "destination": "token_6_2_schedule_and_cost_risks_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.6_2_schedule_and_cost_risks"
+            ],
+            "binding_token_id": "6_2_schedule_and_cost_risks_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "6 2 schedule and cost risks 3",
+          "current_classification_correct": "NO",
+          "destination": "token_6_2_schedule_and_cost_risks_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.6_2_schedule_and_cost_risks"
+            ],
+            "binding_token_id": "6_2_schedule_and_cost_risks_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "6 3 fallback position hybrid quantum cla 1",
+          "current_classification_correct": "NO",
+          "destination": "token_6_3_fallback_position_hybrid_quantum_cla_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.6_3_fallback_position_hybrid_quantum_cla"
+            ],
+            "binding_token_id": "6_3_fallback_position_hybrid_quantum_cla_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "7 1 specialised laboratory equipment 1",
+          "current_classification_correct": "NO",
+          "destination": "token_7_1_specialised_laboratory_equipment_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.7_1_specialised_laboratory_equipment"
+            ],
+            "binding_token_id": "7_1_specialised_laboratory_equipment_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "7 2 testing infrastructure 1",
+          "current_classification_correct": "NO",
+          "destination": "token_7_2_testing_infrastructure_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.7_2_testing_infrastructure"
+            ],
+            "binding_token_id": "7_2_testing_infrastructure_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "7 2 testing infrastructure 2",
+          "current_classification_correct": "NO",
+          "destination": "token_7_2_testing_infrastructure_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.7_2_testing_infrastructure"
+            ],
+            "binding_token_id": "7_2_testing_infrastructure_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "7 2 testing infrastructure 3",
+          "current_classification_correct": "NO",
+          "destination": "token_7_2_testing_infrastructure_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.7_2_testing_infrastructure"
+            ],
+            "binding_token_id": "7_2_testing_infrastructure_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "7 2 testing infrastructure 4",
+          "current_classification_correct": "NO",
+          "destination": "token_7_2_testing_infrastructure_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.7_2_testing_infrastructure"
+            ],
+            "binding_token_id": "7_2_testing_infrastructure_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "7 3 manpower plan 1",
+          "current_classification_correct": "NO",
+          "destination": "token_7_3_manpower_plan_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.7_3_manpower_plan"
+            ],
+            "binding_token_id": "7_3_manpower_plan_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "8 1 1 scomet export control handling for 1",
+          "current_classification_correct": "NO",
+          "destination": "token_8_1_1_scomet_export_control_handling_for_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.8_1_1_scomet_export_control_handling_for"
+            ],
+            "binding_token_id": "8_1_1_scomet_export_control_handling_for_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "8 2 ip ownership structure and patent la 1",
+          "current_classification_correct": "NO",
+          "destination": "token_8_2_ip_ownership_structure_and_patent_la_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.8_2_ip_ownership_structure_and_patent_la"
+            ],
+            "binding_token_id": "8_2_ip_ownership_structure_and_patent_la_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "8 2 ip ownership structure and patent la 2",
+          "current_classification_correct": "NO",
+          "destination": "token_8_2_ip_ownership_structure_and_patent_la_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.8_2_ip_ownership_structure_and_patent_la"
+            ],
+            "binding_token_id": "8_2_ip_ownership_structure_and_patent_la_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "8 2 ip ownership structure and patent la 3",
+          "current_classification_correct": "NO",
+          "destination": "token_8_2_ip_ownership_structure_and_patent_la_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.8_2_ip_ownership_structure_and_patent_la"
+            ],
+            "binding_token_id": "8_2_ip_ownership_structure_and_patent_la_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "9 2 comparison against idex disc grant t 1",
+          "current_classification_correct": "NO",
+          "destination": "token_9_2_comparison_against_idex_disc_grant_t_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.9_2_comparison_against_idex_disc_grant_t"
+            ],
+            "binding_token_id": "9_2_comparison_against_idex_disc_grant_t_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "9 3 funding ceiling tension flagged expl 1",
+          "current_classification_correct": "NO",
+          "destination": "token_9_3_funding_ceiling_tension_flagged_expl_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.9_3_funding_ceiling_tension_flagged_expl"
+            ],
+            "binding_token_id": "9_3_funding_ceiling_tension_flagged_expl_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "9 budget estimate 1",
+          "current_classification_correct": "NO",
+          "destination": "token_9_budget_estimate_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "technical_submission.outline_evidence.9_budget_estimate"
+            ],
+            "binding_token_id": "9_budget_estimate_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        }
+      ],
+      "new_package_version": "2.0.1",
+      "old_package_hash": "18cd2e4d7bdc9bc7e8ee4606257ebbb38b82a2f0697f19f53b223bc4a4f8073e",
+      "old_package_version": "2.0.0",
+      "source_template_sha256": "f758083d6532b0ea6ffc39cb556cf20f31566b469c91fb31b19685105236fe99",
+      "template_id": "technical_proposal"
+    },
+    {
+      "affected_destinations": [
+        "a_scope_1",
+        "a_scope_2",
+        "aligning_with_the_hon_ble_defence_minist_1",
+        "aligning_with_the_hon_ble_defence_minist_2",
+        "aligning_with_the_hon_ble_defence_minist_3",
+        "aligning_with_the_hon_ble_defence_minist_4",
+        "aligning_with_the_hon_ble_defence_minist_5",
+        "aligning_with_the_hon_ble_defence_minist_6",
+        "aligning_with_the_hon_ble_defence_minist_7",
+        "aligning_with_the_hon_ble_defence_minist_8",
+        "aligning_with_the_hon_ble_defence_minist_9",
+        "ancillary_ecosystem_units_100_acres_1",
+        "ancillary_ecosystem_units_100_acres_2",
+        "b_funding_plan_1",
+        "b_funding_plan_2",
+        "b_funding_plan_3",
+        "b_funding_plan_4",
+        "b_funding_plan_5",
+        "b_funding_plan_6",
+        "b_funding_plan_7",
+        "b_funding_plan_8",
+        "conclusion_1",
+        "conclusion_2",
+        "execution_team_leadership_1",
+        "execution_team_leadership_2",
+        "executive_summary_1",
+        "executive_summary_2",
+        "executive_summary_3",
+        "executive_summary_4",
+        "expected_economic_strategic_impact_1",
+        "expected_economic_strategic_impact_2",
+        "expected_economic_strategic_impact_3",
+        "expected_economic_strategic_impact_4",
+        "expected_economic_strategic_impact_5",
+        "expected_economic_strategic_impact_6",
+        "expected_economic_strategic_impact_7",
+        "maritime_amrit_kaal_vision_2047_1",
+        "maritime_amrit_kaal_vision_2047_2",
+        "maritime_amrit_kaal_vision_2047_3",
+        "maritime_amrit_kaal_vision_2047_4",
+        "maritime_amrit_kaal_vision_2047_5",
+        "maritime_amrit_kaal_vision_2047_6",
+        "maritime_amrit_kaal_vision_2047_7",
+        "partnership_sought_from_the_government_o_1",
+        "partnership_sought_from_the_government_o_2",
+        "partnership_sought_from_the_government_o_3",
+        "partnership_sought_from_the_government_o_4",
+        "partnership_sought_from_the_government_o_5",
+        "partnership_sought_from_the_government_o_6",
+        "project_vision_1",
+        "site_infrastructure_partnership_ask_1",
+        "strategic_objectives_1",
+        "strategic_objectives_2",
+        "strategic_objectives_3",
+        "strategic_objectives_4",
+        "strategic_objectives_5",
+        "strategic_objectives_6",
+        "the_project_a_greenfield_smart_anchor_sh_1",
+        "the_project_a_greenfield_smart_anchor_sh_2",
+        "the_project_a_greenfield_smart_anchor_sh_3"
+      ],
+      "destination_decisions": [
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "a scope 1",
+          "current_classification_correct": "NO",
+          "destination": "a_scope_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "a_scope_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "a scope 2",
+          "current_classification_correct": "NO",
+          "destination": "a_scope_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "a_scope_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 1",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 2",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 3",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 4",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 5",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 6",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 7",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 8",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_8",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_8",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "aligning with the hon ble defence minist 9",
+          "current_classification_correct": "NO",
+          "destination": "aligning_with_the_hon_ble_defence_minist_9",
+          "evidence": {
+            "authorized_fact_paths": [
+              "defence_application_facts"
+            ],
+            "binding_token_id": "aligning_with_the_hon_ble_defence_minist_9",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "ancillary ecosystem units 100 acres 1",
+          "current_classification_correct": "NO",
+          "destination": "ancillary_ecosystem_units_100_acres_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.site_requirement_values.ancillary"
+            ],
+            "binding_token_id": "ancillary_ecosystem_units_100_acres_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "ancillary ecosystem units 100 acres 2",
+          "current_classification_correct": "NO",
+          "destination": "ancillary_ecosystem_units_100_acres_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.site_requirement_values.ancillary"
+            ],
+            "binding_token_id": "ancillary_ecosystem_units_100_acres_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 1",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 2",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 3",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 4",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 5",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 6",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 7",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 8",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_8",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_8",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "conclusion 1",
+          "current_classification_correct": "NO",
+          "destination": "conclusion_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "conclusion_facts"
+            ],
+            "binding_token_id": "conclusion_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "conclusion 2",
+          "current_classification_correct": "NO",
+          "destination": "conclusion_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "conclusion_facts"
+            ],
+            "binding_token_id": "conclusion_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "execution team leadership 1",
+          "current_classification_correct": "NO",
+          "destination": "execution_team_leadership_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "team_members"
+            ],
+            "binding_token_id": "execution_team_leadership_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "execution team leadership 2",
+          "current_classification_correct": "NO",
+          "destination": "execution_team_leadership_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "team_members"
+            ],
+            "binding_token_id": "execution_team_leadership_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 1",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 2",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 3",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 4",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 1",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 2",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 3",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 4",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 5",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 6",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 7",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 1",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 2",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 3",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 4",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 5",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 6",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 7",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 1",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 2",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 3",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 4",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 5",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 6",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "project vision 1",
+          "current_classification_correct": "NO",
+          "destination": "project_vision_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "purpose"
+            ],
+            "binding_token_id": "project_vision_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "site infrastructure partnership ask 1",
+          "current_classification_correct": "NO",
+          "destination": "site_infrastructure_partnership_ask_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.site_requirement_values.partnership"
+            ],
+            "binding_token_id": "site_infrastructure_partnership_ask_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 1",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 2",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 3",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 4",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 5",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 6",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "the project a greenfield smart anchor sh 1",
+          "current_classification_correct": "NO",
+          "destination": "the_project_a_greenfield_smart_anchor_sh_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "the_project_a_greenfield_smart_anchor_sh_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "the project a greenfield smart anchor sh 2",
+          "current_classification_correct": "NO",
+          "destination": "the_project_a_greenfield_smart_anchor_sh_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "the_project_a_greenfield_smart_anchor_sh_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "the project a greenfield smart anchor sh 3",
+          "current_classification_correct": "NO",
+          "destination": "the_project_a_greenfield_smart_anchor_sh_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "the_project_a_greenfield_smart_anchor_sh_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        }
+      ],
+      "new_package_version": "2.0.1",
+      "old_package_hash": "d6141702c8391e0e73a05eeca7b2c83c7b14e7e10416b5cc696e286aee9f573f",
+      "old_package_version": "2.0.0",
+      "source_template_sha256": "8073ff795677940de01b0ee110966bc2f01120acb40932822a4b0bcd9f2fb5fa",
+      "template_id": "shipping_policy_central"
+    },
+    {
+      "affected_destinations": [
+        "a_scope_1",
+        "a_scope_2",
+        "b_funding_plan_1",
+        "b_funding_plan_2",
+        "b_funding_plan_3",
+        "b_funding_plan_4",
+        "b_funding_plan_5",
+        "b_funding_plan_6",
+        "b_funding_plan_7",
+        "b_funding_plan_8",
+        "conclusion_1",
+        "conclusion_2",
+        "conclusion_3",
+        "execution_team_leadership_1",
+        "execution_team_leadership_2",
+        "executive_summary_1",
+        "executive_summary_2",
+        "executive_summary_3",
+        "executive_summary_4",
+        "expected_economic_strategic_impact_1",
+        "expected_economic_strategic_impact_2",
+        "expected_economic_strategic_impact_3",
+        "expected_economic_strategic_impact_4",
+        "expected_economic_strategic_impact_5",
+        "expected_economic_strategic_impact_6",
+        "expected_economic_strategic_impact_7",
+        "maritime_amrit_kaal_vision_2047_1",
+        "maritime_amrit_kaal_vision_2047_2",
+        "maritime_amrit_kaal_vision_2047_3",
+        "maritime_amrit_kaal_vision_2047_4",
+        "maritime_amrit_kaal_vision_2047_5",
+        "maritime_amrit_kaal_vision_2047_6",
+        "maritime_amrit_kaal_vision_2047_7",
+        "partnership_sought_from_the_government_o_1",
+        "partnership_sought_from_the_government_o_2",
+        "partnership_sought_from_the_government_o_3",
+        "partnership_sought_from_the_government_o_4",
+        "partnership_sought_from_the_government_o_5",
+        "partnership_sought_from_the_government_o_6",
+        "project_vision_1",
+        "site_infrastructure_partnership_ask_1",
+        "strategic_objectives_1",
+        "strategic_objectives_2",
+        "strategic_objectives_3",
+        "strategic_objectives_4",
+        "strategic_objectives_5",
+        "strategic_objectives_6",
+        "the_project_a_greenfield_smart_anchor_sh_1",
+        "the_project_a_greenfield_smart_anchor_sh_2",
+        "the_project_a_greenfield_smart_anchor_sh_3",
+        "why_maharashtra_1"
+      ],
+      "destination_decisions": [
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "a scope 1",
+          "current_classification_correct": "NO",
+          "destination": "a_scope_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "a_scope_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "a scope 2",
+          "current_classification_correct": "NO",
+          "destination": "a_scope_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "a_scope_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 1",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 2",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 3",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 4",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 5",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 6",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 7",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "b funding plan 8",
+          "current_classification_correct": "NO",
+          "destination": "b_funding_plan_8",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.metrics.funding_plan"
+            ],
+            "binding_token_id": "b_funding_plan_8",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "conclusion 1",
+          "current_classification_correct": "NO",
+          "destination": "conclusion_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "conclusion_facts"
+            ],
+            "binding_token_id": "conclusion_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "conclusion 2",
+          "current_classification_correct": "NO",
+          "destination": "conclusion_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "conclusion_facts"
+            ],
+            "binding_token_id": "conclusion_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "conclusion 3",
+          "current_classification_correct": "NO",
+          "destination": "conclusion_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "conclusion_facts"
+            ],
+            "binding_token_id": "conclusion_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "execution team leadership 1",
+          "current_classification_correct": "NO",
+          "destination": "execution_team_leadership_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "team_members"
+            ],
+            "binding_token_id": "execution_team_leadership_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "execution team leadership 2",
+          "current_classification_correct": "NO",
+          "destination": "execution_team_leadership_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "team_members"
+            ],
+            "binding_token_id": "execution_team_leadership_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 1",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 2",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 3",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "executive summary 4",
+          "current_classification_correct": "NO",
+          "destination": "executive_summary_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "proposal_title"
+            ],
+            "binding_token_id": "executive_summary_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 1",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 2",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 3",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 4",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 5",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 6",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "expected economic strategic impact 7",
+          "current_classification_correct": "NO",
+          "destination": "expected_economic_strategic_impact_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "expected_economic_strategic_impact_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 1",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 2",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 3",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 4",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 5",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 6",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "maritime amrit kaal vision 2047 7",
+          "current_classification_correct": "NO",
+          "destination": "maritime_amrit_kaal_vision_2047_7",
+          "evidence": {
+            "authorized_fact_paths": [
+              "strategic_value_facts"
+            ],
+            "binding_token_id": "maritime_amrit_kaal_vision_2047_7",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 1",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 2",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 3",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 4",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 5",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "partnership sought from the government o 6",
+          "current_classification_correct": "NO",
+          "destination": "partnership_sought_from_the_government_o_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "collaboration_objective"
+            ],
+            "binding_token_id": "partnership_sought_from_the_government_o_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "project vision 1",
+          "current_classification_correct": "NO",
+          "destination": "project_vision_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "purpose"
+            ],
+            "binding_token_id": "project_vision_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "site infrastructure partnership ask 1",
+          "current_classification_correct": "NO",
+          "destination": "site_infrastructure_partnership_ask_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.site_requirement_values.partnership"
+            ],
+            "binding_token_id": "site_infrastructure_partnership_ask_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 1",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 2",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 3",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 4",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_4",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_4",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 5",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_5",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_5",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "strategic objectives 6",
+          "current_classification_correct": "NO",
+          "destination": "strategic_objectives_6",
+          "evidence": {
+            "authorized_fact_paths": [
+              "objective"
+            ],
+            "binding_token_id": "strategic_objectives_6",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "the project a greenfield smart anchor sh 1",
+          "current_classification_correct": "NO",
+          "destination": "the_project_a_greenfield_smart_anchor_sh_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "the_project_a_greenfield_smart_anchor_sh_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "the project a greenfield smart anchor sh 2",
+          "current_classification_correct": "NO",
+          "destination": "the_project_a_greenfield_smart_anchor_sh_2",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "the_project_a_greenfield_smart_anchor_sh_2",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "the project a greenfield smart anchor sh 3",
+          "current_classification_correct": "NO",
+          "destination": "the_project_a_greenfield_smart_anchor_sh_3",
+          "evidence": {
+            "authorized_fact_paths": [
+              "scope"
+            ],
+            "binding_token_id": "the_project_a_greenfield_smart_anchor_sh_3",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        },
+        {
+          "corrected_classification": "STRUCTURAL_OR_ROUTING",
+          "corrected_mandatory_coverage": [],
+          "coverage_term": "why maharashtra 1",
+          "current_classification_correct": "NO",
+          "destination": "why_maharashtra_1",
+          "evidence": {
+            "authorized_fact_paths": [
+              "shipping_facts.jurisdiction"
+            ],
+            "binding_token_id": "why_maharashtra_1",
+            "source_rule": "named_token_rebaseline._reviewed_slot physical_token_id -> coverage_requirements"
+          },
+          "own_evidence_supports": "NOT_EVALUATED",
+          "previous_classification": "MANDATORY_FACTUAL_COVERAGE",
+          "provenance": "STRUCTURAL_OR_ROUTING"
+        }
+      ],
+      "new_package_version": "2.0.1",
+      "old_package_hash": "44e1c6405787c91e84586a6869ee940ea1f9076199b3249d4741b7f5dff11000",
+      "old_package_version": "2.0.0",
+      "source_template_sha256": "5e13f42020354b8d5cd2305cc757bc3cf11fd8d993482e34381b8be088459398",
+      "template_id": "shipping_policy_state"
+    }
+  ]
+}

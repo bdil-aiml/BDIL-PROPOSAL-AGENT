@@ -1,0 +1,306 @@
+{
+  "ai_compute": null,
+  "airframe_type": null,
+  "areas_surveyed": [],
+  "autopilot": null,
+  "bom": {},
+  "capabilities": [],
+  "ceiling": null,
+  "certified_tables": {},
+  "cin": null,
+  "civil_application_facts": [],
+  "civil_integration_qualifier": null,
+  "collaboration_objective": null,
+  "collaboration_partner_name": null,
+  "communications": [],
+  "company_name": null,
+  "components": [],
+  "conclusion_facts": [],
+  "current_trl": null,
+  "customer_segments": [],
+  "day_camera": null,
+  "defence_application_facts": [],
+  "defence_integration_qualifier": null,
+  "deliverables": [],
+  "document_number": null,
+  "emi_emc_focus": null,
+  "encryption": null,
+  "endurance": null,
+  "engineering_focus_areas": [],
+  "equipment_power": {
+    "module_4": [
+      {
+        "equipment_subsystem": "Synthetic evidence equipment_power.module_4.0.equipment_subsystem",
+        "quantity": "Synthetic evidence equipment_power.module_4.0.quantity",
+        "remarks": "Synthetic evidence equipment_power.module_4.0.remarks",
+        "source_id": null,
+        "voltage_rating": "Synthetic evidence equipment_power.module_4.0.voltage_rating"
+      }
+    ]
+  },
+  "fail_safes": [],
+  "fixed_module_1": [],
+  "fixed_module_2": [],
+  "fixed_module_4": [],
+  "fixed_module_5": [],
+  "fixed_module_6": [],
+  "focus_areas": [],
+  "frequency": null,
+  "gstin": null,
+  "handover": {},
+  "handover_documentation": [
+    {
+      "keep": true,
+      "rows": [
+        {
+          "acceptance_criteria": "Synthetic evidence handover_documentation.0.rows.0.acceptance_criteria",
+          "requirement": "Synthetic evidence handover_documentation.0.rows.0.requirement"
+        }
+      ]
+    }
+  ],
+  "handover_operations": [],
+  "handover_systems": [],
+  "institutional_access_qualifier": null,
+  "integration_timeline": [],
+  "interfaces": [],
+  "ip_rating_target": null,
+  "key_observations": null,
+  "key_survey_observations": [],
+  "laser_range_finder": null,
+  "legacy_tank_note": [],
+  "level_1_completion_criteria": [],
+  "level_1_tests": [],
+  "manufacturing_capability_scale_facts": [],
+  "milestone_exit_criteria": [],
+  "milestone_plan": {},
+  "milestones": [],
+  "module_collection": [
+    {
+      "bill_of_materials_bom": [
+        "Synthetic evidence module_collection.0.bill_of_materials_bom.0"
+      ],
+      "bom_rows": [
+        {
+          "item": "Synthetic evidence module_collection.0.bom_rows.0.item",
+          "quantity": "Synthetic evidence module_collection.0.bom_rows.0.quantity",
+          "suggested_specification": "Synthetic evidence module_collection.0.bom_rows.0.suggested_specification"
+        },
+        {
+          "item": "Synthetic evidence module_collection.0.bom_rows.1.item",
+          "quantity": "Synthetic evidence module_collection.0.bom_rows.1.quantity",
+          "suggested_specification": "Synthetic evidence module_collection.0.bom_rows.1.suggested_specification"
+        }
+      ],
+      "integration": [
+        "Synthetic evidence module_collection.0.integration.0"
+      ],
+      "introduction": [
+        "Synthetic evidence module_collection.0.introduction.0"
+      ],
+      "name": "Synthetic evidence module_collection.0.name",
+      "power_consumption": [
+        "Synthetic evidence module_collection.0.power_consumption.0"
+      ],
+      "short_name": "Synthetic evidence module_collection.0.short_name"
+    },
+    {
+      "bill_of_materials_bom": [
+        "Synthetic evidence module_collection.1.bill_of_materials_bom.0"
+      ],
+      "bom_rows": [
+        {
+          "item": "Synthetic evidence module_collection.1.bom_rows.0.item",
+          "quantity": "Synthetic evidence module_collection.1.bom_rows.0.quantity",
+          "suggested_specification": "Synthetic evidence module_collection.1.bom_rows.0.suggested_specification"
+        }
+      ],
+      "integration": [
+        "Synthetic evidence module_collection.1.integration.0"
+      ],
+      "introduction": [
+        "Synthetic evidence module_collection.1.introduction.0"
+      ],
+      "name": "Synthetic evidence module_collection.1.name",
+      "short_name": "Synthetic evidence module_collection.1.short_name"
+    }
+  ],
+  "module_facts": {
+    "module_1": {
+      "bill_of_materials_bom": [],
+      "integration": [
+        "Synthetic evidence module_facts.module_1.integration.0",
+        "Synthetic evidence module_facts.module_1.integration.1",
+        "Synthetic evidence module_facts.module_1.integration.2",
+        "Synthetic evidence module_facts.module_1.integration.3"
+      ],
+      "introduction": [
+        "Synthetic evidence module_facts.module_1.introduction.0",
+        "Synthetic evidence module_facts.module_1.introduction.1"
+      ],
+      "name": null,
+      "platform_specifications": {},
+      "power_consumption": [],
+      "short_name": null,
+      "source_id": null
+    },
+    "module_2": {
+      "bill_of_materials_bom": [],
+      "integration": [
+        "Synthetic evidence module_facts.module_2.integration.0",
+        "Synthetic evidence module_facts.module_2.integration.1",
+        "Synthetic evidence module_facts.module_2.integration.2"
+      ],
+      "introduction": [
+        "Synthetic evidence module_facts.module_2.introduction.0"
+      ],
+      "name": null,
+      "platform_specifications": {},
+      "power_consumption": [],
+      "short_name": null,
+      "source_id": null
+    },
+    "module_3": {
+      "bill_of_materials_bom": [],
+      "integration": [
+        "Synthetic evidence module_facts.module_3.integration.0",
+        "Synthetic evidence module_facts.module_3.integration.1",
+        "Synthetic evidence module_facts.module_3.integration.2",
+        "Synthetic evidence module_facts.module_3.integration.3",
+        "Synthetic evidence module_facts.module_3.integration.4"
+      ],
+      "introduction": [
+        "Synthetic evidence module_facts.module_3.introduction.0"
+      ],
+      "name": null,
+      "platform_specifications": {},
+      "power_consumption": [],
+      "short_name": null,
+      "source_id": null
+    },
+    "module_4": {
+      "bill_of_materials_bom": [],
+      "integration": [
+        "Synthetic evidence module_facts.module_4.integration.0",
+        "Synthetic evidence module_facts.module_4.integration.1",
+        "Synthetic evidence module_facts.module_4.integration.2",
+        "Synthetic evidence module_facts.module_4.integration.3",
+        "Synthetic evidence module_facts.module_4.integration.4",
+        "Synthetic evidence module_facts.module_4.integration.5",
+        "Synthetic evidence module_facts.module_4.integration.6",
+        "Synthetic evidence module_facts.module_4.integration.7"
+      ],
+      "introduction": [
+        "Synthetic evidence module_facts.module_4.introduction.0",
+        "Synthetic evidence module_facts.module_4.introduction.1",
+        "Synthetic evidence module_facts.module_4.introduction.2"
+      ],
+      "name": null,
+      "platform_specifications": {},
+      "power_consumption": [],
+      "short_name": null,
+      "source_id": null
+    },
+    "module_5": {
+      "bill_of_materials_bom": [],
+      "integration": [
+        "Synthetic evidence module_facts.module_5.integration.0",
+        "Synthetic evidence module_facts.module_5.integration.1"
+      ],
+      "introduction": [
+        "Synthetic evidence module_facts.module_5.introduction.0",
+        "Synthetic evidence module_facts.module_5.introduction.1",
+        "Synthetic evidence module_facts.module_5.introduction.2"
+      ],
+      "name": null,
+      "platform_specifications": {},
+      "power_consumption": [],
+      "short_name": null,
+      "source_id": null
+    },
+    "module_6": {
+      "bill_of_materials_bom": [
+        "Synthetic evidence module_facts.module_6.bill_of_materials_bom.0"
+      ],
+      "integration": [
+        "Synthetic evidence module_facts.module_6.integration.0",
+        "Synthetic evidence module_facts.module_6.integration.1",
+        "Synthetic evidence module_facts.module_6.integration.2",
+        "Synthetic evidence module_facts.module_6.integration.3",
+        "Synthetic evidence module_facts.module_6.integration.4",
+        "Synthetic evidence module_facts.module_6.integration.5",
+        "Synthetic evidence module_facts.module_6.integration.6",
+        "Synthetic evidence module_facts.module_6.integration.7"
+      ],
+      "introduction": [
+        "Synthetic evidence module_facts.module_6.introduction.0"
+      ],
+      "name": null,
+      "platform_specifications": {},
+      "power_consumption": [
+        "Synthetic evidence module_facts.module_6.power_consumption.0"
+      ],
+      "short_name": null,
+      "source_id": null
+    }
+  },
+  "module_power": {},
+  "modules": [],
+  "mtow": null,
+  "navigation": null,
+  "objective": "Synthetic evidence objective",
+  "pan": null,
+  "payloads": [],
+  "phase_costs": [],
+  "positioned_partner_name": null,
+  "power": null,
+  "prepared_by": null,
+  "programme": "Synthetic evidence programme",
+  "programme_code_line": "Synthetic evidence programme_code_line",
+  "project_milestones": [],
+  "project_name": null,
+  "project_name_short": null,
+  "project_title": null,
+  "proposal_subtitle": "Synthetic evidence proposal_subtitle",
+  "proposal_title": null,
+  "purpose": "Synthetic evidence purpose",
+  "range_los": null,
+  "recipient": null,
+  "recipient_channel": null,
+  "recipient_jurisdiction": null,
+  "recipient_name_title": null,
+  "reference": "Synthetic evidence reference",
+  "reference_material": [],
+  "risks_assumptions": [],
+  "scope": "Synthetic evidence scope",
+  "security_classification": null,
+  "shipping_facts": null,
+  "specifications": {},
+  "speed": null,
+  "standards": [],
+  "strategic_value_facts": [],
+  "strategic_value_for": null,
+  "submission_reference": null,
+  "survey": [],
+  "survey_details": null,
+  "survey_facts": null,
+  "survey_objective": null,
+  "survey_summary": null,
+  "system_modules_introduction": [],
+  "system_voltage": null,
+  "target_terrain": null,
+  "target_trl": null,
+  "team_members": [],
+  "technical_submission": null,
+  "technology_readiness_level_roadmap": [],
+  "test_criteria": [],
+  "tests": [],
+  "thermal_camera": null,
+  "thermal_focus": null,
+  "timeline": [],
+  "total_power": [],
+  "trl": [],
+  "trl_roadmap": {},
+  "vibration_focus": null,
+  "wind_resistance": null
+}

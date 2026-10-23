@@ -1,0 +1,2807 @@
+{
+  "exit_code": 1,
+  "results": [
+    {
+      "nodeid": "tests/test_backend_interfaces.py::test_http_startup_health_auth_validation_and_ownership",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_interfaces.py::test_actual_claude_transport_failure_is_bounded_and_classified[timeout-TIMEOUT]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_interfaces.py::test_actual_claude_transport_failure_is_bounded_and_classified[429-RATE_LIMITED]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_interfaces.py::test_actual_claude_transport_failure_is_bounded_and_classified[503-SERVICE_UNAVAILABLE]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_interfaces.py::test_actual_claude_malformed_response_does_not_report_success",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_interfaces.py::test_container_secret_loading_and_unsafe_startup_rejection",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_reliability.py::test_failed_atomic_replace_preserves_previous_complete_json",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_reliability.py::test_existing_job_cannot_overwrite_facts_or_execute_twice",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_reliability.py::test_unbounded_retry_after_fails_without_early_retry_or_sleep[86400.0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_reliability.py::test_unbounded_retry_after_fails_without_early_retry_or_sleep[inf]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_reliability.py::test_transient_retry_succeeds_within_budget",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_backend_reliability.py::test_two_jobs_are_bounded_isolated_and_shutdown_drains",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_desktop_login_and_signup_render",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_signup_creates_pending_user_only",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_signup_rejects_duplicate_and_mismatch",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_pending_user_cannot_login_or_use_app",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_admin_login_and_approve_then_user_login",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_reject_blocks_login",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_user_cannot_approve_or_promote",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_promote_demote_and_last_admin_protection",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_promote_requires_approved_active",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_csrf_required_on_signup_and_approve",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_approval_column_migration_idempotent",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_activate_deactivate_and_last_admin_protection",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_htmx_approve_returns_users_workspace_partial",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_dashboard_shows_real_usage_and_pending_for_admin",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_auth_account_lifecycle.py::test_auth_pages_show_sign_in_and_sign_up_tabs",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_signup_public_route.py::test_public_allowlist_includes_auth_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_signup_public_route.py::test_anonymous_get_signup_returns_200",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_signup_public_route.py::test_anonymous_post_signup_with_csrf_reaches_handler",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_signup_public_route.py::test_anonymous_protected_and_admin_still_gated",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_signup_public_route.py::test_login_create_account_and_signup_sign_in_hrefs",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_signup_public_route.py::test_no_signup_login_redirect_loop",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_lifecycle_failure_leaves_draft_and_retry_is_safe",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_manifest_failure_keeps_not_activated_and_reapproval_safe",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_failed_compiler_preconditions_do_not_write_lifecycle",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_database_failure_after_approval_is_reconcilable",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_active_reapproval_never_downgrades_and_retired_stays_blocked",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_activation_database_failure_uses_lifecycle_authority_and_retry",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_approval_atomicity.py::test_legacy_approved_missing_lifecycle_remains_selectable",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_brief_supplement_preservation.py::test_supplement_only_overrides_explicit_fields[{\"objective\":\"Inspect the fictional workshop\"}-Cedar]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_brief_supplement_preservation.py::test_supplement_only_overrides_explicit_fields[{\"project_name\":null}-None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_brief_supplement_preservation.py::test_nested_supplement_preserves_sibling_user_values",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_brief_supplement_preservation.py::test_freeform_is_explicitly_unverified_and_not_extracted",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_brief_supplement_preservation.py::test_explicit_empty_identity_retains_existing_rejection_contract",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_first_send_resume_guard.py::test_interrupted_first_provider_send_is_not_redriven_on_resume",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_first_send_resume_guard.py::test_confirmed_failure_response_does_not_become_ambiguous",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_first_send_resume_guard.py::test_malformed_response_does_not_settle_a_send_reservation",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_first_send_resume_guard.py::test_corrupt_attempt_history_stops_resume_safely",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_unknown_usage_retains_retry_bound_across_reconstruction",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_over_target_requires_explicit_this_job_consent",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_ambiguous_send_never_refunds_reservation",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_unknown_or_out_of_tier_estimate_blocks_before_generation[None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_unknown_or_out_of_tier_estimate_blocks_before_generation[True]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_unknown_or_out_of_tier_estimate_blocks_before_generation[-1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_unknown_or_out_of_tier_estimate_blocks_before_generation[200001]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_concurrent_reservations_do_not_overshoot_without_consent",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_policy_consent_and_job_identity_cannot_change_on_reconstruction",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_authorization_is_strict_and_not_implicit",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_fx_must_be_sourced_current_and_pricing_model_specific",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_attempt_observer_reaches_real_delegate",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_existing_paid_authorization_gate_precedes_token_count_egress",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_model_price_file_cannot_raise_the_advisory_target",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_job_identity_or_corrupt_consent_cannot_enable_paid_provider[metadata0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_job_spend_budget.py::test_job_identity_or_corrupt_consent_cannot_enable_paid_provider[metadata1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_json_review_csrf.py::test_form_encoded_review_mutation_without_header_is_rejected",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_explicit_nested_non_collection_is_not_silently_omitted[None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_explicit_nested_non_collection_is_not_silently_omitted[False]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_explicit_nested_non_collection_is_not_silently_omitted[0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_explicit_nested_non_collection_is_not_silently_omitted[]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_explicit_nested_non_collection_is_not_silently_omitted[value4]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_optional_missing_and_explicit_empty_nested_rows_remain_omittable[item0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_optional_missing_and_explicit_empty_nested_rows_remain_omittable[item1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_malformed_nested_records_are_checked_before_omission[rows0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_malformed_nested_records_are_checked_before_omission[rows1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_nested_repeat_input_validation.py::test_malformed_nested_records_are_checked_before_omission[rows2]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_plain_text_known_fact_labels.py::test_plain_text_accepts_projectfacts_field_names",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_plain_text_known_fact_labels.py::test_plain_text_still_rejects_unknown_labels",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_plain_text_known_fact_labels.py::test_prose_does_not_invent_modules_or_power",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_plain_text_known_fact_labels.py::test_mixed_prose_keeps_only_explicit_labels_with_spans",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_plain_text_known_fact_labels.py::test_contradictory_labels_stay_missing",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_plain_text_known_fact_labels.py::test_plain_text_rejects_nested_object_field_names",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_new_call_uses_its_model_bound_price_snapshot[claude-sonnet-5]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_new_call_uses_its_model_bound_price_snapshot[claude-future-test-model]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_wrong_model_snapshot_is_not_silently_priced_with_default_rates",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_invalid_snapshot_is_unpriced_and_preserves_usage[rates0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_invalid_snapshot_is_unpriced_and_preserves_usage[rates1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_invalid_snapshot_is_unpriced_and_preserves_usage[rates2]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_legacy_call_without_snapshot_retains_repository_rate_card",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_closed_billing_snapshots_survive_checkpoint_sanitization",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_billing_metadata_does_not_open_a_secret_string_escape[change0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_billing_metadata_does_not_open_a_secret_string_escape[change1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_billing_metadata_does_not_open_a_secret_string_escape[change2]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_existing_ledger_row_never_migrates_to_new_price_snapshot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pricing_snapshot_reporting.py::test_new_snapshot_row_refines_only_with_same_snapshot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_anthropic_uncached",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_invalid_count",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_legacy_total_semantics_unchanged",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_non_claude_never_priced_with_claude_rates",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_partial",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_partial_job_keeps_subtotal",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_partial_ledger_subtotal",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_reported_zero",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_split_conflict",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_ui_never_defaults_unknown_cost_to_zero",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_unknown",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_unknown_model_unpriced",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Correction::test_unknown_ttl",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_check_constraint_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_duplicate_attempt_ref_is_narrow",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_historical_cost_not_overwritten",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_new_request_same_slot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_not_null_constraint_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_repeated_harvest",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_two_jobs_distinct_requests",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_unique_on_other_column_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::Ledger::test_unrelated_integrity_error_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_check_constraint_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_duplicate_attempt_ref_is_narrow",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_force_revision_appended_ordinal_counts",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_historical_cost_not_overwritten",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_missing_request_id_stream_refine_same_ordinal",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_new_request_same_slot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_not_null_constraint_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_repeated_harvest",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_same_request_copied_job",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_same_request_copied_slot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_same_request_refined_stream_usage",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_two_jobs_distinct_requests",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_unique_on_other_column_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::UnresolvedDedup::test_unrelated_integrity_error_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_check_constraint_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_copied_response_excluded_from_foreign_job_summary",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_duplicate_attempt_ref_is_narrow",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_historical_cost_not_overwritten",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_new_request_same_slot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_not_null_constraint_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_repeated_harvest",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_two_jobs_distinct_requests",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_unique_on_other_column_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CrossJobAttribution::test_unrelated_integrity_error_surfaces",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CheckpointIdentity::test_anthropic_response_id_survives_checkpoint_roundtrip",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_recorded_accounting.py::CheckpointIdentity::test_missing_anthropic_id_does_not_mint_local_uuid",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_accounting_review_regressions.py::test_late_ttl_breakdown_completes_price_without_token_change",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_accounting_review_regressions.py::test_legacy_cost_frozen_when_tokens_refined",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_accounting_review_regressions.py::test_job_summary_counts_same_response_once",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_accounting_review_regressions.py::test_measured_usage_independent_of_unknown_ttl_price",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_accounting_review_regressions.py::test_response_checkpoint_extraction_ledger_roundtrip",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_retention_pending_review.py::test_cleanup_preserves_pending_review_and_in_window_released",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_review_revision_api.py::test_preview_reads_the_published_docx",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_review_revision_api.py::test_manual_edit_republishes_one_slot_without_a_provider",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_review_revision_api.py::test_stale_manual_edit_does_not_replace_the_document",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_review_revision_api.py::test_rollback_restores_released_bytes_and_keeps_the_snapshot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_spend_http_integration.py::test_authenticated_job_spend_policy_reaches_real_engine[False-100-True]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_spend_http_integration.py::test_authenticated_job_spend_policy_reaches_real_engine[True-50000-True]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_spend_http_integration.py::test_authenticated_job_spend_policy_reaches_real_engine[False-50000-False]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_spend_http_integration.py::test_human_rewrite_uses_same_job_spend_consent",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_structured_api_surface.py::test_structured_routes_require_auth_and_keep_drafts_unselectable",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_no_header_preserves_independent_submissions",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_replay_same_owner_and_key_returns_original_job",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_conflicting_payload_is_rejected_before_another_launch",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_key_is_scoped_to_authenticated_owner",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_invalid_key_is_rejected_without_launch[]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_invalid_key_is_rejected_without_launch[with space]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_invalid_key_is_rejected_without_launch[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_invalid_key_is_rejected_without_launch[\\n]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_invalid_key_is_rejected_without_launch[\\u2603]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_simultaneous_pending_request_does_not_launch_twice",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_reconstruction_replays_persisted_job_without_new_launch",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_failed_submission_is_not_silently_redriven",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_pending_reservation_survives_reconstruction_without_launch",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_replay_rechecks_job_ownership_even_if_reservation_is_corrupted",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_submission_idempotency.py::test_real_http_header_replays_and_conflicting_payload_returns_409",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_table_cell_content_budget.py::test_over_limit_user_text_rejected_before_artifact[budget0-one two three]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_table_cell_content_budget.py::test_over_limit_user_text_rejected_before_artifact[budget1-IDENTIFIER-12345]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_table_cell_content_budget.py::test_user_value_is_not_rewritten_to_preferred_length[None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_table_cell_content_budget.py::test_user_value_is_not_rewritten_to_preferred_length[budget1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_table_cell_content_budget.py::test_negative_budget_is_rejected",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_malformed_tokens_are_explicit_diagnostics",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_identity_occurrences_keep_separate_bindings",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_table_token_requires_a_human_decision_before_optional_compile",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_locked_control_and_malformed_token_block_review",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_recognized_repeating_section_requires_reviewed_row_prototype",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_optional_paragraph_is_omitted_or_retained_in_docx",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_blocking_inspector_exceptions_stop_qa_certification",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_registration.py::test_malformed_docx_upload_is_rejected",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_real_engine_repeat_rows[0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_real_engine_repeat_rows[1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_real_engine_repeat_rows[3]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_real_engine_repeat_rows[12]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[overflow]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[missing]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[null]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[string]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[unknown]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[nested_unknown]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_invalid_input_before_provider[known_global_null]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_future_template_full_acceptance.py::test_independent_authenticated_submission_executes_real_job",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_integration_gaps.py::test_legacy_package_without_lifecycle_file_stays_active",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_integration_gaps.py::test_marking_optional_keeps_declared_fact_path_and_publishes",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_integration_gaps.py::test_not_activated_package_is_excluded_from_generation",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_integration_gaps.py::test_invalid_repeat_input_stops_before_provider",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_integration_gaps.py::test_approved_family_slots_keep_their_fact_paths",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_quality_gate_contract.py::test_header_inventory_matches_declared_header_helper",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_quality_gate_contract.py::test_required_dynamic_toc_rejects_static_visible_text",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_quality_gate_contract.py::test_empty_heading_flags_advisory_review_without_deleting_drawing",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_quality_gate_contract.py::test_body_outline_level_nine_is_not_treated_as_heading_review",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_registration_quality_gate_contract.py::test_floating_end_of_document_marker_requires_overlap_review",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_ordinary_table_token_is_not_repeat_intent",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_word_repeating_section_is_recognized_and_not_scalar",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_zero_row_policies_keep_header_and_reject_table_omission",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_one_and_three_rows_keep_order_values_and_bold",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_capacity_and_missing_collection_name_the_destination",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_merged_nested_and_bad_hash_fail_closed",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_repeat_row_registration.py::test_reviewed_prototype_compiles_without_approval",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_safe_structural_onboarding_e2e.py::test_synthetic_docx_uses_supported_mustache_tokens",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_safe_structural_onboarding_e2e.py::test_structural_onboarding_e2e_upload_to_live_catalog",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pru_draft_2_0_10_acceptance.py::test_draft_nested_equipment_ownership_contract",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pru_draft_2_0_10_acceptance.py::test_draft_module_banners_declare_page_break_before",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pru_draft_2_0_10_acceptance.py::test_draft_nested_equipment_retains_exact_row_count[1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pru_draft_2_0_10_acceptance.py::test_draft_nested_equipment_retains_exact_row_count[3]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_pru_draft_2_0_10_acceptance.py::test_draft_nested_equipment_retains_exact_row_count[50]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_four_family_successor_draft_acceptance.py::test_technical_draft_has_dynamic_level1_toc_field",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_four_family_successor_draft_acceptance.py::test_shipping_central_draft_comparison_table_fits_printable_width",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_four_family_successor_draft_acceptance.py::test_shipping_state_draft_empty_image_paragraph_is_body_outline",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_four_family_successor_draft_acceptance.py::test_successor_drafts_do_not_replace_approved_tips",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_anthropic_prompt_cache_offline.py::test_prompt_cache_default_off",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_anthropic_prompt_cache_offline.py::test_cache_off_preserves_legacy_messages_body",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_anthropic_prompt_cache_offline.py::test_cache_on_keeps_factual_prompt_text",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_anthropic_prompt_cache_offline.py::test_cache_boundary_is_deterministic",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_anthropic_prompt_cache_offline.py::test_execution_chunk_prefix_measurement_and_cost_projection",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_anthropic_prompt_cache_offline.py::test_offline_chunk_plan_fixture_prefix_overlap",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_a_small_block_fits_one_chunk",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_b_large_block_splits_and_covers_each_destination_once",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_c_destination_order_preserved",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_f_single_destination_oversize_is_explicit",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_n_unknown_template_id_uses_same_policy",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_k_technical_proposal_sized_synthetic_partitions_below_safe_budget",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_l_project_pru_small_blocks_do_not_split_unnecessarily",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_l_project_pru_oversized_introduction_does_split",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_m_shipping_representative_greedy_policy_is_generic",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_redrive_helper_reuses_validated_and_retries_truncated",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_a_generate_block_single_chunk_unchanged_semantics",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_b_generate_block_splits_introduction",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_cases_d_e_middle_chunk_truncation_isolated_and_resume",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_g_schema_failure_isolated_to_chunk",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_h_grounding_failure_remains_hard",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_i_style_rag_off_same_chunking",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_case_j_style_rag_on_fixture_same_chunking_firewall",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_quantitative_validator_regression_still_hard_fails_true_hallucination",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_provider_execution_chunking.py::test_policy_constants_centralized",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_contract.py::test_transport_contract_serializes_and_deserializes_deterministically",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_contract.py::test_transport_contract_supports_optional_fields_and_defaults",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_contract.py::test_transport_contract_requires_proposal_identity_and_title[payload0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_contract.py::test_transport_contract_requires_proposal_identity_and_title[payload1]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_contract.py::test_transport_contract_rejects_unknown_dto_fields",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_accepts_valid_payload_without_mutating_it",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_explicit_transport_failures[<lambda>-MissingField]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_explicit_transport_failures[<lambda>-UnknownBlockType]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_explicit_transport_failures[<lambda>-MalformedTable]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_explicit_transport_failures[<lambda>-InvalidHierarchy]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_explicit_transport_failures[<lambda>-InvalidHeadingLevel]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_explicit_transport_failures[<lambda>-UnknownReference]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_duplicate_section_visual_requirement_and_reference_identifiers",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_validator.py::test_validator_rejects_circular_raw_section_hierarchy",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_mapper.py::test_mapper_maps_every_transport_node_and_preserves_ordering",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_mapper.py::test_mapper_generates_ir_uuid_identity_without_overwriting_business_identifiers",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_transport_mapper.py::test_mapper_output_round_trips_as_ir_value",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_xpath_safety.py::test_docx_compiler_is_marked_legacy_non_authority",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_xpath_safety.py::test_openxml_editor_module_documents_legacy_role",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_xpath_safety.py::test_drawing_by_name_uses_parameterized_xpath_and_rejects_missing",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_xpath_safety.py::test_certified_binding_drawing_by_name_parameterized",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_xpath_safety.py::test_apply_existing_numbering_parameterized_xpath",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_xpath_safety.py::test_openxml_safe_table_cell_edit_preserves_unrelated_structure",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_editor.py::test_run_aware_replacement_preserves_run_and_paragraph_properties",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_editor.py::test_structural_fixture_safe_edits_preserve_package_contracts",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_openxml_editor.py::test_source_template_cannot_be_used_as_working_or_output_path",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_style_retriever_factory_missing_env_is_non_blocking",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_runtime_status_skipped_when_disabled",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_runtime_status_used_on_approved_match",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_runtime_status_no_match_non_blocking",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_resolve_style_bundle_without_retriever_continues_facts_only",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_empty_corpus_maps_to_skipped_no_approved_match_observability",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_style_rag_runtime_offline.py::test_default_rag_env_off",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_direct_and_hyphen_normalized_measurements_pass",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unit_and_exact_numeric_equivalence[The operating range is 20000 m.-20 km]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unit_and_exact_numeric_equivalence[The duration is 1 hour.-60 minutes]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unit_and_exact_numeric_equivalence[The response time is 1000 ms.-1 second]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unit_and_exact_numeric_equivalence[The power is 1000 W.-1 kW]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unit_and_exact_numeric_equivalence[The distance is 1e3 m.-1 km]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unit_and_exact_numeric_equivalence[The duration is 1/2 hour.-30 minutes]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_decimal_equality_never_uses_binary_float",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_negative_and_multiplication_scientific_notation_are_deterministic",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[10 m/s]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[36 km/h]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 W]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 kW]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 V]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 A]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 Wh]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 kWh]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 Hz]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 MHz]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 GHz]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 bps]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 Mbps]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 Gbps]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 kg/m3]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 m2]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 m3]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 N]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 Nm]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 Pa]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 bar]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[20 \\xb0C]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1 degree]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_requested_physical_and_compound_units_resolve[1000 rpm]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_counts_are_semantically_bound",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_hyphenated_processor_core_count_matches_exact_evidence",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_multiword_count_fact_keeps_the_count_noun_semantics",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_numeric_fact_uses_explicit_sibling_unit_metadata",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_numeric_fact_can_use_a_safe_unit_suffix",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_same_magnitude_with_wrong_semantics_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_percentage_supported_and_hallucinated",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_ratio_range_and_tolerance",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_range_is_not_authorized_by_a_single_maximum",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_comparator_direction_is_preserved",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_currency_normalization_never_converts_currencies",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_date_year_and_period_are_typed_and_evidence_bound",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[TRL 6]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[AES-256]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[IP67]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[C-130J]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[T-90]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[Mi-17]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[Mk II]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[5G]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[Wi-Fi 6]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[MIL-STD-810]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[DO-160]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[ISO 9001]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_digit_bearing_identifiers_are_typed_and_evidence_bound[Version 1.0.0]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_current_and_target_trl_in_one_evidence_sentence_match_separately",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_nearest_authority_cue_owns_each_quantity_in_a_shared_clause",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_identifier_digits_are_not_emitted_as_separate_quantities",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_resolution_identifier_prose_by_matches_multiplication_sign_evidence",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_resolution_identifier_unsupported_matrix_still_hard_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_module_label_is_structure_not_count_when_evidence_path_names_module",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_module_label_wrong_module_still_hard_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_bare_count_supports_still_hard_fails_without_module_structure",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_structural_numbers_require_slot_semantics",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_structural_number_does_not_hide_an_unsupported_count",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_only_an_explicit_approved_derivation_authorizes_a_result",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_safe_ast_rejects_executable_or_unapproved_nodes[__import__('os')]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_safe_ast_rejects_executable_or_unapproved_nodes[voltage.real]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_safe_ast_rejects_executable_or_unapproved_nodes[voltage[0]]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_safe_ast_rejects_executable_or_unapproved_nodes[(lambda: voltage)()]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_safe_ast_rejects_executable_or_unapproved_nodes[sum([voltage, current])]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unknown_physical_unit_is_unresolved_and_fails_closed",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_authority_upgrade_is_rejected",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_unselected_whole_input_fact_cannot_authorize_a_claim",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_evidence_contains_span_context_paths_and_reason",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_existing_validator_keeps_external_failure_code_and_adds_evidence",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_prebuilt_evidence_index_is_reused_across_validations",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_validated_generation_reuses_one_index_for_initial_and_repair",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_postposed_target_quantity_matches_target_evidence",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_quantity_mutation_95_to_105_kg_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_quantity_mutation_4_hours_to_6_hours_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_weeks_of_system_integration_is_duration_not_count",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_target_language_paraphrases_match_selected_trl_target[target TRL 6]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_target_language_paraphrases_match_selected_trl_target[targeted TRL 6]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_target_language_paraphrases_match_selected_trl_target[targeting TRL 6]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_target_language_paraphrases_match_selected_trl_target[targets TRL 6]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_target_language_paraphrases_match_selected_measurement_target",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_wrong_target_trl_still_hard_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_targeting_quantity_absent_from_selected_facts_still_hard_fails",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_identifier_authority_mismatch_reason_when_present_but_incompatible",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_quantitative_provenance.py::test_paid_pru_objective_texts_pass_quantitative_validation_offline",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:fldSimple w:instr=\"PAGE\"/>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:fldChar w:fldCharType=\"begin\"/></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:instrText> PAGE </w:instrText></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:fldChar w:fldCharType=\"end\"/></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:br w:type=\"page\"/></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:br/></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:cr/></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:r><w:drawing/></w:r>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:bookmarkStart w:id=\"1\" w:name=\"kept\"/><w:bookmarkEnd w:id=\"1\"/>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:hyperlink/>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:sdt/>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:ins/>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:commentRangeStart w:id=\"1\"/>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:pPr><w:sectPr/></w:pPr>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_protected_structure_survives_optional_omission[<w:pPr><w:pageBreakBefore/></w:pPr>]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_all_controlling_bindings_must_allow_omission[BLANK-False]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_all_controlling_bindings_must_allow_omission[FAIL-True]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_multiple_bindings_for_same_slot_keep_their_own_permission",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_active_binding_retains_shared_paragraph",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_last_table_cell_paragraph_is_protected",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[absent-technical_proposal]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[absent-shipping_policy_central]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[empty-technical_proposal]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[empty-shipping_policy_central]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[whitespace-technical_proposal]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[whitespace-shipping_policy_central]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[invalid-technical_proposal]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_required_missing_fails_end_to_end_before_output[invalid-shipping_policy_central]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_non_token_owner_prevents_structural_deletion",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_binding_omission_safety.py::test_package_required_partition_overrides_optional_slot",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_optional_binding_paragraph_omission.py::test_case_a_optional_omitted_safe_removes_numbered_paragraph",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_optional_binding_paragraph_omission.py::test_case_b_required_blank_without_blank_fallback_is_not_silently_removed",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_optional_binding_paragraph_omission.py::test_case_c_mixed_static_text_does_not_delete_paragraph",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_optional_binding_paragraph_omission.py::test_case_d_protected_bookmark_blocks_paragraph_deletion",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_optional_binding_paragraph_omission.py::test_case_e_cross_template_token_shapes_omit_when_safe",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_audit_keeps_all_owners_and_source_coordinates_after_prior_removal",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_observability_does_not_change_xml_decisions[<w:p><w:r><w:t>{{ optional }}</w:t></w:r></w:p>-BLANK--REMOVE_PARAGRAPH]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_observability_does_not_change_xml_decisions[<w:p><w:bookmarkStart w:id=\"1\" w:name=\"kept\"/><w:r><w:t>{{ optional }}</w:t></w:r></w:p>-BLANK--RETAIN_PARAGRAPH]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_observability_does_not_change_xml_decisions[<w:p><w:r><w:t>Keep static {{ optional }}</w:t></w:r></w:p>-BLANK--None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_observability_does_not_change_xml_decisions[<w:p><w:r><w:t>{{ optional }}</w:t></w:r></w:p>-FAIL--None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_observability_does_not_change_xml_decisions[<w:p><w:r><w:t>{{ optional }}</w:t></w:r></w:p>-BLANK-Keep supplied content-None]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_omission_audit.py::test_publisher_finding_contains_authority_and_resolvable_source_target",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_production_call_graph_constant_matches_cli_spine",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_cli_import_graph_uses_production_publisher_validator_prompt_and_job",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_cli_import_graph_excludes_legacy_publisher_validator_and_orchestrator",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_job_defaults_to_architecture_publisher_and_validated_service",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_validated_generation_defaults_to_narrative_validator",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_production_prompt_path_is_prompt_engine_narrative_v3",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_legacy_template_publisher_is_a_different_class",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_cli_source_does_not_name_legacy_orchestrator_or_publisher",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_phase2d_reexports_extracted_fact_loader",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_production_authority_guards.py::test_confirmed_dead_placeholder_packages_removed",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unconfirmed_repair_reservation_never_auto_redrives[codes0-PENDING]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unconfirmed_repair_reservation_never_auto_redrives[codes0-FAILED_CONTENT]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unconfirmed_repair_reservation_never_auto_redrives[codes0-FAILED_PROVIDER]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unconfirmed_repair_reservation_never_auto_redrives[codes1-PENDING]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unconfirmed_repair_reservation_never_auto_redrives[codes1-FAILED_CONTENT]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unconfirmed_repair_reservation_never_auto_redrives[codes1-FAILED_PROVIDER]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_confirmed_completed_failure_keeps_existing_explicit_resume_policy[FAILED_CONTENT]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_confirmed_completed_failure_keeps_existing_explicit_resume_policy[FAILED_PROVIDER]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_ambiguous_repair_reservation.py::test_unreserved_first_pass_transport_failure_still_redrives",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_unevidenced_use_capability_rejected[The platform-uses]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_unevidenced_use_capability_rejected[The platform-use]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_unevidenced_use_capability_rejected[The proposed platforms-uses]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_unevidenced_use_capability_rejected[The proposed platforms-use]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_evidenced_use_capability_preserved[True]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_evidenced_use_capability_preserved[False]",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_use_predicate_policy_invalidates_old_validation_fingerprints",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_capability_use_grounding.py::test_actual_destination_requires_review_for_unevidenced_use",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_style_contract.py::test_all_required_style_contracts_are_immutable_semantic_values",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_style_contract.py::test_every_semantic_style_has_a_non_empty_template_style_name",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_style_contract.py::test_heading_style_contracts_use_distinct_template_style_names",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_style_contract.py::test_heading_and_table_contracts_express_semantic_behavior",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_style_contract.py::test_style_contracts_serialize_and_reject_presentation_fields",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_certified_slot_declares_hard_max_250",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_below_maximum_narrative_passes_word_gate",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_exactly_at_maximum_narrative_passes_word_gate",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_over_maximum_emits_word_count_above_maximum",
+      "when": "setup",
+      "outcome": "failed",
+      "detail": "tests\\test_word_budget_hard_bound_contract.py:62: in overlength_bundle\n    ).read_text(encoding=\"utf-8\")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1027: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1013: in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\HITANSHU\\\\proposal_ai_agent_milestone1\\\\output\\\\consolidation_20261023\\\\baseline\\\\output\\\\uq14\\\\7a1fc8e9\\\\jobs\\\\d1da9b952d444179bfe6a68e3188bfe6\\\\checkpoints\\\\d1da9b952d444179bfe6a68e3188bfe6.json'"
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_above_maximum_is_classified_repairable",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_below_preferred_depth_remains_review_not_hard_fail",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_overlength_is_hard_fail_not_validated_review",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_preserved_checkpoint_overlength_was_validated_without_repair",
+      "when": "setup",
+      "outcome": "failed",
+      "detail": "tests\\test_word_budget_hard_bound_contract.py:62: in overlength_bundle\n    ).read_text(encoding=\"utf-8\")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1027: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1013: in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\HITANSHU\\\\proposal_ai_agent_milestone1\\\\output\\\\consolidation_20261023\\\\baseline\\\\output\\\\uq14\\\\7a1fc8e9\\\\jobs\\\\d1da9b952d444179bfe6a68e3188bfe6\\\\checkpoints\\\\d1da9b952d444179bfe6a68e3188bfe6.json'"
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_block_first_pass_hard_fails_and_retains_pending_for_repair",
+      "when": "setup",
+      "outcome": "failed",
+      "detail": "tests\\test_word_budget_hard_bound_contract.py:62: in overlength_bundle\n    ).read_text(encoding=\"utf-8\")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1027: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1013: in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\HITANSHU\\\\proposal_ai_agent_milestone1\\\\output\\\\consolidation_20261023\\\\baseline\\\\output\\\\uq14\\\\7a1fc8e9\\\\jobs\\\\d1da9b952d444179bfe6a68e3188bfe6\\\\checkpoints\\\\d1da9b952d444179bfe6a68e3188bfe6.json'"
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_successful_repair_shortens_and_revalidates",
+      "when": "setup",
+      "outcome": "failed",
+      "detail": "tests\\test_word_budget_hard_bound_contract.py:62: in overlength_bundle\n    ).read_text(encoding=\"utf-8\")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1027: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1013: in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\HITANSHU\\\\proposal_ai_agent_milestone1\\\\output\\\\consolidation_20261023\\\\baseline\\\\output\\\\uq14\\\\7a1fc8e9\\\\jobs\\\\d1da9b952d444179bfe6a68e3188bfe6\\\\checkpoints\\\\d1da9b952d444179bfe6a68e3188bfe6.json'"
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_exhausted_repair_fails_closed_before_publisher",
+      "when": "setup",
+      "outcome": "failed",
+      "detail": "tests\\test_word_budget_hard_bound_contract.py:62: in overlength_bundle\n    ).read_text(encoding=\"utf-8\")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1027: in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Users\\Hitanshu\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\pathlib.py:1013: in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   FileNotFoundError: [Errno 2] No such file or directory: 'C:\\\\HITANSHU\\\\proposal_ai_agent_milestone1\\\\output\\\\consolidation_20261023\\\\baseline\\\\output\\\\uq14\\\\7a1fc8e9\\\\jobs\\\\d1da9b952d444179bfe6a68e3188bfe6\\\\checkpoints\\\\d1da9b952d444179bfe6a68e3188bfe6.json'"
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_over_maximum_must_not_remain_runtime_publishable",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_severity_policy_versions_above_maximum_as_hard_fail",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_policy_fingerprint_includes_severity_policy_version",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    },
+    {
+      "nodeid": "tests/test_word_budget_hard_bound_contract.py::test_severity_policy_version_change_invalidates_prompt_policy_fingerprint",
+      "when": "call",
+      "outcome": "passed",
+      "detail": ""
+    }
+  ]
+}

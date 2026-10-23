@@ -1,0 +1,2524 @@
+[
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": {
+      "constant": null,
+      "metadata_key": "document_number",
+      "operand_paths": [],
+      "reconciliation_path": null,
+      "strategy": "METADATA"
+    },
+    "authoring_family": "project_pru",
+    "binding_id": "binding_355",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t1 r1 c0"
+    ],
+    "depends_on": [],
+    "display_name": "T1 R1 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t1_r1_c0.",
+    "required": true,
+    "required_facts": [],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t1_document_number"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": {
+      "constant": null,
+      "metadata_key": "issue",
+      "operand_paths": [],
+      "reconciliation_path": null,
+      "strategy": "METADATA"
+    },
+    "authoring_family": "project_pru",
+    "binding_id": "binding_356",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t1 r1 c1"
+    ],
+    "depends_on": [],
+    "display_name": "T1 R1 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t1_r1_c1.",
+    "required": true,
+    "required_facts": [],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t1_issue"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": {
+      "constant": null,
+      "metadata_key": "revision",
+      "operand_paths": [],
+      "reconciliation_path": null,
+      "strategy": "METADATA"
+    },
+    "authoring_family": "project_pru",
+    "binding_id": "binding_357",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t1 r1 c2"
+    ],
+    "depends_on": [],
+    "display_name": "T1 R1 C2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t1_r1_c2.",
+    "required": true,
+    "required_facts": [],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t1_revision"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": {
+      "constant": null,
+      "metadata_key": "date",
+      "operand_paths": [],
+      "reconciliation_path": null,
+      "strategy": "METADATA"
+    },
+    "authoring_family": "project_pru",
+    "binding_id": "binding_358",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t1 r1 c3"
+    ],
+    "depends_on": [],
+    "display_name": "T1 R1 C3",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t1_r1_c3.",
+    "required": true,
+    "required_facts": [],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t1_date"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_032",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "bill of materials bom 1"
+    ],
+    "depends_on": [],
+    "display_name": "Bill Of Materials Bom 1 Body Occ1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token bill_of_materials_bom_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.bill_of_materials_bom.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "bill_of_materials_bom_1_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_033",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "bill of materials bom 1"
+    ],
+    "depends_on": [],
+    "display_name": "Bill Of Materials Bom 1 Body Occ2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token bill_of_materials_bom_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.bill_of_materials_bom.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "bill_of_materials_bom_1_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_034",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "bill of materials bom 1"
+    ],
+    "depends_on": [],
+    "display_name": "Bill Of Materials Bom 1 Body Occ3",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token bill_of_materials_bom_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.bill_of_materials_bom.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "bill_of_materials_bom_1_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_066",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 1 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_1.integration.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_1_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_067",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 1 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_2.integration.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_1_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_068",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 1 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_3.integration.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_1_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_069",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 1 Body Occ4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_1_body_occ4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_070",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 1 Body Occ5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_5.integration.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_1_body_occ5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_071",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 1 Body Occ6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_1_body_occ6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_081",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 2 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_1.integration.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_2_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_082",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 2 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_2.integration.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_2_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_083",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 2 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_3.integration.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_2_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_084",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 2 Body Occ4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_2_body_occ4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_085",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 2 Body Occ5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_5.integration.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_2_body_occ5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_086",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 2 Body Occ6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_2_body_occ6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_087",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 3 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_1.integration.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_3_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_088",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 3 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_2.integration.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_3_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_089",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 3 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_3.integration.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_3_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_090",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 3 Body Occ4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_3_body_occ4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_091",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 3 Body Occ5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_3_body_occ5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_092",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 4 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_4.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_1.integration.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_4_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_093",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 4 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_4.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_3.integration.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_4_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_094",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 4 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_4.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_4_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_095",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 4 Body Occ4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_4.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_4_body_occ4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_096",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 5 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_5.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_3.integration.4"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_5_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_097",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 5 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_5.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.4"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_5_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_098",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 5 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_5.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.4"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_5_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_099",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 6 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_6.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.5"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_6_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_100",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 6 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_6.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.5"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_6_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_101",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 7 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_7.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.6"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_7_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_102",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 7 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_7.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.6"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_7_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_103",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 8 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_8.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.integration.7"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_8_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_104",
+    "capacity_items": 18,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Integration 8 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token integration_8.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.integration.7"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "integration_8_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_106",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 1 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_1.introduction.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_1_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_107",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 1 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_2.introduction.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_1_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_108",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 1 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_3.introduction.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_1_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_109",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 1 Body Occ4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.introduction.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_1_body_occ4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_110",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 1 Body Occ5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_5.introduction.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_1_body_occ5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_111",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 1 Body Occ6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.introduction.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_1_body_occ6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_112",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 2 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_1.introduction.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_2_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_113",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 2 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.introduction.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_2_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_114",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 2 Body Occ3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_2.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_5.introduction.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_2_body_occ3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_115",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 3 Body Occ1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_4.introduction.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_3_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_116",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Introduction 3 Body Occ2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token introduction_3.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_5.introduction.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "introduction_3_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_141",
+    "capacity_items": 1,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "power consumption 1"
+    ],
+    "depends_on": [],
+    "display_name": "Power Consumption 1 Body Occ1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token power_consumption_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.power_consumption.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "power_consumption_1_body_occ1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_142",
+    "capacity_items": 1,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "power consumption 1"
+    ],
+    "depends_on": [],
+    "display_name": "Power Consumption 1 Body Occ2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token power_consumption_1.",
+    "required": true,
+    "required_facts": [
+      "module_facts.module_6.power_consumption.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "technical_approach",
+    "slot_id": "power_consumption_1_body_occ2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_145",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Project Objective 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token project_objective_1.",
+    "required": true,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "project_objective_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_146",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Project Objective 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token project_objective_2.",
+    "required": false,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "project_objective_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_147",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Purpose 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token purpose_1.",
+    "required": true,
+    "required_facts": [
+      "purpose"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "purpose_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_148",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Purpose 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token purpose_2.",
+    "required": false,
+    "required_facts": [
+      "purpose"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "purpose_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_149",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_1.",
+    "required": true,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_150",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_2.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_151",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_3.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_152",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_4.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_153",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_5.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_154",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_6.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_155",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 7",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_7.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_156",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 8",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_8.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_8"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_157",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Scope 9",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token scope_9.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "scope_9"
+  },
+  {
+    "additional_binding_ids": [
+      "binding_629"
+    ],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_627",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "programme code line"
+    ],
+    "depends_on": [],
+    "display_name": "Programme Code Line Textbox",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token programme_code_line.",
+    "required": true,
+    "required_facts": [
+      "programme_code_line"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "programme_code_line"
+  },
+  {
+    "additional_binding_ids": [
+      "binding_002",
+      "binding_003",
+      "binding_004",
+      "binding_005",
+      "binding_006",
+      "binding_007",
+      "binding_008",
+      "binding_009",
+      "binding_010",
+      "binding_011",
+      "binding_012",
+      "binding_013",
+      "binding_014",
+      "binding_015",
+      "binding_016",
+      "binding_017",
+      "binding_018"
+    ],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_001",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "programme name"
+    ],
+    "depends_on": [],
+    "display_name": "Programme Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token programme_name.",
+    "required": true,
+    "required_facts": [
+      "programme"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "programme_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": {
+      "constant": null,
+      "metadata_key": "document_number",
+      "operand_paths": [],
+      "reconciliation_path": null,
+      "strategy": "METADATA"
+    },
+    "authoring_family": "project_pru",
+    "binding_id": "binding_160",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t0 document no"
+    ],
+    "depends_on": [],
+    "display_name": "T0 Document No",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t0_document_no.",
+    "required": true,
+    "required_facts": [],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t0_document_no"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_161",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t0 programme"
+    ],
+    "depends_on": [],
+    "display_name": "T0 Programme",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t0_programme.",
+    "required": true,
+    "required_facts": [
+      "programme"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t0_programme"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_162",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "t0 reference"
+    ],
+    "depends_on": [],
+    "display_name": "T0 Reference",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token t0_reference.",
+    "required": true,
+    "required_facts": [
+      "reference"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "t0_reference"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_626",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "pru subtitle"
+    ],
+    "depends_on": [],
+    "display_name": "Pru Subtitle Textbox",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token prU_subtitle.",
+    "required": true,
+    "required_facts": [
+      "proposal_subtitle"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "pru_subtitle_textbox"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "project_pru",
+    "binding_id": "binding_628",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "pru subtitle"
+    ],
+    "depends_on": [],
+    "display_name": "Pru Subtitle Textbox 2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token prU_subtitle.",
+    "required": true,
+    "required_facts": [
+      "proposal_subtitle"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "pru_subtitle_textbox_2"
+  }
+]

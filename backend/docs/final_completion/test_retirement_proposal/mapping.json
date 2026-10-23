@@ -1,0 +1,164 @@
+{
+  "status": "APPLIED_AFTER_DIRECT_USER_APPROVAL",
+  "retired_html_assertions": [
+    {
+      "original": "test_auth_account_lifecycle.py::test_desktop_login_and_signup_render",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_signup_creates_pending_user_only",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_signup_rejects_duplicate_and_mismatch",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_pending_user_cannot_login_or_use_app",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_admin_login_and_approve_then_user_login",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_reject_blocks_login",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_user_cannot_approve_or_promote",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_csrf_required_on_signup_and_approve",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_htmx_approve_returns_users_workspace_partial",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_dashboard_shows_real_usage_and_pending_for_admin",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_auth_account_lifecycle.py::test_auth_pages_show_sign_in_and_sign_up_tabs",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "859de51c0e2df8c46e6c71457515f173596c83310e472906933d63df4dfc4a80"
+    },
+    {
+      "original": "test_signup_public_route.py::test_public_allowlist_includes_auth_surfaces",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "b1f2117cc27638b58a5adb494eb7585df6cc96e3a10fc4d835b4bbd50df106bd"
+    },
+    {
+      "original": "test_signup_public_route.py::test_anonymous_get_signup_returns_200",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "b1f2117cc27638b58a5adb494eb7585df6cc96e3a10fc4d835b4bbd50df106bd"
+    },
+    {
+      "original": "test_signup_public_route.py::test_anonymous_post_signup_with_csrf_reaches_handler",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "b1f2117cc27638b58a5adb494eb7585df6cc96e3a10fc4d835b4bbd50df106bd"
+    },
+    {
+      "original": "test_signup_public_route.py::test_anonymous_protected_and_admin_still_gated",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "b1f2117cc27638b58a5adb494eb7585df6cc96e3a10fc4d835b4bbd50df106bd"
+    },
+    {
+      "original": "test_signup_public_route.py::test_login_create_account_and_signup_sign_in_hrefs",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "b1f2117cc27638b58a5adb494eb7585df6cc96e3a10fc4d835b4bbd50df106bd"
+    },
+    {
+      "original": "test_signup_public_route.py::test_no_signup_login_redirect_loop",
+      "reason": "Deleted HTML UI assertions; backend security/account behavior replaced by JSON/service coverage",
+      "replacement_tests": [
+        "tests/test_json_client_api.py",
+        "tests/test_backend_relocation.py"
+      ],
+      "original_source_sha256": "b1f2117cc27638b58a5adb494eb7585df6cc96e3a10fc4d835b4bbd50df106bd"
+    }
+  ],
+  "retained_service_cases": 4,
+  "historical_skip_map_unchanged": true,
+  "test_discovery_changes": false,
+  "preserved_onboarding_assertions": "All upload/inspection/schema/mapping/compile/approval/activation/immutability/catalog assertions retained; HTTP auth/review adapters change to JSON",
+  "freeform_regression": "Retains no-invented-BOM assertion while accepting requested explicit prose identity extraction",
+  "patch_sha256": "64821f19c549f0c2fb8ae4f82a565ce875f204ecd10d3fef0a0a18e24391658b"
+}

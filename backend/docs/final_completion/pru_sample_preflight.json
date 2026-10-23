@@ -1,0 +1,1135 @@
+[
+  {
+    "path": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\examples\\synthetic_project_facts.json",
+    "sha256": "ea518a5e0455880ce4a6a193ce8ffc6d55949139f4a73f15a692b6945ce120ba",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "lifecycle": "DRAFT",
+    "source_name_does_not_select_template": true,
+    "input_completeness": {
+      "certification_policy_version": "three_gate_certification_v1",
+      "gate_1": {
+        "template_id": "project_pru",
+        "template_version": "2.0.10",
+        "certification_policy_version": "three_gate_certification_v1",
+        "gate": "PACKAGE_SCHEMA_SATISFIABILITY",
+        "status": "PASS",
+        "required_selector_count": 50,
+        "representable_selector_count": 50,
+        "invalid_selector_count": 0,
+        "invalid_selectors": [],
+        "selector_results": [
+          {
+            "selector": "module_facts.module_1.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.introduction.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.4",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.4",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.5",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.6",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.7",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.introduction.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.introduction.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.introduction.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.introduction.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.bill_of_materials_bom.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.4",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.5",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.6",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.7",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.power_consumption.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "objective",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "programme",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "programme_code_line",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "proposal_subtitle",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "purpose",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "reference",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "scope",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          }
+        ]
+      },
+      "gate_2": {
+        "gate": "INPUT_FACT_COMPLETENESS",
+        "status": "MISSING_REQUIRED_FACTS",
+        "missing_by_slot": {
+          "t1_document_number": [
+            "APPLICATION_AUTHORITY_INVALID"
+          ],
+          "bill_of_materials_bom_1_body_occ1": [
+            "module_facts.module_6.bill_of_materials_bom.0"
+          ],
+          "bill_of_materials_bom_1_body_occ2": [
+            "module_facts.module_6.bill_of_materials_bom.0"
+          ],
+          "bill_of_materials_bom_1_body_occ3": [
+            "module_facts.module_6.bill_of_materials_bom.0"
+          ],
+          "integration_1_body_occ1": [
+            "module_facts.module_1.integration.0"
+          ],
+          "integration_1_body_occ2": [
+            "module_facts.module_2.integration.0"
+          ],
+          "integration_1_body_occ3": [
+            "module_facts.module_3.integration.0"
+          ],
+          "integration_1_body_occ4": [
+            "module_facts.module_4.integration.0"
+          ],
+          "integration_1_body_occ5": [
+            "module_facts.module_5.integration.0"
+          ],
+          "integration_1_body_occ6": [
+            "module_facts.module_6.integration.0"
+          ],
+          "integration_2_body_occ1": [
+            "module_facts.module_1.integration.1"
+          ],
+          "integration_2_body_occ2": [
+            "module_facts.module_2.integration.1"
+          ],
+          "integration_2_body_occ3": [
+            "module_facts.module_3.integration.1"
+          ],
+          "integration_2_body_occ4": [
+            "module_facts.module_4.integration.1"
+          ],
+          "integration_2_body_occ5": [
+            "module_facts.module_5.integration.1"
+          ],
+          "integration_2_body_occ6": [
+            "module_facts.module_6.integration.1"
+          ],
+          "integration_3_body_occ1": [
+            "module_facts.module_1.integration.2"
+          ],
+          "integration_3_body_occ2": [
+            "module_facts.module_2.integration.2"
+          ],
+          "integration_3_body_occ3": [
+            "module_facts.module_3.integration.2"
+          ],
+          "integration_3_body_occ4": [
+            "module_facts.module_4.integration.2"
+          ],
+          "integration_3_body_occ5": [
+            "module_facts.module_6.integration.2"
+          ],
+          "integration_4_body_occ1": [
+            "module_facts.module_1.integration.3"
+          ],
+          "integration_4_body_occ2": [
+            "module_facts.module_3.integration.3"
+          ],
+          "integration_4_body_occ3": [
+            "module_facts.module_4.integration.3"
+          ],
+          "integration_4_body_occ4": [
+            "module_facts.module_6.integration.3"
+          ],
+          "integration_5_body_occ1": [
+            "module_facts.module_3.integration.4"
+          ],
+          "integration_5_body_occ2": [
+            "module_facts.module_4.integration.4"
+          ],
+          "integration_5_body_occ3": [
+            "module_facts.module_6.integration.4"
+          ],
+          "integration_6_body_occ1": [
+            "module_facts.module_4.integration.5"
+          ],
+          "integration_6_body_occ2": [
+            "module_facts.module_6.integration.5"
+          ],
+          "integration_7_body_occ1": [
+            "module_facts.module_4.integration.6"
+          ],
+          "integration_7_body_occ2": [
+            "module_facts.module_6.integration.6"
+          ],
+          "integration_8_body_occ1": [
+            "module_facts.module_4.integration.7"
+          ],
+          "integration_8_body_occ2": [
+            "module_facts.module_6.integration.7"
+          ],
+          "introduction_1_body_occ1": [
+            "module_facts.module_1.introduction.0"
+          ],
+          "introduction_1_body_occ2": [
+            "module_facts.module_2.introduction.0"
+          ],
+          "introduction_1_body_occ3": [
+            "module_facts.module_3.introduction.0"
+          ],
+          "introduction_1_body_occ4": [
+            "module_facts.module_4.introduction.0"
+          ],
+          "introduction_1_body_occ5": [
+            "module_facts.module_5.introduction.0"
+          ],
+          "introduction_1_body_occ6": [
+            "module_facts.module_6.introduction.0"
+          ],
+          "introduction_2_body_occ1": [
+            "module_facts.module_1.introduction.1"
+          ],
+          "introduction_2_body_occ2": [
+            "module_facts.module_4.introduction.1"
+          ],
+          "introduction_2_body_occ3": [
+            "module_facts.module_5.introduction.1"
+          ],
+          "introduction_3_body_occ1": [
+            "module_facts.module_4.introduction.2"
+          ],
+          "introduction_3_body_occ2": [
+            "module_facts.module_5.introduction.2"
+          ],
+          "power_consumption_1_body_occ1": [
+            "module_facts.module_6.power_consumption.0"
+          ],
+          "power_consumption_1_body_occ2": [
+            "module_facts.module_6.power_consumption.0"
+          ],
+          "programme_code_line": [
+            "programme_code_line"
+          ],
+          "t0_document_no": [
+            "APPLICATION_AUTHORITY_INVALID"
+          ],
+          "pru_subtitle_textbox": [
+            "proposal_subtitle"
+          ],
+          "pru_subtitle_textbox_2": [
+            "proposal_subtitle"
+          ],
+          "module_collection": [
+            "SECTION_GROUP_NEEDS_INPUT: {'path': 'module_collection'}"
+          ]
+        },
+        "control_metadata_leaks_by_slot": {},
+        "input_shape_errors": []
+      },
+      "gate_3": {
+        "gate": "GENERATION_GROUNDING",
+        "status": "NOT_EVALUATED"
+      },
+      "highest_priority_unresolved_gate": "INPUT_FACT_COMPLETENESS"
+    },
+    "required_paths": [
+      "module_facts.module_1.integration.0",
+      "module_facts.module_1.integration.1",
+      "module_facts.module_1.integration.2",
+      "module_facts.module_1.integration.3",
+      "module_facts.module_1.introduction.0",
+      "module_facts.module_1.introduction.1",
+      "module_facts.module_2.integration.0",
+      "module_facts.module_2.integration.1",
+      "module_facts.module_2.integration.2",
+      "module_facts.module_2.introduction.0",
+      "module_facts.module_3.integration.0",
+      "module_facts.module_3.integration.1",
+      "module_facts.module_3.integration.2",
+      "module_facts.module_3.integration.3",
+      "module_facts.module_3.integration.4",
+      "module_facts.module_3.introduction.0",
+      "module_facts.module_4.integration.0",
+      "module_facts.module_4.integration.1",
+      "module_facts.module_4.integration.2",
+      "module_facts.module_4.integration.3",
+      "module_facts.module_4.integration.4",
+      "module_facts.module_4.integration.5",
+      "module_facts.module_4.integration.6",
+      "module_facts.module_4.integration.7",
+      "module_facts.module_4.introduction.0",
+      "module_facts.module_4.introduction.1",
+      "module_facts.module_4.introduction.2",
+      "module_facts.module_5.integration.0",
+      "module_facts.module_5.integration.1",
+      "module_facts.module_5.introduction.0",
+      "module_facts.module_5.introduction.1",
+      "module_facts.module_5.introduction.2",
+      "module_facts.module_6.bill_of_materials_bom.0",
+      "module_facts.module_6.integration.0",
+      "module_facts.module_6.integration.1",
+      "module_facts.module_6.integration.2",
+      "module_facts.module_6.integration.3",
+      "module_facts.module_6.integration.4",
+      "module_facts.module_6.integration.5",
+      "module_facts.module_6.integration.6",
+      "module_facts.module_6.integration.7",
+      "module_facts.module_6.introduction.0",
+      "module_facts.module_6.power_consumption.0",
+      "objective",
+      "programme",
+      "programme_code_line",
+      "proposal_subtitle",
+      "purpose",
+      "reference",
+      "scope"
+    ]
+  },
+  {
+    "path": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\tests\\fixtures\\qa_architecture\\independent_pru_2_0_9.json",
+    "sha256": "0f1b2dc2ba457c489a776af89eb433dd5ae05aeed1e505128bed63898f18171d",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "lifecycle": "DRAFT",
+    "source_name_does_not_select_template": true,
+    "input_completeness": {
+      "certification_policy_version": "three_gate_certification_v1",
+      "gate_1": {
+        "template_id": "project_pru",
+        "template_version": "2.0.10",
+        "certification_policy_version": "three_gate_certification_v1",
+        "gate": "PACKAGE_SCHEMA_SATISFIABILITY",
+        "status": "PASS",
+        "required_selector_count": 50,
+        "representable_selector_count": 50,
+        "invalid_selector_count": 0,
+        "invalid_selectors": [],
+        "selector_results": [
+          {
+            "selector": "module_facts.module_1.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_1.introduction.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_2.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.integration.4",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_3.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.4",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.5",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.6",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.integration.7",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.introduction.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_4.introduction.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.introduction.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_5.introduction.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.bill_of_materials_bom.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.1",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.2",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.3",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.4",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.5",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.6",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.integration.7",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.introduction.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "module_facts.module_6.power_consumption.0",
+            "representable": true,
+            "resolved_type": "str",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "objective",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "programme",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "programme_code_line",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "proposal_subtitle",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "purpose",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "reference",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          },
+          {
+            "selector": "scope",
+            "representable": true,
+            "resolved_type": "str | NoneType",
+            "failure_code": null,
+            "failure_at": null,
+            "detail": null
+          }
+        ]
+      },
+      "gate_2": {
+        "gate": "INPUT_FACT_COMPLETENESS",
+        "status": "PASS",
+        "missing_by_slot": {},
+        "control_metadata_leaks_by_slot": {},
+        "input_shape_errors": []
+      },
+      "gate_3": {
+        "gate": "GENERATION_GROUNDING",
+        "status": "NOT_EVALUATED"
+      },
+      "highest_priority_unresolved_gate": null
+    },
+    "required_paths": [
+      "module_facts.module_1.integration.0",
+      "module_facts.module_1.integration.1",
+      "module_facts.module_1.integration.2",
+      "module_facts.module_1.integration.3",
+      "module_facts.module_1.introduction.0",
+      "module_facts.module_1.introduction.1",
+      "module_facts.module_2.integration.0",
+      "module_facts.module_2.integration.1",
+      "module_facts.module_2.integration.2",
+      "module_facts.module_2.introduction.0",
+      "module_facts.module_3.integration.0",
+      "module_facts.module_3.integration.1",
+      "module_facts.module_3.integration.2",
+      "module_facts.module_3.integration.3",
+      "module_facts.module_3.integration.4",
+      "module_facts.module_3.introduction.0",
+      "module_facts.module_4.integration.0",
+      "module_facts.module_4.integration.1",
+      "module_facts.module_4.integration.2",
+      "module_facts.module_4.integration.3",
+      "module_facts.module_4.integration.4",
+      "module_facts.module_4.integration.5",
+      "module_facts.module_4.integration.6",
+      "module_facts.module_4.integration.7",
+      "module_facts.module_4.introduction.0",
+      "module_facts.module_4.introduction.1",
+      "module_facts.module_4.introduction.2",
+      "module_facts.module_5.integration.0",
+      "module_facts.module_5.integration.1",
+      "module_facts.module_5.introduction.0",
+      "module_facts.module_5.introduction.1",
+      "module_facts.module_5.introduction.2",
+      "module_facts.module_6.bill_of_materials_bom.0",
+      "module_facts.module_6.integration.0",
+      "module_facts.module_6.integration.1",
+      "module_facts.module_6.integration.2",
+      "module_facts.module_6.integration.3",
+      "module_facts.module_6.integration.4",
+      "module_facts.module_6.integration.5",
+      "module_facts.module_6.integration.6",
+      "module_facts.module_6.integration.7",
+      "module_facts.module_6.introduction.0",
+      "module_facts.module_6.power_consumption.0",
+      "objective",
+      "programme",
+      "programme_code_line",
+      "proposal_subtitle",
+      "purpose",
+      "reference",
+      "scope"
+    ]
+  }
+]

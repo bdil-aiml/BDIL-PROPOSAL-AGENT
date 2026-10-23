@@ -1,0 +1,209 @@
+[
+  {
+    "component": "Input Normalizer and Extractor",
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/user_input.py",
+      "src/proposal_ai_agent/application/brief_input.py",
+      "src/proposal_ai_agent/ingestion/parser.py",
+      "src/proposal_ai_agent/ingestion/pdf_parser.py"
+    ],
+    "evidence_scope": "Known-label/structured text tests passed; full PDF/DOCX extraction not separately exercised."
+  },
+  {
+    "component": "ProjectFacts and FactSelector",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/project_facts.py",
+      "src/proposal_ai_agent/template_architecture/runtime.py"
+    ],
+    "evidence_scope": "Synthetic generation and known-label tests; no claim of real-content factual certification."
+  },
+  {
+    "component": "GenerationBlockPlanner and PromptEngine",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/generation_block_planner.py",
+      "src/proposal_ai_agent/template_architecture/runtime.py",
+      "src/proposal_ai_agent/template_architecture/prompt_engine/renderer.py"
+    ],
+    "evidence_scope": "Synthetic independent compiler/planner/runtime generation acceptance."
+  },
+  {
+    "component": "Claude provider integration",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/anthropic.py",
+      "src/proposal_ai_agent/template_architecture/provider_retry.py"
+    ],
+    "evidence_scope": "Configuration, mocked bounded failure contracts, token accounting and authorization gates only; live API unverified."
+  },
+  {
+    "component": "Optional RAG",
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/proposal_generation/style_retriever_factory.py",
+      "src/proposal_ai_agent/proposal_generation/style_rag_runtime.py",
+      "src/proposal_ai_agent/template_architecture/style_authoring.py"
+    ],
+    "evidence_scope": "Offline status/fallback/cache firewall tests passed; no live Qdrant/corpus retrieval."
+  },
+  {
+    "component": "Grounding and Validation",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/benchmark.py",
+      "src/proposal_ai_agent/template_architecture/quantitative_provenance.py",
+      "src/proposal_ai_agent/template_architecture/validated_generation.py"
+    ],
+    "evidence_scope": "Offline grounding/contract tests and synthetic generation only."
+  },
+  {
+    "component": "Content Repair",
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/validated_generation.py"
+    ],
+    "evidence_scope": "Repair code retained; recorded checkpoint repair regression depends on excluded runtime history; full repair workflow not certified."
+  },
+  {
+    "component": "DOCX Publisher",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/publisher.py",
+      "src/proposal_ai_agent/proposal_generation/publishing/openxml_editor.py"
+    ],
+    "evidence_scope": "Synthetic DOCX publication, slot editing and byte-preserving rollback tests passed; Word visual rendering unverified."
+  },
+  {
+    "component": "Dynamic and nested tables",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/repeat_rows.py",
+      "src/proposal_ai_agent/template_architecture/section_groups.py"
+    ],
+    "evidence_scope": "Synthetic 1/3/50-row generation and PRU DRAFT nested-row/invalid-input tests."
+  },
+  {
+    "component": "TemplateCompiler and TemplateRegistry",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/compiler.py",
+      "src/proposal_ai_agent/template_architecture/registry.py"
+    ],
+    "evidence_scope": "Synthetic compilation/onboarding; all four exact DRAFTs hash-load and analyze."
+  },
+  {
+    "component": "Human Review",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/application/services/proposal_human_review_service.py"
+    ],
+    "evidence_scope": "Offline approval atomicity, CSRF, manual editing and revision tests."
+  },
+  {
+    "component": "Document preview and targeted editing",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/application/services/proposal_human_review_service.py",
+      "src/proposal_ai_agent/api/routes/proposals.py"
+    ],
+    "evidence_scope": "Published-DOCX preview, one-slot manual edit, stale edit rejection and released-byte rollback tests; browser visual UI unverified."
+  },
+  {
+    "component": "Application caches and checkpoint/resume",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/template_architecture/checkpoint.py",
+      "src/proposal_ai_agent/template_architecture/anthropic_prompt_cache.py",
+      "src/proposal_ai_agent/application/services/idempotency_service.py"
+    ],
+    "evidence_scope": "Offline interruption/resume guards, prompt cache and idempotency tests; separate embedding cache paths remain unverified."
+  },
+  {
+    "component": "Token usage and spending guard",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/application/anthropic_pricing.py",
+      "src/proposal_ai_agent/application/provider_accounting.py",
+      "src/proposal_ai_agent/application/services/usage_service.py",
+      "src/proposal_ai_agent/application/services/spend_budget.py"
+    ],
+    "evidence_scope": "Recorded usage tests and offline reservations/consent/ambiguous-send/concurrency checks. Advisory spend target requires explicit consent above target; not an unconditional hard ceiling."
+  },
+  {
+    "component": "SQLite persistence",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/application/persistence/db.py"
+    ],
+    "evidence_scope": "Independent database startup and application integration tests. Existing databases not migrated."
+  },
+  {
+    "component": "Authentication and security",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/application/auth/service.py",
+      "src/proposal_ai_agent/application/auth/csrf.py",
+      "src/proposal_ai_agent/application/auth/users.py",
+      "src/proposal_ai_agent/api/auth_middleware.py"
+    ],
+    "evidence_scope": "Tested login/account lifecycle, ownership, CSRF and approval boundaries; scoped regression evidence, not comprehensive security certification."
+  },
+  {
+    "component": "FastAPI",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/api/app.py",
+      "src/proposal_ai_agent/api/routes/proposals.py",
+      "src/proposal_ai_agent/api/routes/templates.py",
+      "src/proposal_ai_agent/api/routes/operations.py"
+    ],
+    "evidence_scope": "TestClient startup/health/schema/auth and workflow route integration; import root verified."
+  },
+  {
+    "component": "Existing working UI",
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/web/routes.py",
+      "src/proposal_ai_agent/web/templates/human_review_workspace.html"
+    ],
+    "evidence_scope": "Existing Jinja/static assets retained and login HTTP verified; browser rendering and interactive visual flows not tested."
+  },
+  {
+    "component": "Future-template onboarding",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [
+      "src/proposal_ai_agent/application/services/template_admin_service.py",
+      "src/proposal_ai_agent/application/services/guided_review_service.py",
+      "src/proposal_ai_agent/template_architecture/registration_inspector.py"
+    ],
+    "evidence_scope": "Independent synthetic template upload/review/compile/generate; never activates four candidate packages."
+  },
+  {
+    "component": "Essential tests and sample inputs",
+    "status": "VERIFIED_WORKING",
+    "source_repository": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+    "source_files": [],
+    "evidence_scope": "Portable offline suite with explicit historical dependency skips; examples/synthetic_project_facts.json is synthetic input, not approved BOM authority."
+  }
+]

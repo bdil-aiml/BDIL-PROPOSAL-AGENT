@@ -1,0 +1,12 @@
+{
+  "status": "UNREGISTERED_LAYOUT_REVIEW_PROPOSAL",
+  "source": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\template_registry\\shipping_policy_central\\2.0.2\\template.docx",
+  "source_sha256": "884549c09931a03b36da6a2d9e16ed1eb809f7f0bbb5a9c0c4e363f7415c87bd",
+  "proposal": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\output\\final_completion\\shipping_render\\layout_correction_proposal.docx",
+  "proposal_sha256": "13adc230575eab941aeecab04c1fbc1916d9ee2ad9fd8c612cf08187dc5dbb6f",
+  "change": "Remove only empty standalone manual-page-break paragraph immediately before Phase I",
+  "paragraph_index_zero_based": 123,
+  "registered": false,
+  "approved": false,
+  "activated": false
+}

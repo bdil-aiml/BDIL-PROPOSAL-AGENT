@@ -1,0 +1,32 @@
+{
+  "artifact_hashes": {
+    "template.docx": "1880d2438dd0e0c1934935d660712096f255884a9956dd9db06f046d870c6b76",
+    "structural_ir.json": "c872f341d5719ec06203b4fc9885bf9c36600776c802c977116c29fe8a461a89",
+    "semantic_ir.json": "3c4ff6b07d0635ee447a675c86307aadb1961eeb4f31c930b84ba4ca9bcd35f4",
+    "slots.json": "26b5c324510177964e1872db7b39f2fa43fe0418c8a6098dfd7237d7c071297d",
+    "bindings.json": "5a41b0c5909822d4c5f653e34ffa2b357367aa7a61889807a223c8f8946c7cb7",
+    "requirements.json": "1a82e5e7f9a364e639b224536f5db04a0c6850491a62cdfbfed3f99048b5982d"
+  },
+  "coverage_resolution": {
+    "decision_hash": "e229d3d311306b17f5c71fae78a7b3a077c432f9abad06c41c4f422bf8d84a6a",
+    "decision_path": "artifacts/certification/project_pru_2.0.8_coverage_resolution.json",
+    "replaces_version": "2.0.4"
+  },
+  "identity": {
+    "created_at": "2026-10-13T11:30:49Z",
+    "registration_status": "DRAFT",
+    "review_version": "pru_2_0_10_draft_tblheader_end_float_remediation",
+    "source_template_filename": "template.docx",
+    "template_hash": "1880d2438dd0e0c1934935d660712096f255884a9956dd9db06f046d870c6b76",
+    "template_id": "project_pru",
+    "template_version": "2.0.10"
+  },
+  "package_hash": "b64ddd01c1075b7df2c32daf0a5405484aa13182371040c05fe8f26397f731c2",
+  "package_hash_version": "2",
+  "prompt_contract_version": "1",
+  "selector_resolution": {
+    "decision_hash": "1a6a3d90f047022a3fbb5f695f40a33df6507e5d1697a2d92764248e60e5cc4f",
+    "decision_path": "artifacts/certification/project_pru_2.0.8_selector_resolution.json",
+    "replaces_version": "2.0.4"
+  }
+}

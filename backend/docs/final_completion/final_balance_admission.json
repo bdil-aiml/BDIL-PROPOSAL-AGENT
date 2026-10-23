@@ -1,0 +1,7 @@
+{
+  "observed_provider_balance_usd": "19.28",
+  "source": "https://platform.claude.com/settings/billing",
+  "local_exposure_usd": "0.000000",
+  "remaining_admissible_usd": "8.000000",
+  "claims_reset": false
+}

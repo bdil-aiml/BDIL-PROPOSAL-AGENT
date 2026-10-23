@@ -1,0 +1,9 @@
+{
+  "checked_at": 1792738376.0044928,
+  "model": "claude-sonnet-5",
+  "key_present": true,
+  "key_fingerprint": "db1ac4139c977367622a1ae8694f34e6557699cb1da4bd9fccdd9c5c578823ba",
+  "workspace_configured": true,
+  "paid_calls": 0,
+  "http_status": 401
+}

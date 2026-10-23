@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "passed": 462,
+    "failed": 0,
+    "skipped": 0,
+    "error": 5,
+    "blocked_provider_attempts": []
+  },
+  "portable_target": {
+    "passed": 434,
+    "failed": 0,
+    "skipped": 33,
+    "error": 0,
+    "blocked_provider_attempts": []
+  },
+  "copied_source_file_count": 407,
+  "excluded_git_visible_source_files": 748,
+  "excluded_categories": {
+    "duplicate_secondary_source": 524,
+    "unselected_tests_or_fixtures": 80,
+    "historical_artifacts_docs_or_tools": 57,
+    "unreachable_or_legacy_source": 17,
+    "historical_templates": 70
+  },
+  "original_repositories_preserved": [
+    {
+      "root": "C:\\HITANSHU\\proposal_ai_agent_milestone1",
+      "head_before": "4ae0388f1eea0d5ece52667b5ec12f5277de2fd1",
+      "head_after": "4ae0388f1eea0d5ece52667b5ec12f5277de2fd1",
+      "changed_original_files": []
+    },
+    {
+      "root": "C:\\HITANSHU\\proposal_ai_agent_milestone2",
+      "head_before": "77e8f70b2197cfe3c836a19c487b6e1b2f6f6bea",
+      "head_after": "77e8f70b2197cfe3c836a19c487b6e1b2f6f6bea",
+      "changed_original_files": []
+    }
+  ],
+  "paid_provider_calls": 0,
+  "runnable_scope": "Backend/UI startup and synthetic offline workflows. Four DRAFT candidate families are not approved/active production generation templates."
+}

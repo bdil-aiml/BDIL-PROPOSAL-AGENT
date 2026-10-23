@@ -1,0 +1,103 @@
+{
+  "backend": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend",
+  "snapshot": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\_rollback\\20261023_113519",
+  "snapshot_file_count": 390,
+  "moved_top_level_entries": [
+    ".env.example",
+    ".gitignore",
+    "artifacts",
+    "deploy",
+    "docs",
+    "examples",
+    "pyproject.toml",
+    "README.md",
+    "requirements.lock",
+    "requirements.txt",
+    "runtime_plans",
+    "scripts",
+    "src",
+    "template_registry",
+    "tests"
+  ],
+  "changed_snapshot_files": [
+    {
+      "path": "pyproject.toml",
+      "status": "changed"
+    },
+    {
+      "path": "docs/smoke.json",
+      "status": "changed"
+    },
+    {
+      "path": "scripts/verify_checkout.py",
+      "status": "changed"
+    },
+    {
+      "path": "tests/test_backend_interfaces.py",
+      "status": "changed"
+    },
+    {
+      "path": "tests/test_destination_aware_released_download.py",
+      "status": "changed"
+    },
+    {
+      "path": "tests/test_json_review_csrf.py",
+      "status": "changed"
+    },
+    {
+      "path": "tests/test_submission_idempotency.py",
+      "status": "changed"
+    },
+    {
+      "path": "src/proposal_ai_agent/api/app.py",
+      "status": "changed"
+    },
+    {
+      "path": "src/proposal_ai_agent/api/auth_middleware.py",
+      "status": "changed"
+    }
+  ],
+  "immutable_template_files_verified": 28,
+  "baseline": {
+    "passed": 434,
+    "skipped": 33
+  },
+  "full_regression": {
+    "passed": 415,
+    "failed": 19,
+    "skipped": 33,
+    "errors": 0
+  },
+  "focused_security_tests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "historical_skip_map_unchanged": true,
+  "imports": [
+    "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\src\\proposal_ai_agent"
+  ],
+  "api_operations": 19,
+  "endpoints": [
+    "GET /api/health",
+    "GET /api/templates",
+    "GET /api/templates/{template_id}/{version}/input-contract",
+    "POST /api/proposals/analyze",
+    "POST /api/proposals",
+    "GET /api/proposals/{job_id}",
+    "GET /api/proposals/{job_id}/artifact",
+    "GET /api/proposals/{job_id}/review",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/approve",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/rewrite",
+    "POST /api/proposals/{job_id}/review/approve-document",
+    "POST /api/proposals/{job_id}/review/reject-document",
+    "GET /api/proposals/{job_id}/review/preview",
+    "GET /api/proposals/{job_id}/review/revisions",
+    "POST /api/proposals/{job_id}/review/revisions/{revision_id}/rollback",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/manual-edit",
+    "POST /api/proposals/{job_id}/review/slots/{slot_id}/correct-fact",
+    "GET /api/usage",
+    "GET /api/admin/templates"
+  ],
+  "production_ready": false,
+  "paid_provider_calls": 0
+}

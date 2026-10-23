@@ -1,0 +1,8 @@
+{
+  "http_status": 200,
+  "request_id": "req_011CgJpKFGNabjL763nnwJCP",
+  "configured_model": "claude-sonnet-5",
+  "model_available": true,
+  "credential_source": "explicit backend/.env constructor; global environment unchanged",
+  "paid_calls": 0
+}

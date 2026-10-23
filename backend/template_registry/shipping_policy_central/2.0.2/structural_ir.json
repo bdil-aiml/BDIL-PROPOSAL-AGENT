@@ -1,0 +1,2607 @@
+{
+  "headings": [
+    {
+      "heading_id": "heading_001",
+      "text": "Executive Summary",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 26,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_002",
+      "text": "About BDIL",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 32,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_003",
+      "text": "Legacy and Transformation",
+      "level": 2,
+      "parent_heading_id": "heading_002",
+      "body_index": 33,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_004",
+      "text": "An Integrated Defence & Maritime Ecosystem",
+      "level": 2,
+      "parent_heading_id": "heading_002",
+      "body_index": 37,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_005",
+      "text": "Past Projects",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 45,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_006",
+      "text": "Strategic Rationale & Alignment",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 73,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_007",
+      "text": "Maritime Amrit Kaal Vision 2047",
+      "level": 2,
+      "parent_heading_id": "heading_006",
+      "body_index": 74,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_008",
+      "text": "Preferred Locations",
+      "level": 2,
+      "parent_heading_id": "heading_006",
+      "body_index": 82,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_009",
+      "text": "Project Vision",
+      "level": 2,
+      "parent_heading_id": "heading_006",
+      "body_index": 84,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_010",
+      "text": "Strategic Objectives",
+      "level": 2,
+      "parent_heading_id": "heading_006",
+      "body_index": 86,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_011",
+      "text": "Aligning with the Hon'ble Defence Minister's Vision",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 95,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_012",
+      "text": "The Project — {{ project_name }}",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 107,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_013",
+      "text": "Shipyard Facilities & Equipment",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 112,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_014",
+      "text": "Ancillary & Ecosystem Units (100 Acres)",
+      "level": 2,
+      "parent_heading_id": "heading_013",
+      "body_index": 123,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_015",
+      "text": "Phase I",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 127,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_016",
+      "text": "a) Scope",
+      "level": 2,
+      "parent_heading_id": "heading_015",
+      "body_index": 128,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_017",
+      "text": "b) Funding Plan",
+      "level": 2,
+      "parent_heading_id": "heading_015",
+      "body_index": 134,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_018",
+      "text": "Execution Team & Leadership",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 147,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_019",
+      "text": "Site, Infrastructure & Partnership Ask",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 153,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_020",
+      "text": "Partnership Sought from the Government of India",
+      "level": 2,
+      "parent_heading_id": "heading_019",
+      "body_index": 156,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_021",
+      "text": "Expected Economic & Strategic Impact",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 163,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_022",
+      "text": "Conclusion",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 172,
+      "style": "Heading1"
+    }
+  ],
+  "paragraph_regions": [
+    {
+      "region_id": "paragraph_0000",
+      "package_part": "word/document.xml",
+      "body_index": 0,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "67eb825a1395d41f75f21fef2b327cab941994cb673184ebef8b3db512ad606a"
+    },
+    {
+      "region_id": "paragraph_0001",
+      "package_part": "word/document.xml",
+      "body_index": 1,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "63f2f09eed478ea35d7e406d2206d9d589257cab19b8e304771da04756a33c2a"
+    },
+    {
+      "region_id": "paragraph_0002",
+      "package_part": "word/document.xml",
+      "body_index": 2,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "63e93a50cc4fec713a23b1988c37e5a8141ebc1e6cee14c9fcbd3c0d140de58b"
+    },
+    {
+      "region_id": "paragraph_0003",
+      "package_part": "word/document.xml",
+      "body_index": 3,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "954eb5fbc0d11c99b987fe8b3f6a0b4ffcf21cbd0378c0e671f3ddf95af697d4"
+    },
+    {
+      "region_id": "paragraph_0004",
+      "package_part": "word/document.xml",
+      "body_index": 4,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "e2c0a6a0b0792b4f3cb257b7fb62fd0fe98ff3d03d8db39ac0aea8a3ff1b03ac"
+    },
+    {
+      "region_id": "paragraph_0005",
+      "package_part": "word/document.xml",
+      "body_index": 5,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "4a1b0aefbd64ba5aada3d77b75a0501e8be0de97f6b0cb59d2db70dfec67baa2"
+    },
+    {
+      "region_id": "paragraph_0006",
+      "package_part": "word/document.xml",
+      "body_index": 6,
+      "text": "BHARATI DEFENCE AND INFRASTRUCTURE LIMITED",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "ec910c3a8ac0abcc425607092b8534fff45f7db7f3634b71ce0e54966de507d7"
+    },
+    {
+      "region_id": "paragraph_0007",
+      "package_part": "word/document.xml",
+      "body_index": 7,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "85dfc0257d421c5499fdf90fcb1f3bec791da2843c785a30649cc90b19356d4e"
+    },
+    {
+      "region_id": "paragraph_0008",
+      "package_part": "word/document.xml",
+      "body_index": 8,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "893c88f03b4cb9177a54c07acf8317ed26cd2814934b063c754f0d01b3566227"
+    },
+    {
+      "region_id": "paragraph_0009",
+      "package_part": "word/document.xml",
+      "body_index": 9,
+      "text": "PROPOSAL FOR A {{ project_name }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "a6351374ed4046a7d19598b0d8675a246fd790fda851fedc1a149a426e3a8acf"
+    },
+    {
+      "region_id": "paragraph_0010",
+      "package_part": "word/document.xml",
+      "body_index": 10,
+      "text": "{{ recipient_jurisdiction }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "9ecf2ae3de155626ea821dcaa4973f8ec9cf9d233f157a27c390a46623df419c"
+    },
+    {
+      "region_id": "paragraph_0011",
+      "package_part": "word/document.xml",
+      "body_index": 11,
+      "text": "Submitted for the kind consideration of",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "fcd5f63ea6b1d8f521750ba659e5bd03b66d45714d2e622945c85cee312f29a4"
+    },
+    {
+      "region_id": "paragraph_0012",
+      "package_part": "word/document.xml",
+      "body_index": 12,
+      "text": "{{ recipient_name_title }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "e86cbe91ba0d985c1f0731b43be9c18c8733ff32f1e10b918bcffa4958df3a30"
+    },
+    {
+      "region_id": "paragraph_0013",
+      "package_part": "word/document.xml",
+      "body_index": 13,
+      "text": "{{ recipient_channel }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "ccda330d9449bf51de5559e4b00115c730b5f9084fd81b8482dd535eb5ab3cc4"
+    },
+    {
+      "region_id": "paragraph_0014",
+      "package_part": "word/document.xml",
+      "body_index": 14,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "80f5224abf2cab1e220b851b219597181555211d97b6a487a8dcaf058b67547e"
+    },
+    {
+      "region_id": "paragraph_0015",
+      "package_part": "word/document.xml",
+      "body_index": 15,
+      "text": "Submitted by",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "7e7d30d768417695a084c6e66229c6bd1ef9cbca63d8b262c3a55756a5ff561c"
+    },
+    {
+      "region_id": "paragraph_0016",
+      "package_part": "word/document.xml",
+      "body_index": 16,
+      "text": "Sandeep Agarwal, Managing Director",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "3b3694eb7209a4dc8a31a6fd65bf55685386e3b7231fb2752a4cab847544b656"
+    },
+    {
+      "region_id": "paragraph_0017",
+      "package_part": "word/document.xml",
+      "body_index": 17,
+      "text": "Bharati Defence and Infrastructure Limited",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "ec707f884969c5e0fa4db61eb997612eff261b858eae9fcfb08fbc977d077afe"
+    },
+    {
+      "region_id": "paragraph_0018",
+      "package_part": "word/document.xml",
+      "body_index": 18,
+      "text": "1001 Quantum Tower, Rumbaugh Lane, Malad (West), Mumbai – 400 064",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "5edcb0eaea6596e5501cd4d39eff7838a5faceb2c32bb73bbdaeb2d638c01da5"
+    },
+    {
+      "region_id": "paragraph_0019",
+      "package_part": "word/document.xml",
+      "body_index": 19,
+      "text": "sandeep.agarwal@bharatidefence.com | +91-9560313944 | www.bharatidefence.com",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "3f20febe3ce880ad33658cb270d05c66ca699e6257764dff4966678d0e4b0b9d"
+    },
+    {
+      "region_id": "paragraph_0020",
+      "package_part": "word/document.xml",
+      "body_index": 20,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "6bc03f2cd4f79db658228c84aac0e0e9b91a0ede0c73eb5a136dbc7e79917e7f"
+    },
+    {
+      "region_id": "paragraph_0021",
+      "package_part": "word/document.xml",
+      "body_index": 21,
+      "text": "STRICTLY PRIVATE & CONFIDENTIAL",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "13fa19b419389920377cf5d0e2be5e36051e518587fc358c503fc4285759a1f7"
+    },
+    {
+      "region_id": "paragraph_0022",
+      "package_part": "word/document.xml",
+      "body_index": 22,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "ccb0f8e5aee16b87140f5603a230b4ba2f1750805774230b48c7e5b52bb809f9"
+    },
+    {
+      "region_id": "paragraph_0023",
+      "package_part": "word/document.xml",
+      "body_index": 23,
+      "text": "TABLE OF CONTENTS",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "4e1a263f9a5054a3ecfecb4e38b5f3cddc5202c4b5080b4db153d2d8fdac26e5"
+    },
+    {
+      "region_id": "paragraph_0025",
+      "package_part": "word/document.xml",
+      "body_index": 25,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "fcb66e77b90cf9f41216c3e0785bfe2ae198592a20cc83fdc4e58f3cc4507dbf"
+    },
+    {
+      "region_id": "paragraph_0026",
+      "package_part": "word/document.xml",
+      "body_index": 26,
+      "text": "Executive Summary",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "fb0481a20b733edcceb5c2d3042d632e55b6e84c6e4674cd411a921c0069db85"
+    },
+    {
+      "region_id": "paragraph_0027",
+      "package_part": "word/document.xml",
+      "body_index": 27,
+      "text": "{{ executive_summary_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "7fdff858989ef6ec0d6580e119ccae2c9465ce46f528ca46230a683648975c7b"
+    },
+    {
+      "region_id": "paragraph_0028",
+      "package_part": "word/document.xml",
+      "body_index": 28,
+      "text": "{{ executive_summary_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "5c807621793c67000e0256bf6e8fac703d693dd05ab37f3e1775221a14cccb0c"
+    },
+    {
+      "region_id": "paragraph_0029",
+      "package_part": "word/document.xml",
+      "body_index": 29,
+      "text": "{{ executive_summary_3 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "ac50cea79a859ce978bdd808d75b071eba2ae5e01d6cdce39cf998a8751a3ec5"
+    },
+    {
+      "region_id": "paragraph_0030",
+      "package_part": "word/document.xml",
+      "body_index": 30,
+      "text": "{{ executive_summary_4 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "26c8cddbe570fe23a9becc536ca1636ac830a89189d9947ba230aa62883e29c9"
+    },
+    {
+      "region_id": "paragraph_0031",
+      "package_part": "word/document.xml",
+      "body_index": 31,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "0326a1c43198f53382300d2da6ca415c519aaba1a205062aab065dd7b5b3437b"
+    },
+    {
+      "region_id": "paragraph_0032",
+      "package_part": "word/document.xml",
+      "body_index": 32,
+      "text": "About BDIL",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "b1948cc6d4ac6a4fd475b2e6754b7f6fc5e9963e3c6e73866e7dd62e7c2a0364"
+    },
+    {
+      "region_id": "paragraph_0033",
+      "package_part": "word/document.xml",
+      "body_index": 33,
+      "text": "Legacy and Transformation",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "5c95e35d8b66a6254f00535771b2ba045adbb4819d1cdb648835f5134eec6c91"
+    },
+    {
+      "region_id": "paragraph_0034",
+      "package_part": "word/document.xml",
+      "body_index": 34,
+      "text": "Founded in 1976 as Bharati Shipyard Limited (BSL), by two Naval architects from IIT Kharagpur, the company emerged as one of India's leading private shipbuilders, delivering 250+ complex vessels including barges, jack-up rigs, offshore support vessels, patrol craft, interceptor boats and naval platforms. Over nearly five decades, BSL built a strong reputation in shipbuilding, heavy marine fabrication, and defence-related engineering.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "e4b6fa4a638cff818bed970182afddc4f6760c916ec97bde2522696757671691"
+    },
+    {
+      "region_id": "paragraph_0035",
+      "package_part": "word/document.xml",
+      "body_index": 35,
+      "text": "Around a decade ago, a sharp, industry-wide increase in crude oil prices reduced demand for offshore platforms and marine infrastructure. With declining revenues and high debt obligations, the company entered insolvency and was eventually liquidated, a fate shared by several shipbuilders globally during that downturn.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "4098fb46242a4e7cc2c6cdf51a4f9c7a1b4486d2fa713bdcb8cb0c7cb57a6977"
+    },
+    {
+      "region_id": "paragraph_0036",
+      "package_part": "word/document.xml",
+      "body_index": 36,
+      "text": "In 2015 had already been renamed Bharati Defence and Infrastructure Limited (BDIL), marking its transition from a shipbuilding-focused organization to a broader defence and infrastructure enterprise. In 2023, the company was acquired and revitalized by Sandeep Agarwal, carrying forward its engineering legacy while pivoting to next generation defence systems, including a strategic integration with Exicom Technologies India Pvt Ltd.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "5d888f1df2e84e459c29fed070929571cadbb1de82847b7cd862217e05b3e779"
+    },
+    {
+      "region_id": "paragraph_0037",
+      "package_part": "word/document.xml",
+      "body_index": 37,
+      "text": "An Integrated Defence & Maritime Ecosystem",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "4080d1b8fc8c0b75040c6869c367c6468c4a3104840775d27bdd633c15f42ce7"
+    },
+    {
+      "region_id": "paragraph_0038",
+      "package_part": "word/document.xml",
+      "body_index": 38,
+      "text": "BDIL today operates across four strategic verticals, each a centre of excellence, with their combined strength creating a force multiplier for Indian defence and maritime capability:",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "a7a45db010ed1b5e938e4ef89fec71c75012b8df4893bd9bd2cfdfe5533a69ab"
+    },
+    {
+      "region_id": "paragraph_0039",
+      "package_part": "word/document.xml",
+      "body_index": 39,
+      "text": "Bharati Maritime: Autonomous boats, maritime and offshore spectrum platforms.",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "1800123884dd22c7c863ab8d8296a917090d0a29e5460f3200c6f1700ad4dd19"
+    },
+    {
+      "region_id": "paragraph_0040",
+      "package_part": "word/document.xml",
+      "body_index": 40,
+      "text": "Bharati Unmanned: UxV platforms for ISR, kamikaze, short-range and medium-range drone operations.",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "259b952d8ccdf997c433e2a71279ce4af307c99889fe598643117a53d2deb86e"
+    },
+    {
+      "region_id": "paragraph_0041",
+      "package_part": "word/document.xml",
+      "body_index": 41,
+      "text": "Bharati Exicom: Tactical communications and networked radios.",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "28c8003ce1cef5703087b7cdbc08f75ca8374410aa41873d98b59e900e16fb5c"
+    },
+    {
+      "region_id": "paragraph_0042",
+      "package_part": "word/document.xml",
+      "body_index": 42,
+      "text": "Bharati Advance Systems: Autonomous systems and armoured platforms, winner of ADITI challenge 4.0.",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "2665f417a207fb9701a2f3f9cd08992a50d30dfd9dc91db9a061b5da4372edd2"
+    },
+    {
+      "region_id": "paragraph_0043",
+      "package_part": "word/document.xml",
+      "body_index": 43,
+      "text": "These verticals are operating and profit-making today, and their combined performance underpins BDIL's ability to support and grow the proposed shipyard business, both through operating cash flows and by strengthening the company's market valuation for capital-raising purposes (see the Funding Plan section).",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "ee2b18bbcd8260c38d254fbdfd18684e6c4190408920a3b92eaec35816e15884"
+    },
+    {
+      "region_id": "paragraph_0044",
+      "package_part": "word/document.xml",
+      "body_index": 44,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "8081a4b97d57f9a52e4d9c823d64cdabc6ef757816521b91740bac694dfa7f0b"
+    },
+    {
+      "region_id": "paragraph_0045",
+      "package_part": "word/document.xml",
+      "body_index": 45,
+      "text": "Past Projects",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "4a26c6d7b320bf740d75f53eef70fda8da8a7103733eea409bf0bdb3c4d10b18"
+    },
+    {
+      "region_id": "paragraph_0046",
+      "package_part": "word/document.xml",
+      "body_index": 46,
+      "text": "Since 1976, BDIL, then Bharati Shipyard Limited has built a five-decade track record in Indian shipbuilding, heavy marine fabrication, and defence-related engineering. Across nearly fifty years of operation, the company has delivered more than 250 complex vessels, including export, barges, jack-up rigs, offshore support vessels, patrol craft, interceptor boats and naval platforms, for both commercial and defence customers.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "e8208d01374b73daedaecfc64859ec4ea66b51beed2758c4b148bfb8fd6b45ad"
+    },
+    {
+      "region_id": "paragraph_0047",
+      "package_part": "word/document.xml",
+      "body_index": 47,
+      "text": "This body of delivered work spanning conventional shipbuilding through to specialised defence and offshore platforms forms the technical foundation on which BDIL's returning shipbuilding veterans and current leadership propose to build the new Greenfield Smart Anchor Shipyard.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "b4098b5c71c58169a829d5bfe6745828d5fa6544590036307d27d84e27ec1c83"
+    },
+    {
+      "region_id": "paragraph_0049",
+      "package_part": "word/document.xml",
+      "body_index": 49,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "3f3c73a32a6ef0cefbe6757a7f909aab286f0bb95feabe11cda3f8f7269b089d"
+    },
+    {
+      "region_id": "paragraph_0050",
+      "package_part": "word/document.xml",
+      "body_index": 50,
+      "text": "Relevant Project Experience",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "0732fe54c183d2c4b547e5ab876bf3edc46c73cd907b4b1cd858c63e5ce3b20b"
+    },
+    {
+      "region_id": "paragraph_0051",
+      "package_part": "word/document.xml",
+      "body_index": 51,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "b557993ac2f1582e663147fb59a88578fbd7046c6c2bc118aae0ac2a2346ea9c"
+    },
+    {
+      "region_id": "paragraph_0052",
+      "package_part": "word/document.xml",
+      "body_index": 52,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "9885e4f9d6a715778c09b535fa51ec3fea0a15e72c1064b858ffcf83767639cb"
+    },
+    {
+      "region_id": "paragraph_0053",
+      "package_part": "word/document.xml",
+      "body_index": 53,
+      "text": "Jack-Up Exploration Drilling Rig: First Indian-built new-generation jack-up exploration drilling rig with diesel-electric propulsion, 477-ft legs and 350-ft water-depth capability.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "997bc65ffa813dc824c4780ceb846dce3eb5ac38c009ca3f47c4f7bada72d8fe"
+    },
+    {
+      "region_id": "paragraph_0054",
+      "package_part": "word/document.xml",
+      "body_index": 54,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "382ac59e01740473cd1544618b9b5fd9ffe26bcfc2192cb2e6cef99f3c6d5a62"
+    },
+    {
+      "region_id": "paragraph_0055",
+      "package_part": "word/document.xml",
+      "body_index": 55,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "b9dda1a8cb5349a200e66bfe2a875c0d5892dbdd4516e57bdfbaf1ea51c8f2f6"
+    },
+    {
+      "region_id": "paragraph_0056",
+      "package_part": "word/document.xml",
+      "body_index": 56,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "ea7d1146074dd59450119ea20254aa67fd617a4408e81eff34fdbbd8db7d6cfd"
+    },
+    {
+      "region_id": "paragraph_0057",
+      "package_part": "word/document.xml",
+      "body_index": 57,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "6e70bae448cac347f07130afa617bd2409a1fb66f4d26980656e0a6d5f62264e"
+    },
+    {
+      "region_id": "paragraph_0058",
+      "package_part": "word/document.xml",
+      "body_index": 58,
+      "text": "Offshore Vessels: Delivered 120T/150T AHTS, Platform Supply Vessels, Diving Support Vessels and Multi-Service Vessels, including DP2/DP3 and electric-propelled platforms.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "ec9618ce995cffc52dee7f31e4280a3152d1382e307a798e4a22603f2b7d511a"
+    },
+    {
+      "region_id": "paragraph_0059",
+      "package_part": "word/document.xml",
+      "body_index": 59,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "dd6bcb0a9d5ab8d0587b7f4830bc4d78eae0a2ce228860f62ab0cf01bb844672"
+    },
+    {
+      "region_id": "paragraph_0060",
+      "package_part": "word/document.xml",
+      "body_index": 60,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "5c57fad02e180c9f28617fa81ea839deb95194698c76e1f04dffbe15c83006c8"
+    },
+    {
+      "region_id": "paragraph_0061",
+      "package_part": "word/document.xml",
+      "body_index": 61,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "ac768126544a1fb9b3b8adea40078a5dbf62b0f11539b56e30aa193f18848766"
+    },
+    {
+      "region_id": "paragraph_0062",
+      "package_part": "word/document.xml",
+      "body_index": 62,
+      "text": "Defence & Coast Guard: Experience in Coast Guard Interceptor Boats, fast craft and capability for Offshore Patrol Vessels and ancillary naval crafts.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "07ba45013518f467534e2e572b31a8318935ed82d59b6d71406dc621879350d6"
+    },
+    {
+      "region_id": "paragraph_0063",
+      "package_part": "word/document.xml",
+      "body_index": 63,
+      "text": "",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "3f6e27148d047719bc4203c8881cc07963b71d7b3237ffbca965eb56825d738f"
+    },
+    {
+      "region_id": "paragraph_0064",
+      "package_part": "word/document.xml",
+      "body_index": 64,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "74e5e32b7f8557d04e904c91aa374630359fcb0d09847a88bbcdcb084bffcc33"
+    },
+    {
+      "region_id": "paragraph_0065",
+      "package_part": "word/document.xml",
+      "body_index": 65,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "9ba45c916d66d6ab20d1c69508264dbb927b24c7c5e11ad7aa710cb6ffb4714b"
+    },
+    {
+      "region_id": "paragraph_0066",
+      "package_part": "word/document.xml",
+      "body_index": 66,
+      "text": "Specialized Vessels: Delivered specialized Ro-Ro vessels, cargo vessels, tugs and offshore support vessels, including projects for Reliance, Sea Cargo, Bourbon Offshore and other international clients.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "bcaa35d4d5f8cdd132516e9cdf218c563f776428f03c21d3345d38f833e248ed"
+    },
+    {
+      "region_id": "paragraph_0067",
+      "package_part": "word/document.xml",
+      "body_index": 67,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "2352f36b13ddf4d6658847c2a6900344448360638776293331f8fc1184c8c0f5"
+    },
+    {
+      "region_id": "paragraph_0068",
+      "package_part": "word/document.xml",
+      "body_index": 68,
+      "text": "Advanced Shipbuilding: Expertise in LNG/gas propulsion, diesel-electric systems, DP systems, customized vessel design and offshore engineering.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "c08c023781434ed173852a2149e4889c07845ac8c39d7e642297c654d18f9cb0"
+    },
+    {
+      "region_id": "paragraph_0069",
+      "package_part": "word/document.xml",
+      "body_index": 69,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "f1aafe126e4ca4ca0580662929f90c17cfa2e7776c7315acf9cd96b6d09ac759"
+    },
+    {
+      "region_id": "paragraph_0070",
+      "package_part": "word/document.xml",
+      "body_index": 70,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "24a933c62e5d70a9730be576b79276a1e02b996fb403cb6f1854fcf75be0467b"
+    },
+    {
+      "region_id": "paragraph_0071",
+      "package_part": "word/document.xml",
+      "body_index": 71,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "e5062dbfda34f6ebce48a1b24f5780d2541e845e13c76d02958a872572528b5e"
+    },
+    {
+      "region_id": "paragraph_0072",
+      "package_part": "word/document.xml",
+      "body_index": 72,
+      "text": "",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "65e80f8114ea50f77ec96b1b422e984b7cf21a0e5d8c994c05dcce33269a4cac"
+    },
+    {
+      "region_id": "paragraph_0073",
+      "package_part": "word/document.xml",
+      "body_index": 73,
+      "text": "Strategic Rationale & Alignment",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_006",
+      "fingerprint": "fdda01b7b181897efad8f9dde92d2e1d58a398b34e8fd482e6ce31c38ac19053"
+    },
+    {
+      "region_id": "paragraph_0074",
+      "package_part": "word/document.xml",
+      "body_index": 74,
+      "text": "Maritime Amrit Kaal Vision 2047",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "e2467dead5df5b9279f2731c0cb40b484bb90a6b45e07414c9852fbfa2440941"
+    },
+    {
+      "region_id": "paragraph_0075",
+      "package_part": "word/document.xml",
+      "body_index": 75,
+      "text": "{{ maritime_amrit_kaal_vision_2047_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "b96b71a884ff2b92f82dd4b5966e7d40d43b42ff1a5186001dc75c58de78a192"
+    },
+    {
+      "region_id": "paragraph_0076",
+      "package_part": "word/document.xml",
+      "body_index": 76,
+      "text": "{{ maritime_amrit_kaal_vision_2047_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "3fda00a96ce66c9615a665caee20ed61c01c096276c2680f3d113cf3687fb67f"
+    },
+    {
+      "region_id": "paragraph_0077",
+      "package_part": "word/document.xml",
+      "body_index": 77,
+      "text": "{{ maritime_amrit_kaal_vision_2047_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "94b22c38d76da79a31acca2aa9b12306f0772659ddccaba4308dbce3e250673b"
+    },
+    {
+      "region_id": "paragraph_0078",
+      "package_part": "word/document.xml",
+      "body_index": 78,
+      "text": "{{ maritime_amrit_kaal_vision_2047_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "943f213293a4bf4bea9a9b4ace5eaaeeb85572e242e8b58214cb22e540d697e3"
+    },
+    {
+      "region_id": "paragraph_0079",
+      "package_part": "word/document.xml",
+      "body_index": 79,
+      "text": "{{ maritime_amrit_kaal_vision_2047_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "ee134be0175f0990a23ad4fb4f0afa4580758709ae7d1e4523c7b23870017386"
+    },
+    {
+      "region_id": "paragraph_0080",
+      "package_part": "word/document.xml",
+      "body_index": 80,
+      "text": "{{ maritime_amrit_kaal_vision_2047_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "5656762e9311c78467da0337b56de0a7f9fb392f05b33a55702f01266dc0f120"
+    },
+    {
+      "region_id": "paragraph_0081",
+      "package_part": "word/document.xml",
+      "body_index": 81,
+      "text": "{{ maritime_amrit_kaal_vision_2047_7 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "c3cf3356fbf032d9bddeb49187c73b6137c40fb53b0c0268ebfe3f41a7d289f9"
+    },
+    {
+      "region_id": "paragraph_0082",
+      "package_part": "word/document.xml",
+      "body_index": 82,
+      "text": "Preferred Locations",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "7ff326b26eb5917065bee4dd5ca11348a305782ec06779aaffdec1928fbfc01f"
+    },
+    {
+      "region_id": "paragraph_0083",
+      "package_part": "word/document.xml",
+      "body_index": 83,
+      "text": "{{ preferred_locations_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "e844ef8328e004df273740c8215d0f3ac4ce4184fdd939ebafb9676b108c0252"
+    },
+    {
+      "region_id": "paragraph_0084",
+      "package_part": "word/document.xml",
+      "body_index": 84,
+      "text": "Project Vision",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_009",
+      "fingerprint": "607880ce37c5a2a9ab02169201a1ea923ee0aed8726f08bcdbb9b81fe9d0dc6e"
+    },
+    {
+      "region_id": "paragraph_0085",
+      "package_part": "word/document.xml",
+      "body_index": 85,
+      "text": "{{ project_vision_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_009",
+      "fingerprint": "4d8ee695142db1597606bcbf5f25546daec1967a92c2e6d79c26757b5e36077c"
+    },
+    {
+      "region_id": "paragraph_0086",
+      "package_part": "word/document.xml",
+      "body_index": 86,
+      "text": "Strategic Objectives",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "60750eacfd2dd535bb3ab3d246e008f9c4c58c5efdfaf0c716789527ec6a5fe3"
+    },
+    {
+      "region_id": "paragraph_0087",
+      "package_part": "word/document.xml",
+      "body_index": 87,
+      "text": "{{ strategic_objectives_1 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "dd9491f717257d8ec281d0a31a7f095ff69f2d602e84b30cabc1e5233021efdd"
+    },
+    {
+      "region_id": "paragraph_0088",
+      "package_part": "word/document.xml",
+      "body_index": 88,
+      "text": "{{ strategic_objectives_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "1bd648cf4feff01a70c8009c9b32b6fc56681d82a26cf3d1f9edb44be5772575"
+    },
+    {
+      "region_id": "paragraph_0089",
+      "package_part": "word/document.xml",
+      "body_index": 89,
+      "text": "{{ strategic_objectives_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "d1930d2978dd711535939efa786c090bccbe4b36578d22142645b5fc19b433bd"
+    },
+    {
+      "region_id": "paragraph_0090",
+      "package_part": "word/document.xml",
+      "body_index": 90,
+      "text": "{{ strategic_objectives_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "6962a5a2fc38812a86755f8225dd61301d8f3c68cdaff245d90eb6be6e53646f"
+    },
+    {
+      "region_id": "paragraph_0091",
+      "package_part": "word/document.xml",
+      "body_index": 91,
+      "text": "{{ strategic_objectives_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "7050a1d19f65e08b8b5db5b8e9130ac9eee81812623da2a82d3b32df6e4cf99c"
+    },
+    {
+      "region_id": "paragraph_0092",
+      "package_part": "word/document.xml",
+      "body_index": 92,
+      "text": "{{ strategic_objectives_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "ea7008df15ed92bbd646a4cca45e4c6947173384821ecb3e27497eb6f89bff0d"
+    },
+    {
+      "region_id": "paragraph_0093",
+      "package_part": "word/document.xml",
+      "body_index": 93,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "479a240342ce774b2ac8e85e6a1b2d7ecdbe0854ed9a7b429e075c089899a2ab"
+    },
+    {
+      "region_id": "paragraph_0094",
+      "package_part": "word/document.xml",
+      "body_index": 94,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "d99b38a3a42793b9b92b744b6a8b1c71240e1fc55a30a6544991264f1cfa4ce6"
+    },
+    {
+      "region_id": "paragraph_0095",
+      "package_part": "word/document.xml",
+      "body_index": 95,
+      "text": "Aligning with the Hon'ble Defence Minister's Vision",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "f3cfc4d9fce5c4ad5702664743de1f8fd823dd19f37c7b62ecde2a8807793179"
+    },
+    {
+      "region_id": "paragraph_0096",
+      "package_part": "word/document.xml",
+      "body_index": 96,
+      "text": "The Opportunity, as Set Out by the Hon'ble Raksha Mantri",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "1b501af9e1da06d7c7bf743da74ae7808ad2cc280c494d331c416478b767411e"
+    },
+    {
+      "region_id": "paragraph_0097",
+      "package_part": "word/document.xml",
+      "body_index": 97,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "b494c3a72016dc802872cabba872a11eef6fdc78f4008a0799dcab83364458be"
+    },
+    {
+      "region_id": "paragraph_0098",
+      "package_part": "word/document.xml",
+      "body_index": 98,
+      "text": "How BDIL's Project Answers This",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "761fcd9c005de43890b8b6bff38821771f6f5c527b3aac9eae1af298c9a113a6"
+    },
+    {
+      "region_id": "paragraph_0099",
+      "package_part": "word/document.xml",
+      "body_index": 99,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "0fa91f9ab1d16bd8a960bc3df084fd7ef599dda63974f463243b30409ab1830c"
+    },
+    {
+      "region_id": "paragraph_0100",
+      "package_part": "word/document.xml",
+      "body_index": 100,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "0bb44acf93a7378514100ade554d2ed0141ffe16677781e891663dc8105db7c7"
+    },
+    {
+      "region_id": "paragraph_0101",
+      "package_part": "word/document.xml",
+      "body_index": 101,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "d5c9db6faeca725d7e3b48202874ca6443e8a0ca28c98ac758c3755b22517268"
+    },
+    {
+      "region_id": "paragraph_0102",
+      "package_part": "word/document.xml",
+      "body_index": 102,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "0b06bcc180c7d1e8d38269412bddccba8a813bfebb7b3247423c36883ddd4e09"
+    },
+    {
+      "region_id": "paragraph_0103",
+      "package_part": "word/document.xml",
+      "body_index": 103,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "bb45aa3c3ae56030f22f67601ba65eb2fc60ea84080ebb3c2ec3cb8e754122d3"
+    },
+    {
+      "region_id": "paragraph_0104",
+      "package_part": "word/document.xml",
+      "body_index": 104,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_7 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "3ef77485a0eceeed79f7181c2295315161503f8e02b99d60c3460e00ae63cbcb"
+    },
+    {
+      "region_id": "paragraph_0105",
+      "package_part": "word/document.xml",
+      "body_index": 105,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_8 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "944f4b08d66556ce44844d6ad8873d1353811ee27d7e0f32f71be819cf9e5a9d"
+    },
+    {
+      "region_id": "paragraph_0106",
+      "package_part": "word/document.xml",
+      "body_index": 106,
+      "text": "{{ aligning_with_the_hon_ble_defence_minist_9 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "e6d0bee305399862077a4c282490f9e3bce1b27ad5be6b2dd46bf9c881de30d0"
+    },
+    {
+      "region_id": "paragraph_0107",
+      "package_part": "word/document.xml",
+      "body_index": 107,
+      "text": "The Project — {{ project_name }}",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_012",
+      "fingerprint": "e50b2b06c1ab15fc894cbeb4d85aa1d84d196ba33e606f6e747012a5bcd30fd1"
+    },
+    {
+      "region_id": "paragraph_0108",
+      "package_part": "word/document.xml",
+      "body_index": 108,
+      "text": "{{ the_project_a_greenfield_smart_anchor_sh_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_012",
+      "fingerprint": "b2f5a94b331d376e6810b31ed3be4fa157f49b92966d855f1ef51668be4ad811"
+    },
+    {
+      "region_id": "paragraph_0109",
+      "package_part": "word/document.xml",
+      "body_index": 109,
+      "text": "{{ the_project_a_greenfield_smart_anchor_sh_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_012",
+      "fingerprint": "2cb8b4457d141c06569f560240f3aa50d0271ed940d2166adaabdf291eeac8c8"
+    },
+    {
+      "region_id": "paragraph_0111",
+      "package_part": "word/document.xml",
+      "body_index": 111,
+      "text": "{{ the_project_a_greenfield_smart_anchor_sh_3 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_012",
+      "fingerprint": "4a5204e5260996eac7cfe253237d03ae15fafdd80d6c97bdedc439e213443b9f"
+    },
+    {
+      "region_id": "paragraph_0112",
+      "package_part": "word/document.xml",
+      "body_index": 112,
+      "text": "Shipyard Facilities & Equipment",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "2276b02e311208418588451c429af23f69e3fe58f7876597522be4051257d5de"
+    },
+    {
+      "region_id": "paragraph_0113",
+      "package_part": "word/document.xml",
+      "body_index": 113,
+      "text": "{{ shipyard_facilities_equipment_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "427f176b4b7433b0bb64c42de8f268c692d18b9151577801faa01197717b4d0c"
+    },
+    {
+      "region_id": "paragraph_0114",
+      "package_part": "word/document.xml",
+      "body_index": 114,
+      "text": "{{ shipyard_facilities_equipment_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "5c69f3d4ebdd536524516f62a41b713b189f61cbec82901115063db44217a721"
+    },
+    {
+      "region_id": "paragraph_0115",
+      "package_part": "word/document.xml",
+      "body_index": 115,
+      "text": "{{ shipyard_facilities_equipment_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "873ad020d68d200c6d54acfec23bb0b1b1154d49b0391a33c0e491f67c8679cd"
+    },
+    {
+      "region_id": "paragraph_0116",
+      "package_part": "word/document.xml",
+      "body_index": 116,
+      "text": "{{ shipyard_facilities_equipment_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "c189e0d8d337e482b38956885501eb1e0286f7f1340fc4edaa138c3fca2adac2"
+    },
+    {
+      "region_id": "paragraph_0117",
+      "package_part": "word/document.xml",
+      "body_index": 117,
+      "text": "{{ shipyard_facilities_equipment_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "58e51f73e6ac936bd0794ee7be0584d7d59ec0f9743f4abc56613cc5a3868453"
+    },
+    {
+      "region_id": "paragraph_0118",
+      "package_part": "word/document.xml",
+      "body_index": 118,
+      "text": "{{ shipyard_facilities_equipment_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "9b3860f8b562d8dfc980ca42ceb1e4c14492093b461500a3b60b3a5a4837b319"
+    },
+    {
+      "region_id": "paragraph_0119",
+      "package_part": "word/document.xml",
+      "body_index": 119,
+      "text": "{{ shipyard_facilities_equipment_7 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "89c29541d5ce45752cbdbe40e91b295439d2818291728b5b5cbaed501de9a9d0"
+    },
+    {
+      "region_id": "paragraph_0120",
+      "package_part": "word/document.xml",
+      "body_index": 120,
+      "text": "{{ shipyard_facilities_equipment_8 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "141b5f0ee8ed897652a872ec89c91379a3d3251981fdc9eae5030bac9fc53a54"
+    },
+    {
+      "region_id": "paragraph_0121",
+      "package_part": "word/document.xml",
+      "body_index": 121,
+      "text": "{{ shipyard_facilities_equipment_9 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "733c1af0073898ce00b877759f829c2a56f18a405e067b869015750271193a6a"
+    },
+    {
+      "region_id": "paragraph_0122",
+      "package_part": "word/document.xml",
+      "body_index": 122,
+      "text": "{{ shipyard_facilities_equipment_10 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "a81497e8cb916c42a80a450d36bba6fbf909d1563b4d02e155a8886d49c08af5"
+    },
+    {
+      "region_id": "paragraph_0123",
+      "package_part": "word/document.xml",
+      "body_index": 123,
+      "text": "Ancillary & Ecosystem Units (100 Acres)",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "91b0fb9d177cbe03c49a5bcf5eb52d10b8aa34d1ca0cecee458939da6a6c6a41"
+    },
+    {
+      "region_id": "paragraph_0124",
+      "package_part": "word/document.xml",
+      "body_index": 124,
+      "text": "{{ ancillary_ecosystem_units_100_acres_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "ede59dc1e16cdf9c5ffac705afefd3a11191ad44d120d9b2805d2c4da5fa27c9"
+    },
+    {
+      "region_id": "paragraph_0125",
+      "package_part": "word/document.xml",
+      "body_index": 125,
+      "text": "{{ ancillary_ecosystem_units_100_acres_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "efd67ee7e664582253ef9bc5151f3f0262eba747837582ff5fb1190656c3d636"
+    },
+    {
+      "region_id": "paragraph_0126",
+      "package_part": "word/document.xml",
+      "body_index": 126,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "bd740f51b580cf1616e241e7f7580d8be5e6162c6968610e3aa7a83d7c9fbb16"
+    },
+    {
+      "region_id": "paragraph_0127",
+      "package_part": "word/document.xml",
+      "body_index": 127,
+      "text": "Phase I",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_015",
+      "fingerprint": "b8248836c2afb604858440d2b183eb6a22c83220471a259fb45581856ecd7355"
+    },
+    {
+      "region_id": "paragraph_0128",
+      "package_part": "word/document.xml",
+      "body_index": 128,
+      "text": "a) Scope",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "1df5fabf3776d2a2f790fcc2af1cdc6c45514d7314eff0876cd9c53648b24eb7"
+    },
+    {
+      "region_id": "paragraph_0129",
+      "package_part": "word/document.xml",
+      "body_index": 129,
+      "text": "{{ a_scope_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "19f30b85ac74e3a3f584bacbad69be86d24cd4b54547fe8af5a6f3e6a7b5ff34"
+    },
+    {
+      "region_id": "paragraph_0130",
+      "package_part": "word/document.xml",
+      "body_index": 130,
+      "text": "Phase-wise Development & Funding Plan",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "ebd4797a24506fdf1a93231115226efcc2474ec5fd86606f362e7159768e16d0"
+    },
+    {
+      "region_id": "paragraph_0131",
+      "package_part": "word/document.xml",
+      "body_index": 131,
+      "text": "{{ a_scope_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "bc7ddd8a7dd05f870f1551eee96c26a4cd62c08d0a8760fd1ec5a7f01f9b2710"
+    },
+    {
+      "region_id": "paragraph_0132",
+      "package_part": "word/document.xml",
+      "body_index": 132,
+      "text": "Table 1: Investment & Timeline Overview",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "7413f9e0cdcb3bef28962b1c9bce076335cdfa107b830a050d848c915ac22f64"
+    },
+    {
+      "region_id": "paragraph_0134",
+      "package_part": "word/document.xml",
+      "body_index": 134,
+      "text": "b) Funding Plan",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "7b4a1babc7901a1c291d6673ea2144e93e4dea55c832529aa80b28267bb91f7e"
+    },
+    {
+      "region_id": "paragraph_0135",
+      "package_part": "word/document.xml",
+      "body_index": 135,
+      "text": "{{ b_funding_plan_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "990265330e54de184aac26efc21a8e5bd9cf054e7c83c0144c019c2bcb55e0f8"
+    },
+    {
+      "region_id": "paragraph_0136",
+      "package_part": "word/document.xml",
+      "body_index": 136,
+      "text": "{{ b_funding_plan_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "97f07b7b24e24e2170f9574fd09de4d32bb0228b5e5cd5248ec5364a77754b48"
+    },
+    {
+      "region_id": "paragraph_0137",
+      "package_part": "word/document.xml",
+      "body_index": 137,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "75de119467cc2b98d884bdc635c3b15f78c0e75e8445d2a685507a641d4a8cb2"
+    },
+    {
+      "region_id": "paragraph_0138",
+      "package_part": "word/document.xml",
+      "body_index": 138,
+      "text": "Valuation and Market Raise",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "e2caf5a2731c204538faa5ed3d5f789776ed6a9c53495d85b058235c6459c82a"
+    },
+    {
+      "region_id": "paragraph_0139",
+      "package_part": "word/document.xml",
+      "body_index": 139,
+      "text": "{{ b_funding_plan_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "0885ba3562c938ee448b01c4651ae654ef83ecdfae06e67ae1b53cb610d05744"
+    },
+    {
+      "region_id": "paragraph_0140",
+      "package_part": "word/document.xml",
+      "body_index": 140,
+      "text": "{{ b_funding_plan_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "5850f207650487de3bb4d70b584e9fea94200a5a5f936f835a6ac23853443862"
+    },
+    {
+      "region_id": "paragraph_0141",
+      "package_part": "word/document.xml",
+      "body_index": 141,
+      "text": "{{ b_funding_plan_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "0014d8eb4c0fbd829cfb7c89fed00c494ab8680fcb749192d5575ecae24ce233"
+    },
+    {
+      "region_id": "paragraph_0142",
+      "package_part": "word/document.xml",
+      "body_index": 142,
+      "text": "{{ b_funding_plan_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "ab432a04b468d4bcb5acf8a8b66c4b0e13753669eb34ef2771ccd397ac21a859"
+    },
+    {
+      "region_id": "paragraph_0143",
+      "package_part": "word/document.xml",
+      "body_index": 143,
+      "text": "Phase I Investment Snapshot",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "d1ae93455071c6fe6b6c4c045f610abe22304afcff002930cb2c4c6d0ff63f18"
+    },
+    {
+      "region_id": "paragraph_0145",
+      "package_part": "word/document.xml",
+      "body_index": 145,
+      "text": "{{ b_funding_plan_7 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "53d254816b59e9d7710278d0b0d62b5d05e9d3611b7348887c0bb78a13bbc0d1"
+    },
+    {
+      "region_id": "paragraph_0146",
+      "package_part": "word/document.xml",
+      "body_index": 146,
+      "text": "{{ b_funding_plan_8 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "2f2166524511398947b437a74a987bc98aea1b56db6994514486950c6626ddf1"
+    },
+    {
+      "region_id": "paragraph_0147",
+      "package_part": "word/document.xml",
+      "body_index": 147,
+      "text": "Execution Team & Leadership",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "899d33ad73953229d129954977a621af9322bbaec8d52dbaf1632eeec5fe3137"
+    },
+    {
+      "region_id": "paragraph_0148",
+      "package_part": "word/document.xml",
+      "body_index": 148,
+      "text": "{{ execution_team_leadership_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "0e93bf61ce338def66bcd09720a3915c4e31065c3424f118b656afcc830fd698"
+    },
+    {
+      "region_id": "paragraph_0149",
+      "package_part": "word/document.xml",
+      "body_index": 149,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "cbb5c77c8b6b3fa17c13aaa2aadafaa2bb44237716afdf720f755ba22e5f6ab4"
+    },
+    {
+      "region_id": "paragraph_0151",
+      "package_part": "word/document.xml",
+      "body_index": 151,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "58bb9b568c840e2235271186ef51759098c5c69a09dfe19a9f1ed29f471ceada"
+    },
+    {
+      "region_id": "paragraph_0152",
+      "package_part": "word/document.xml",
+      "body_index": 152,
+      "text": "{{ execution_team_leadership_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "6936fc88c7bd33828544fdb7f94ab0d02803b36e2d40fad09aa4772ceb6df708"
+    },
+    {
+      "region_id": "paragraph_0153",
+      "package_part": "word/document.xml",
+      "body_index": 153,
+      "text": "Site, Infrastructure & Partnership Ask",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_019",
+      "fingerprint": "01bb88965b90028b75918dcd02c53e72e1a693357ce4d95bd6e2bfb39212c428"
+    },
+    {
+      "region_id": "paragraph_0154",
+      "package_part": "word/document.xml",
+      "body_index": 154,
+      "text": "{{ site_infrastructure_partnership_ask_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_019",
+      "fingerprint": "7d96207854959366834b6ca7a1f22234d73fdca5fe00d8334662f59f5c56db66"
+    },
+    {
+      "region_id": "paragraph_0156",
+      "package_part": "word/document.xml",
+      "body_index": 156,
+      "text": "Partnership Sought from the Government of India",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "d3b6e8ba774fdb7e4651054e9dacc59c37c6d5d44190220a9cdc2010a4da155c"
+    },
+    {
+      "region_id": "paragraph_0157",
+      "package_part": "word/document.xml",
+      "body_index": 157,
+      "text": "{{ partnership_sought_from_the_government_o_1 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "a39febdf4df01287eb868e8dc0da1e841c74a1f976898f68f749808ea9ba584b"
+    },
+    {
+      "region_id": "paragraph_0158",
+      "package_part": "word/document.xml",
+      "body_index": 158,
+      "text": "{{ partnership_sought_from_the_government_o_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "59de0aef4e944c27e91361f49d4f4c052356605a45dfe3b2afb14587ab347bac"
+    },
+    {
+      "region_id": "paragraph_0159",
+      "package_part": "word/document.xml",
+      "body_index": 159,
+      "text": "{{ partnership_sought_from_the_government_o_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "abc39c1088b83e8eb953df0d7e6cdf3408ae913b9e2fe30d775d2c7ee1e05a06"
+    },
+    {
+      "region_id": "paragraph_0160",
+      "package_part": "word/document.xml",
+      "body_index": 160,
+      "text": "{{ partnership_sought_from_the_government_o_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "9af8f6a88954e446fb128a7b75a01a34124a0a7be782b249e702a5c651c8e94b"
+    },
+    {
+      "region_id": "paragraph_0161",
+      "package_part": "word/document.xml",
+      "body_index": 161,
+      "text": "{{ partnership_sought_from_the_government_o_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "64d874d0e5e03ba6e319a7063d8a30de26d93dff3fc5a6348c955198f983f6c2"
+    },
+    {
+      "region_id": "paragraph_0162",
+      "package_part": "word/document.xml",
+      "body_index": 162,
+      "text": "{{ partnership_sought_from_the_government_o_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "91182e92005a7fcd300d28f745fde16a1f3c03bd8df9f682afa62ed80c173bdd"
+    },
+    {
+      "region_id": "paragraph_0163",
+      "package_part": "word/document.xml",
+      "body_index": 163,
+      "text": "Expected Economic & Strategic Impact",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "ba0b377ddfa026bd8e2dfc4db5d7a0b7fb6775245f6a99e5707ccbbee288ceea"
+    },
+    {
+      "region_id": "paragraph_0164",
+      "package_part": "word/document.xml",
+      "body_index": 164,
+      "text": "{{ expected_economic_strategic_impact_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "d385fda8bd8f453772653827b948bfe3421ea85b1e4897fda68cc966a0bd18e7"
+    },
+    {
+      "region_id": "paragraph_0165",
+      "package_part": "word/document.xml",
+      "body_index": 165,
+      "text": "{{ expected_economic_strategic_impact_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "f27648d8a4769560f30a150778ffd348bc03833985073ea84fe183506d124698"
+    },
+    {
+      "region_id": "paragraph_0166",
+      "package_part": "word/document.xml",
+      "body_index": 166,
+      "text": "{{ expected_economic_strategic_impact_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "bd1ba45efa8b72ca6532f2cd24d9e991e1518a105baca1c4be6273bb2615b938"
+    },
+    {
+      "region_id": "paragraph_0167",
+      "package_part": "word/document.xml",
+      "body_index": 167,
+      "text": "{{ expected_economic_strategic_impact_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "f261e22ffbbe56af977f178dba4c846d4d629125c1802dfb3d415a1f11703f7f"
+    },
+    {
+      "region_id": "paragraph_0168",
+      "package_part": "word/document.xml",
+      "body_index": 168,
+      "text": "{{ expected_economic_strategic_impact_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "332752d089bd72fee676a214e7a59fec45d0b96c54f1c88bcb5d8662605583c6"
+    },
+    {
+      "region_id": "paragraph_0169",
+      "package_part": "word/document.xml",
+      "body_index": 169,
+      "text": "{{ expected_economic_strategic_impact_6 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "816255dff8f5ab60620c995819a3be7a1995ad8717077d5d6134f36269da7e2a"
+    },
+    {
+      "region_id": "paragraph_0170",
+      "package_part": "word/document.xml",
+      "body_index": 170,
+      "text": "{{ expected_economic_strategic_impact_7 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "0b4c1bea81ff37c26500cd2bda9e9b1b9c913a57ab9f95b1da54a473f4404ece"
+    },
+    {
+      "region_id": "paragraph_0171",
+      "package_part": "word/document.xml",
+      "body_index": 171,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "0a3ebd1ca3ba839254db235e1a4afed804535664559e48b2dcf8dfde9eb9091d"
+    },
+    {
+      "region_id": "paragraph_0172",
+      "package_part": "word/document.xml",
+      "body_index": 172,
+      "text": "Conclusion",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "60a4d27746a0e051e5e2544206ec384b2c2cde37097daebffd833bb034632bb3"
+    },
+    {
+      "region_id": "paragraph_0173",
+      "package_part": "word/document.xml",
+      "body_index": 173,
+      "text": "{{ conclusion_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "fa48e229026372d4ebb239cec97e1155d191761afbf83d5b71fa43512aadc1bd"
+    },
+    {
+      "region_id": "paragraph_0174",
+      "package_part": "word/document.xml",
+      "body_index": 174,
+      "text": "{{ conclusion_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "119f945b19ed07df3d188afd7932a6d5cb2b827fc264bd22cc421c8c4c47839b"
+    },
+    {
+      "region_id": "paragraph_0175",
+      "package_part": "word/document.xml",
+      "body_index": 175,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "d7218c192fe43ce80e3ca6d6c39639a0e739778cba2cac21bd3bb8b95384b9d9"
+    },
+    {
+      "region_id": "paragraph_0176",
+      "package_part": "word/document.xml",
+      "body_index": 176,
+      "text": "For and on behalf of Bharati Defence and Infrastructure Limited,",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "befca43f330634cbdfcfb01e7bc193b1cd0aa1f68c65962979c5c9e92bcb033f"
+    },
+    {
+      "region_id": "paragraph_0177",
+      "package_part": "word/document.xml",
+      "body_index": 177,
+      "text": "Sandeep Agarwal",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "1a8f461765c356d33b609319dbadb458c64f5f8dbaf60f6e8f2841df8584c72b"
+    },
+    {
+      "region_id": "paragraph_0178",
+      "package_part": "word/document.xml",
+      "body_index": 178,
+      "text": "Managing Director, Bharati Defence and Infrastructure Limited",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "59b72557630a3546d0029471265530d99aca9a316579adeb9a1cb410e235cf75"
+    },
+    {
+      "region_id": "paragraph_0179",
+      "package_part": "word/document.xml",
+      "body_index": 179,
+      "text": "www.bharatidefence.com",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "8a9d8a1067e79dbff5156d87418bada534c9953be958634b7ebc33069de0377f"
+    },
+    {
+      "region_id": "paragraph_0180",
+      "package_part": "word/document.xml",
+      "body_index": 180,
+      "text": "sandeep.agarwal@bharatidefence.com | +91-9560313944",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "024b02f6f6f8f6edc47ddd4d48964fd3cfbe63333f9784336fb3809c8f785b12"
+    },
+    {
+      "region_id": "paragraph_0181",
+      "package_part": "word/document.xml",
+      "body_index": 181,
+      "text": "1001 Quantum Tower, Rumbaugh Lane, Malad (West), Mumbai – 400 064",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "932c5707c2f5379818862d3bfc0f6d335c9cc754dec13c0ea06e18d192b481a1"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "table_001",
+      "package_part": "word/document.xml",
+      "body_index": 48,
+      "rows": 2,
+      "columns": 3,
+      "cell_text": [
+        [
+          "{{ stat_value_1 }}",
+          "{{ stat_value_2 }}",
+          "{{ stat_value_3 }}"
+        ],
+        [
+          "of Service",
+          "Delivered",
+          "Indigenous focus"
+        ]
+      ],
+      "fingerprint": "db2c3e15a309c5728386e3dcd2c588dc2fff7b472c36702257d5eb51e05c5212"
+    },
+    {
+      "table_id": "table_002",
+      "package_part": "word/document.xml",
+      "body_index": 110,
+      "rows": 12,
+      "columns": 2,
+      "cell_text": [
+        [
+          "{{ comparison_r0_c0 }}",
+          "{{ comparison_r0_c1 }}"
+        ],
+        [
+          "{{ comparison_r1_c0 }}",
+          "{{ comparison_r1_c1 }}"
+        ],
+        [
+          "{{ comparison_r2_c0 }}",
+          "{{ comparison_r2_c1 }}"
+        ],
+        [
+          "{{ comparison_r3_c0 }}",
+          "{{ comparison_r3_c1 }}"
+        ],
+        [
+          "{{ comparison_r4_c0 }}",
+          "{{ comparison_r4_c1 }}"
+        ],
+        [
+          "{{ comparison_r5_c0 }}",
+          "{{ comparison_r5_c1 }}"
+        ],
+        [
+          "{{ comparison_r6_c0 }}",
+          "{{ comparison_r6_c1 }}"
+        ],
+        [
+          "{{ comparison_r7_c0 }}",
+          "{{ comparison_r7_c1 }}"
+        ],
+        [
+          "{{ comparison_r8_c0 }}",
+          "{{ comparison_r8_c1 }}"
+        ],
+        [
+          "{{ comparison_r9_c0 }}",
+          "{{ comparison_r9_c1 }}"
+        ],
+        [
+          "{{ comparison_r10_c0 }}",
+          "{{ comparison_r10_c1 }}"
+        ],
+        [
+          "{{ comparison_r11_c0 }}",
+          "{{ comparison_r11_c1 }}"
+        ]
+      ],
+      "fingerprint": "94ab6cadff53de8267a1e373c7e7920d72e6f9cc4bd3219e23f875ff1e64a905"
+    },
+    {
+      "table_id": "table_003",
+      "package_part": "word/document.xml",
+      "body_index": 133,
+      "rows": 6,
+      "columns": 3,
+      "cell_text": [
+        [
+          "Area",
+          "Investment",
+          "Duration"
+        ],
+        [
+          "Phase I",
+          "{{ phase1_investment }}",
+          "{{ phase1_duration }}"
+        ],
+        [
+          "Phase II",
+          "{{ phase2_investment }}",
+          "{{ phase2_duration }}"
+        ],
+        [
+          "Phase III",
+          "{{ phase3_investment }}",
+          "{{ phase3_duration }}"
+        ],
+        [
+          "Phase IV",
+          "{{ phase4_investment }}",
+          "{{ phase4_duration }}"
+        ],
+        [
+          "Total",
+          "{{ phase5_investment }}",
+          "{{ phase5_duration }}"
+        ]
+      ],
+      "fingerprint": "4e783fe544a8f3058e92de56f0c6b64c63ec3b3f8bc5b72bbb5b48182b8c096d"
+    },
+    {
+      "table_id": "table_004",
+      "package_part": "word/document.xml",
+      "body_index": 144,
+      "rows": 8,
+      "columns": 2,
+      "cell_text": [
+        [
+          "Metric",
+          "Phase I Value"
+        ],
+        [
+          "Phase I Investment",
+          "{{ metric_value_1 }}"
+        ],
+        [
+          "Phase I Land Requirement",
+          "{{ metric_value_2 }}"
+        ],
+        [
+          "Waterfront Required",
+          "{{ metric_value_3 }}"
+        ],
+        [
+          "Direct Employment (from Phase I)",
+          "{{ metric_value_4 }}"
+        ],
+        [
+          "Total Direct Employment (Over 10 Years)",
+          "{{ metric_value_5 }}"
+        ],
+        [
+          "Total Indirect Employment",
+          "{{ metric_value_6 }}"
+        ],
+        [
+          "Total Long-Term Investment (all 4 phases)",
+          "{{ metric_value_7 }}"
+        ]
+      ],
+      "fingerprint": "cadb35bd4a8ef8648193a392288417050b93140336ec8c7e3da2a93bd55560c7"
+    },
+    {
+      "table_id": "table_005",
+      "package_part": "word/document.xml",
+      "body_index": 150,
+      "rows": 15,
+      "columns": 4,
+      "cell_text": [
+        [
+          "Sr. No.",
+          "Name",
+          "Designation",
+          "Years of Experience"
+        ],
+        [
+          "1",
+          "{{ team_member_1_name }}",
+          "{{ team_member_1_designation }}",
+          "{{ team_member_1_experience_years }}"
+        ],
+        [
+          "2",
+          "{{ team_member_2_name }}",
+          "{{ team_member_2_designation }}",
+          "{{ team_member_2_experience_years }}"
+        ],
+        [
+          "3",
+          "{{ team_member_3_name }}",
+          "{{ team_member_3_designation }}",
+          "{{ team_member_3_experience_years }}"
+        ],
+        [
+          "4",
+          "{{ team_member_4_name }}",
+          "{{ team_member_4_designation }}",
+          "{{ team_member_4_experience_years }}"
+        ],
+        [
+          "5",
+          "{{ team_member_5_name }}",
+          "{{ team_member_5_designation }}",
+          "{{ team_member_5_experience_years }}"
+        ],
+        [
+          "6",
+          "{{ team_member_6_name }}",
+          "{{ team_member_6_designation }}",
+          "{{ team_member_6_experience_years }}"
+        ],
+        [
+          "7",
+          "{{ team_member_7_name }}",
+          "{{ team_member_7_designation }}",
+          "{{ team_member_7_experience_years }}"
+        ],
+        [
+          "8",
+          "{{ team_member_8_name }}",
+          "{{ team_member_8_designation }}",
+          "{{ team_member_8_experience_years }}"
+        ],
+        [
+          "9",
+          "{{ team_member_9_name }}",
+          "{{ team_member_9_designation }}",
+          "{{ team_member_9_experience_years }}"
+        ],
+        [
+          "10",
+          "{{ team_member_10_name }}",
+          "{{ team_member_10_designation }}",
+          "{{ team_member_10_experience_years }}"
+        ],
+        [
+          "11",
+          "{{ team_member_11_name }}",
+          "{{ team_member_11_designation }}",
+          "{{ team_member_11_experience_years }}"
+        ],
+        [
+          "12",
+          "{{ team_member_12_name }}",
+          "{{ team_member_12_designation }}",
+          "{{ team_member_12_experience_years }}"
+        ],
+        [
+          "13",
+          "{{ team_member_13_name }}",
+          "{{ team_member_13_designation }}",
+          "{{ team_member_13_experience_years }}"
+        ],
+        [
+          "14",
+          "{{ team_member_14_name }}",
+          "{{ team_member_14_designation }}",
+          "{{ team_member_14_experience_years }}"
+        ]
+      ],
+      "fingerprint": "98c26edb2ba883f195c07e1bad9ce2649a5229a279238d7c09d755669b23ca11"
+    },
+    {
+      "table_id": "table_006",
+      "package_part": "word/document.xml",
+      "body_index": 155,
+      "rows": 8,
+      "columns": 2,
+      "cell_text": [
+        [
+          "Parameter",
+          "Requirement"
+        ],
+        [
+          "Land",
+          "{{ site_requirement_1 }}"
+        ],
+        [
+          "Marine",
+          "{{ site_requirement_2 }}"
+        ],
+        [
+          "Roads & Rail",
+          "{{ site_requirement_3 }}"
+        ],
+        [
+          "Power & Water",
+          "{{ site_requirement_4 }}"
+        ],
+        [
+          "Industrial Gas",
+          "{{ site_requirement_5 }}"
+        ],
+        [
+          "Port & Labour",
+          "{{ site_requirement_6 }}"
+        ],
+        [
+          "Rates & Taxes",
+          "{{ site_requirement_7 }}"
+        ]
+      ],
+      "fingerprint": "1066fd6ed9c44d52c153cf9849e0a74b3b0e5d305bd47f8d63f34632aeff8196"
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "section_001",
+      "start_body_index": 0,
+      "end_body_index": 182
+    }
+  ],
+  "headers_footers": [
+    {
+      "package_part": "word/footer1.xml",
+      "kind": "footer",
+      "text": "Strictly Private & Confidential · Page 1 of 2",
+      "fingerprint": "a8bcc18bc059b09ae5102d2e483e1aec46ecd3b8d595501d687c5eebcb989bf9"
+    },
+    {
+      "package_part": "word/header1.xml",
+      "kind": "header",
+      "text": "BDIL — {{ project_name_short }}",
+      "fingerprint": "c1f19e35efdac018f55d918c744fd72e0f79c05ddd5e4146063b7ddd2f5dbc2b"
+    }
+  ]
+}

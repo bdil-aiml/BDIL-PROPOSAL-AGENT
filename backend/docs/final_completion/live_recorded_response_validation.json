@@ -1,0 +1,398 @@
+{
+  "job_id": "cbd176f698b64ea78d380db70a3a4699",
+  "replayed_network_calls": 0,
+  "source": "durable exact response from original job only",
+  "results": {
+    "integration_1_body_occ1": {
+      "template_id": "project_pru",
+      "template_version": "2.0.10",
+      "slot_id": "integration_1_body_occ1",
+      "selected_fact_keys": [
+        "module_facts.module_1.integration.0"
+      ],
+      "prompt_policy_version": "narrative_prompt_policy_v3",
+      "style_reference_used": false,
+      "style_retrieval_status": "STYLE_RAG_SKIPPED_DISABLED",
+      "style_fallback_tier_used": null,
+      "style_provider_contract_version": "style_provider_contract_v1",
+      "style_rag_diagnostic": null,
+      "style_retrieval_provenance": null,
+      "status": "VALIDATED",
+      "value": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "origin": "anthropic",
+      "initial_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "initial_validation": "PASS",
+      "initial_failures": [],
+      "initial_quantitative_evidence": [],
+      "initial_completion_status": "COMPLETE",
+      "repair_used": false,
+      "final_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "final_validation": "PASS",
+      "final_failures": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "final_quantitative_evidence": [],
+      "final_completion_status": "COMPLETE",
+      "model_call_count": 0,
+      "provider_attempt_count": 0,
+      "provider_retry_count": 0,
+      "content_repair_count": 0,
+      "word_count": 24,
+      "paragraph_count": 1,
+      "metrics": [],
+      "visible_output_budget": 514,
+      "output_token_budget": 514,
+      "quality_diagnostics": {
+        "warnings": [
+          {
+            "code": "BELOW_PREFERRED_DEPTH",
+            "severity": "WARNING",
+            "detail": "24 words vs preferred 80"
+          }
+        ],
+        "inventory_comma_runs": 0,
+        "formulaic_marker_hits": 0,
+        "programme_marker_hits": 0,
+        "word_count": 24,
+        "paragraph_count": 1
+      },
+      "pending_block_output": null,
+      "severity_policy_id": "universal_severity_policy_v1",
+      "severity_policy_version": "2",
+      "severity_disposition": "REVIEW",
+      "review_findings": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "hard_fail_findings": [],
+      "unmapped_findings": [],
+      "severity_blocking": false,
+      "severity_requires_review": true
+    },
+    "integration_2_body_occ1": {
+      "template_id": "project_pru",
+      "template_version": "2.0.10",
+      "slot_id": "integration_2_body_occ1",
+      "selected_fact_keys": [
+        "module_facts.module_1.integration.1"
+      ],
+      "prompt_policy_version": "narrative_prompt_policy_v3",
+      "style_reference_used": false,
+      "style_retrieval_status": "STYLE_RAG_SKIPPED_DISABLED",
+      "style_fallback_tier_used": null,
+      "style_provider_contract_version": "style_provider_contract_v1",
+      "style_rag_diagnostic": null,
+      "style_retrieval_provenance": null,
+      "status": "VALIDATED",
+      "value": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "origin": "anthropic",
+      "initial_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "initial_validation": "PASS",
+      "initial_failures": [],
+      "initial_quantitative_evidence": [],
+      "initial_completion_status": "COMPLETE",
+      "repair_used": false,
+      "final_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "final_validation": "PASS",
+      "final_failures": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "final_quantitative_evidence": [],
+      "final_completion_status": "COMPLETE",
+      "model_call_count": 0,
+      "provider_attempt_count": 0,
+      "provider_retry_count": 0,
+      "content_repair_count": 0,
+      "word_count": 24,
+      "paragraph_count": 1,
+      "metrics": [],
+      "visible_output_budget": 514,
+      "output_token_budget": 514,
+      "quality_diagnostics": {
+        "warnings": [
+          {
+            "code": "BELOW_PREFERRED_DEPTH",
+            "severity": "WARNING",
+            "detail": "24 words vs preferred 80"
+          }
+        ],
+        "inventory_comma_runs": 0,
+        "formulaic_marker_hits": 0,
+        "programme_marker_hits": 0,
+        "word_count": 24,
+        "paragraph_count": 1
+      },
+      "pending_block_output": null,
+      "severity_policy_id": "universal_severity_policy_v1",
+      "severity_policy_version": "2",
+      "severity_disposition": "REVIEW",
+      "review_findings": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "hard_fail_findings": [],
+      "unmapped_findings": [],
+      "severity_blocking": false,
+      "severity_requires_review": true
+    },
+    "integration_3_body_occ1": {
+      "template_id": "project_pru",
+      "template_version": "2.0.10",
+      "slot_id": "integration_3_body_occ1",
+      "selected_fact_keys": [
+        "module_facts.module_1.integration.2"
+      ],
+      "prompt_policy_version": "narrative_prompt_policy_v3",
+      "style_reference_used": false,
+      "style_retrieval_status": "STYLE_RAG_SKIPPED_DISABLED",
+      "style_fallback_tier_used": null,
+      "style_provider_contract_version": "style_provider_contract_v1",
+      "style_rag_diagnostic": null,
+      "style_retrieval_provenance": null,
+      "status": "VALIDATED",
+      "value": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "origin": "anthropic",
+      "initial_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "initial_validation": "PASS",
+      "initial_failures": [],
+      "initial_quantitative_evidence": [],
+      "initial_completion_status": "COMPLETE",
+      "repair_used": false,
+      "final_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "final_validation": "PASS",
+      "final_failures": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "final_quantitative_evidence": [],
+      "final_completion_status": "COMPLETE",
+      "model_call_count": 0,
+      "provider_attempt_count": 0,
+      "provider_retry_count": 0,
+      "content_repair_count": 0,
+      "word_count": 24,
+      "paragraph_count": 1,
+      "metrics": [],
+      "visible_output_budget": 514,
+      "output_token_budget": 514,
+      "quality_diagnostics": {
+        "warnings": [
+          {
+            "code": "BELOW_PREFERRED_DEPTH",
+            "severity": "WARNING",
+            "detail": "24 words vs preferred 80"
+          }
+        ],
+        "inventory_comma_runs": 0,
+        "formulaic_marker_hits": 0,
+        "programme_marker_hits": 0,
+        "word_count": 24,
+        "paragraph_count": 1
+      },
+      "pending_block_output": null,
+      "severity_policy_id": "universal_severity_policy_v1",
+      "severity_policy_version": "2",
+      "severity_disposition": "REVIEW",
+      "review_findings": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "hard_fail_findings": [],
+      "unmapped_findings": [],
+      "severity_blocking": false,
+      "severity_requires_review": true
+    },
+    "integration_4_body_occ1": {
+      "template_id": "project_pru",
+      "template_version": "2.0.10",
+      "slot_id": "integration_4_body_occ1",
+      "selected_fact_keys": [
+        "module_facts.module_1.integration.3"
+      ],
+      "prompt_policy_version": "narrative_prompt_policy_v3",
+      "style_reference_used": false,
+      "style_retrieval_status": "STYLE_RAG_SKIPPED_DISABLED",
+      "style_fallback_tier_used": null,
+      "style_provider_contract_version": "style_provider_contract_v1",
+      "style_rag_diagnostic": null,
+      "style_retrieval_provenance": null,
+      "status": "VALIDATED",
+      "value": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "origin": "anthropic",
+      "initial_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "initial_validation": "PASS",
+      "initial_failures": [],
+      "initial_quantitative_evidence": [],
+      "initial_completion_status": "COMPLETE",
+      "repair_used": false,
+      "final_raw_output": "This integration item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "final_validation": "PASS",
+      "final_failures": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "final_quantitative_evidence": [],
+      "final_completion_status": "COMPLETE",
+      "model_call_count": 0,
+      "provider_attempt_count": 0,
+      "provider_retry_count": 0,
+      "content_repair_count": 0,
+      "word_count": 24,
+      "paragraph_count": 1,
+      "metrics": [],
+      "visible_output_budget": 514,
+      "output_token_budget": 514,
+      "quality_diagnostics": {
+        "warnings": [
+          {
+            "code": "BELOW_PREFERRED_DEPTH",
+            "severity": "WARNING",
+            "detail": "24 words vs preferred 80"
+          }
+        ],
+        "inventory_comma_runs": 0,
+        "formulaic_marker_hits": 0,
+        "programme_marker_hits": 0,
+        "word_count": 24,
+        "paragraph_count": 1
+      },
+      "pending_block_output": null,
+      "severity_policy_id": "universal_severity_policy_v1",
+      "severity_policy_version": "2",
+      "severity_disposition": "REVIEW",
+      "review_findings": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "hard_fail_findings": [],
+      "unmapped_findings": [],
+      "severity_blocking": false,
+      "severity_requires_review": true
+    },
+    "introduction_1_body_occ1": {
+      "template_id": "project_pru",
+      "template_version": "2.0.10",
+      "slot_id": "introduction_1_body_occ1",
+      "selected_fact_keys": [
+        "module_facts.module_1.introduction.0"
+      ],
+      "prompt_policy_version": "narrative_prompt_policy_v3",
+      "style_reference_used": false,
+      "style_retrieval_status": "STYLE_RAG_SKIPPED_DISABLED",
+      "style_fallback_tier_used": null,
+      "style_provider_contract_version": "style_provider_contract_v1",
+      "style_rag_diagnostic": null,
+      "style_retrieval_provenance": null,
+      "status": "VALIDATED",
+      "value": "This introduction item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "origin": "anthropic",
+      "initial_raw_output": "This introduction item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "initial_validation": "PASS",
+      "initial_failures": [],
+      "initial_quantitative_evidence": [],
+      "initial_completion_status": "COMPLETE",
+      "repair_used": false,
+      "final_raw_output": "This introduction item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "final_validation": "PASS",
+      "final_failures": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "final_quantitative_evidence": [],
+      "final_completion_status": "COMPLETE",
+      "model_call_count": 0,
+      "provider_attempt_count": 0,
+      "provider_retry_count": 0,
+      "content_repair_count": 0,
+      "word_count": 24,
+      "paragraph_count": 1,
+      "metrics": [],
+      "visible_output_budget": 514,
+      "output_token_budget": 514,
+      "quality_diagnostics": {
+        "warnings": [
+          {
+            "code": "BELOW_PREFERRED_DEPTH",
+            "severity": "WARNING",
+            "detail": "24 words vs preferred 80"
+          }
+        ],
+        "inventory_comma_runs": 0,
+        "formulaic_marker_hits": 0,
+        "programme_marker_hits": 0,
+        "word_count": 24,
+        "paragraph_count": 1
+      },
+      "pending_block_output": null,
+      "severity_policy_id": "universal_severity_policy_v1",
+      "severity_policy_version": "2",
+      "severity_disposition": "REVIEW",
+      "review_findings": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "hard_fail_findings": [],
+      "unmapped_findings": [],
+      "severity_blocking": false,
+      "severity_requires_review": true
+    },
+    "introduction_2_body_occ1": {
+      "template_id": "project_pru",
+      "template_version": "2.0.10",
+      "slot_id": "introduction_2_body_occ1",
+      "selected_fact_keys": [
+        "module_facts.module_1.introduction.1"
+      ],
+      "prompt_policy_version": "narrative_prompt_policy_v3",
+      "style_reference_used": false,
+      "style_retrieval_status": "STYLE_RAG_SKIPPED_DISABLED",
+      "style_fallback_tier_used": null,
+      "style_provider_contract_version": "style_provider_contract_v1",
+      "style_rag_diagnostic": null,
+      "style_retrieval_provenance": null,
+      "status": "VALIDATED",
+      "value": "This introduction item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "origin": "anthropic",
+      "initial_raw_output": "This introduction item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "initial_validation": "PASS",
+      "initial_failures": [],
+      "initial_quantitative_evidence": [],
+      "initial_completion_status": "COMPLETE",
+      "repair_used": false,
+      "final_raw_output": "This introduction item is represented only by fictional, non-operational software mapping evidence, with no further verified detail available to describe its scope or function.",
+      "final_validation": "PASS",
+      "final_failures": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "final_quantitative_evidence": [],
+      "final_completion_status": "COMPLETE",
+      "model_call_count": 0,
+      "provider_attempt_count": 0,
+      "provider_retry_count": 0,
+      "content_repair_count": 0,
+      "word_count": 24,
+      "paragraph_count": 1,
+      "metrics": [],
+      "visible_output_budget": 514,
+      "output_token_budget": 514,
+      "quality_diagnostics": {
+        "warnings": [
+          {
+            "code": "BELOW_PREFERRED_DEPTH",
+            "severity": "WARNING",
+            "detail": "24 words vs preferred 80"
+          }
+        ],
+        "inventory_comma_runs": 0,
+        "formulaic_marker_hits": 0,
+        "programme_marker_hits": 0,
+        "word_count": 24,
+        "paragraph_count": 1
+      },
+      "pending_block_output": null,
+      "severity_policy_id": "universal_severity_policy_v1",
+      "severity_policy_version": "2",
+      "severity_disposition": "REVIEW",
+      "review_findings": [
+        "BELOW_PREFERRED_DEPTH"
+      ],
+      "hard_fail_findings": [],
+      "unmapped_findings": [],
+      "severity_blocking": false,
+      "severity_requires_review": true
+    }
+  },
+  "all_validated": true
+}

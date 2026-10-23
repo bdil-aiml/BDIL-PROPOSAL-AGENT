@@ -1,0 +1,27 @@
+worktree C:/HITANSHU/proposal_ai_agent
+HEAD 8c66a78b002ac669973930ab228a0f459f15d75b
+branch refs/heads/main
+
+worktree C:/bdil_wt_commit
+HEAD 566c23b44302918981466564c345aba508b59930
+detached
+
+worktree C:/HITANSHU/proposal_ai_agent_certification
+HEAD 97b02bdfb16efd8b502a90bbb3f7eea19e9da7c9
+branch refs/heads/certification/engine-baseline-2026-10-05
+
+worktree C:/HITANSHU/proposal_ai_agent_milestone1
+HEAD 4ae0388f1eea0d5ece52667b5ec12f5277de2fd1
+branch refs/heads/fix/generic-binding-omission-2026-10
+
+worktree C:/HITANSHU/proposal_ai_agent_milestone2
+HEAD 77e8f70b2197cfe3c836a19c487b6e1b2f6f6bea
+branch refs/heads/test/qa-architecture-bootstrap-20261013
+
+worktree C:/HITANSHU/proposal_ai_agent_real_content
+HEAD 8c66a78b002ac669973930ab228a0f459f15d75b
+branch refs/heads/real-content-certification
+
+worktree C:/HITANSHU/proposal_ai_agent_reconciled
+HEAD 97b02bdfb16efd8b502a90bbb3f7eea19e9da7c9
+branch refs/heads/reconcile/engine-2026-10

@@ -1,0 +1,51 @@
+{
+  "document_number": "TEST-001",
+  "programme": "Synthetic Programme Alpha",
+  "proposal_title": "Synthetic Lifecycle Probe Proposal",
+  "reference": "REF-SYN-001",
+  "prepared_by": "Synthetic Author",
+  "recipient": "Synthetic Recipient",
+  "purpose": "Offline package lifecycle probe only.",
+  "objective": "Validate retire and replay semantics without live providers.",
+  "scope": "Synthetic fixture scope.",
+  "survey_summary": "No field survey.",
+  "survey_objective": "N/A",
+  "survey_details": "Synthetic.",
+  "areas_surveyed": [
+    "Lab Bench A"
+  ],
+  "key_survey_observations": [
+    "Observation A"
+  ],
+  "target_terrain": "Indoor",
+  "modules": [
+    {
+      "name": "Module A",
+      "description": "Synthetic module"
+    }
+  ],
+  "capabilities": [
+    "Capability A"
+  ],
+  "components": [
+    "Component A"
+  ],
+  "payloads": [
+    "Payload A"
+  ],
+  "milestones": [
+    {
+      "name": "M1",
+      "description": "Synthetic milestone"
+    }
+  ],
+  "project_milestones": [
+    {
+      "name": "M1",
+      "description": "Synthetic milestone"
+    }
+  ],
+  "provenance": {
+    "origin": "synthetic_test_fixture"
+  }
+}

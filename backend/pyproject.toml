@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proposal-ai-agent"
+version = "0.1.0"
+description = "Defence proposal AI agent"
+requires-python = ">=3.12"
+dependencies = [
+    "python-dotenv>=1,<2",
+    "python-docx>=0.8.11,<2",
+    "PyMuPDF>=1.24,<2",
+    "qdrant-client>=1.9,<2",
+    "requests>=2.31,<3",
+    "pydantic>=2,<3",
+    "Jinja2>=3.1,<4",
+    "lxml>=5,<7",
+    "pint>=0.24,<1",
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.30,<1",
+    "python-multipart>=0.0.9,<1",
+    "httpx>=0.27,<1",
+    "pwdlib[argon2]>=0.2,<1",
+    "itsdangerous>=2.1,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+]
+
+[project.scripts]
+proposal-ai-app = "proposal_ai_agent.api.app:main"
+proposal-ai-bootstrap-admin = "proposal_ai_agent.application.bootstrap_admin:main"
+proposal-ai-cleanup = "proposal_ai_agent.application.cleanup_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/test_backend_interfaces.py", "tests/test_backend_reliability.py", "tests/test_auth_account_lifecycle.py", "tests/test_signup_public_route.py", "tests/test_approval_atomicity.py", "tests/test_brief_supplement_preservation.py", "tests/test_first_send_resume_guard.py", "tests/test_job_spend_budget.py", "tests/test_json_review_csrf.py", "tests/test_nested_repeat_input_validation.py", "tests/test_plain_text_known_fact_labels.py", "tests/test_pricing_snapshot_reporting.py", "tests/test_recorded_accounting.py", "tests/test_accounting_review_regressions.py", "tests/test_retention_pending_review.py", "tests/test_review_revision_api.py", "tests/test_spend_http_integration.py", "tests/test_structured_api_surface.py", "tests/test_submission_idempotency.py", "tests/test_table_cell_content_budget.py", "tests/test_future_template_registration.py", "tests/test_future_template_full_acceptance.py", "tests/test_registration_integration_gaps.py", "tests/test_registration_quality_gate_contract.py", "tests/test_repeat_row_registration.py", "tests/test_safe_structural_onboarding_e2e.py", "tests/test_pru_draft_2_0_10_acceptance.py", "tests/test_four_family_successor_draft_acceptance.py", "tests/test_anthropic_prompt_cache_offline.py", "tests/test_provider_execution_chunking.py", "tests/test_transport_contract.py", "tests/test_transport_validator.py", "tests/test_transport_mapper.py", "tests/test_openxml_xpath_safety.py", "tests/test_openxml_editor.py", "tests/test_style_rag_runtime_offline.py", "tests/test_quantitative_provenance.py", "tests/test_binding_omission_safety.py", "tests/test_optional_binding_paragraph_omission.py", "tests/test_omission_audit.py", "tests/test_production_authority_guards.py", "tests/test_ambiguous_repair_reservation.py", "tests/test_capability_use_grounding.py", "tests/test_word_style_contract.py", "tests/test_word_budget_hard_bound_contract.py"]
+
+[tool.setuptools.package-data]
+"proposal_ai_agent.template_architecture.prompt_engine" = ["policies/*.j2"]

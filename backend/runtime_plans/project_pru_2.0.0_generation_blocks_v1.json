@@ -1,0 +1,158 @@
+{
+  "template_id": "project_pru",
+  "template_version": "2.0.0",
+  "package_hash": "82d06da6f030cfea05f22d9775e7eb7c04dced6db1d4cf706e6411eb5bf85838",
+  "block_plan_version": "1.0.0",
+  "max_prompt_chars": 140000,
+  "max_output_tokens": 7200,
+  "blocks": [
+    {
+      "block_id": "INTRODUCTION",
+      "destination_ids": [
+        "purpose_1",
+        "purpose_2",
+        "project_objective_1",
+        "project_objective_2",
+        "scope_1",
+        "scope_2",
+        "scope_3",
+        "scope_4",
+        "scope_5",
+        "scope_6",
+        "scope_7",
+        "scope_8",
+        "scope_9"
+      ]
+    },
+    {
+      "block_id": "PLATFORM_SURVEY",
+      "destination_ids": [
+        "survey_objective_1",
+        "survey_objective_2"
+      ]
+    },
+    {
+      "block_id": "MILESTONE_1",
+      "destination_ids": [
+        "duration_month_1_4_week_1_16_1",
+        "duration_month_1_4_week_1_16_2"
+      ]
+    },
+    {
+      "block_id": "MILESTONE_2",
+      "destination_ids": [
+        "duration_month_4_7_week_17_28_1",
+        "duration_month_4_7_week_17_28_2",
+        "duration_month_4_7_week_17_28_3"
+      ]
+    },
+    {
+      "block_id": "MILESTONE_3",
+      "destination_ids": [
+        "duration_month_7_12_week_29_52_1",
+        "duration_month_7_12_week_29_52_2",
+        "duration_month_7_12_week_29_52_3",
+        "duration_month_7_12_week_29_52_4"
+      ]
+    },
+    {
+      "block_id": "OEM_SELECTION",
+      "destination_ids": [
+        "oem_selection_1"
+      ]
+    },
+    {
+      "block_id": "MODULE_1",
+      "destination_ids": [
+        "introduction_1_body_occ1",
+        "introduction_2_body_occ1",
+        "integration_1_body_occ1",
+        "integration_2_body_occ1",
+        "integration_3_body_occ1",
+        "integration_4_body_occ1"
+      ]
+    },
+    {
+      "block_id": "MODULE_2",
+      "destination_ids": [
+        "introduction_1_body_occ2",
+        "integration_1_body_occ2",
+        "integration_2_body_occ2",
+        "integration_3_body_occ2"
+      ]
+    },
+    {
+      "block_id": "MODULE_3",
+      "destination_ids": [
+        "introduction_1_body_occ3",
+        "integration_1_body_occ3",
+        "integration_2_body_occ3",
+        "integration_3_body_occ3",
+        "integration_4_body_occ2",
+        "integration_5_body_occ1"
+      ]
+    },
+    {
+      "block_id": "MODULE_4",
+      "destination_ids": [
+        "introduction_1_body_occ4",
+        "introduction_2_body_occ2",
+        "introduction_3_body_occ1",
+        "integration_1_body_occ4",
+        "integration_2_body_occ4",
+        "integration_3_body_occ4",
+        "integration_4_body_occ3",
+        "integration_5_body_occ2",
+        "integration_6_body_occ1",
+        "integration_7_body_occ1",
+        "integration_8_body_occ1"
+      ]
+    },
+    {
+      "block_id": "MODULE_5",
+      "destination_ids": [
+        "introduction_1_body_occ5",
+        "introduction_2_body_occ3",
+        "introduction_3_body_occ2",
+        "introduction_4",
+        "integration_1_body_occ5",
+        "integration_2_body_occ5"
+      ]
+    },
+    {
+      "block_id": "MODULE_6_INTRO_INTEGRATION",
+      "destination_ids": [
+        "introduction_1_body_occ6",
+        "integration_1_body_occ6",
+        "integration_2_body_occ6",
+        "integration_3_body_occ5",
+        "integration_4_body_occ4",
+        "integration_5_body_occ3",
+        "integration_6_body_occ2",
+        "integration_7_body_occ2",
+        "integration_8_body_occ2"
+      ]
+    },
+    {
+      "block_id": "MODULE_6_INTEGRATION_A",
+      "destination_ids": [
+        "integration_9",
+        "integration_10",
+        "integration_11",
+        "integration_12",
+        "integration_13"
+      ]
+    },
+    {
+      "block_id": "MODULE_6_INTEGRATION_B",
+      "destination_ids": [
+        "integration_14",
+        "integration_15",
+        "integration_16",
+        "integration_17",
+        "integration_18"
+      ]
+    }
+  ],
+  "block_plan_hash": "9e4e52de1fa988fff3f2042cbb952f563607603847aeaa588453614e9ecd8750"
+}

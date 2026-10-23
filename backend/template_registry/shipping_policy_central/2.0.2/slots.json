@@ -1,0 +1,6144 @@
+[
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_023",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r0 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R0 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r0_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.0.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r0_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_024",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r0 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R0 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r0_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.0.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r0_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_025",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r10 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R10 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r10_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.10.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r10_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_026",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r10 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R10 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r10_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.10.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r10_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_027",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r11 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R11 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r11_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.11.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r11_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_028",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r11 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R11 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r11_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.11.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r11_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_029",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r1 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R1 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r1_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.1.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r1_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_030",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r1 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R1 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r1_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.1.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r1_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_031",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r2 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R2 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r2_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.2.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r2_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_032",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r2 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R2 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r2_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.2.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r2_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_033",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r3 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R3 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r3_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.3.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r3_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_034",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r3 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R3 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r3_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.3.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r3_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_035",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r4 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R4 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r4_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.4.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r4_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_036",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r4 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R4 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r4_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.4.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r4_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_037",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r5 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R5 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r5_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.5.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r5_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_038",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r5 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R5 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r5_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.5.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r5_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_039",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r6 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R6 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r6_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.6.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r6_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_040",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r6 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R6 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r6_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.6.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r6_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_041",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r7 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R7 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r7_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.7.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r7_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_042",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r7 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R7 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r7_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.7.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r7_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_043",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r8 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R8 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r8_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.8.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r8_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_044",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r8 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R8 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r8_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.8.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r8_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_045",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r9 c0"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R9 C0",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r9_c0.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.9.0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r9_c0"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_046",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "comparison r9 c1"
+    ],
+    "depends_on": [],
+    "display_name": "Comparison R9 C1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token comparison_r9_c1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.comparison_matrix.9.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "comparison_r9_c1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_001",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "project name"
+    ],
+    "depends_on": [],
+    "display_name": "Project Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token project_name.",
+    "required": true,
+    "required_facts": [
+      "project_name"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "project_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_169",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "project name short"
+    ],
+    "depends_on": [],
+    "display_name": "Project Name Short Header",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token project_name_short.",
+    "required": true,
+    "required_facts": [
+      "project_name_short"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "project_name_short_header"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_082",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase1 duration"
+    ],
+    "depends_on": [],
+    "display_name": "Phase1 Duration",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase1_duration.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.0.duration"
+    ],
+    "row_index": 0,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase1_duration"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_083",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase1 investment"
+    ],
+    "depends_on": [],
+    "display_name": "Phase1 Investment",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase1_investment.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.0.investment"
+    ],
+    "row_index": 0,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase1_investment"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_084",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase2 duration"
+    ],
+    "depends_on": [],
+    "display_name": "Phase2 Duration",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase2_duration.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.1.duration"
+    ],
+    "row_index": 1,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase2_duration"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_085",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase2 investment"
+    ],
+    "depends_on": [],
+    "display_name": "Phase2 Investment",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase2_investment.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.1.investment"
+    ],
+    "row_index": 1,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase2_investment"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_086",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase3 duration"
+    ],
+    "depends_on": [],
+    "display_name": "Phase3 Duration",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase3_duration.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.2.duration"
+    ],
+    "row_index": 2,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase3_duration"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_087",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase3 investment"
+    ],
+    "depends_on": [],
+    "display_name": "Phase3 Investment",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase3_investment.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.2.investment"
+    ],
+    "row_index": 2,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase3_investment"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_088",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase4 duration"
+    ],
+    "depends_on": [],
+    "display_name": "Phase4 Duration",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase4_duration.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.3.duration"
+    ],
+    "row_index": 3,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase4_duration"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_089",
+    "capacity_items": 4,
+    "collection_path": "shipping_facts.investment_phases",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase4 investment"
+    ],
+    "depends_on": [],
+    "display_name": "Phase4 Investment",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase4_investment.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.investment_phases.3.investment"
+    ],
+    "row_index": 3,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase4_investment"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_090",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase5 duration"
+    ],
+    "depends_on": [],
+    "display_name": "Phase5 Duration",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase5_duration.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.total_elapsed_duration"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "phase5_duration"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": {
+      "constant": null,
+      "metadata_key": null,
+      "operand_paths": [
+        "shipping_facts.investment_phases.0.investment",
+        "shipping_facts.investment_phases.1.investment",
+        "shipping_facts.investment_phases.2.investment",
+        "shipping_facts.investment_phases.3.investment"
+      ],
+      "reconciliation_path": "shipping_facts.supplied_total_investment",
+      "strategy": "SUM"
+    },
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_091",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "phase5 investment"
+    ],
+    "depends_on": [],
+    "display_name": "Phase5 Investment",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token phase5_investment.",
+    "required": true,
+    "required_facts": [],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "milestones",
+    "slot_id": "investment_total"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_002",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "A Scope 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token a_scope_1.",
+    "required": true,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "a_scope_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_003",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "A Scope 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token a_scope_2.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "scope_body",
+    "slot_id": "a_scope_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_004",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_1.",
+    "required": true,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_005",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_2.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_006",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_3.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_007",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_4.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_008",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_5.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_009",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_6.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_010",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 7",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_7.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_011",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 8",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_8.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_8"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_012",
+    "capacity_items": 9,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Aligning With The Hon Ble Defence Minist 9",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token aligning_with_the_hon_ble_defence_minist_9.",
+    "required": false,
+    "required_facts": [
+      "defence_application_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "aligning_with_the_hon_ble_defence_minist_9"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_013",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Ancillary Ecosystem Units 100 Acres 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token ancillary_ecosystem_units_100_acres_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.ancillary"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "ancillary_ecosystem_units_100_acres_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_014",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Ancillary Ecosystem Units 100 Acres 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token ancillary_ecosystem_units_100_acres_2.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.ancillary"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "ancillary_ecosystem_units_100_acres_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_015",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_016",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_2.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_017",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_3.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_018",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_4.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_019",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_5.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_020",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_6.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_021",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 7",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_7.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_022",
+    "capacity_items": 8,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "B Funding Plan 8",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token b_funding_plan_8.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.metrics.funding_plan"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "b_funding_plan_8"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_047",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Conclusion 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token conclusion_1.",
+    "required": true,
+    "required_facts": [
+      "conclusion_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "conclusion_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_048",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Conclusion 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token conclusion_2.",
+    "required": false,
+    "required_facts": [
+      "conclusion_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "conclusion_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_049",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Execution Team Leadership 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token execution_team_leadership_1.",
+    "required": true,
+    "required_facts": [
+      "team_members"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "execution_team_leadership_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_050",
+    "capacity_items": 2,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Execution Team Leadership 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token execution_team_leadership_2.",
+    "required": false,
+    "required_facts": [
+      "team_members"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "execution_team_leadership_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_051",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Executive Summary 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token executive_summary_1.",
+    "required": true,
+    "required_facts": [
+      "proposal_title"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "executive_summary_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_052",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Executive Summary 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token executive_summary_2.",
+    "required": false,
+    "required_facts": [
+      "proposal_title"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "executive_summary_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_053",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Executive Summary 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token executive_summary_3.",
+    "required": false,
+    "required_facts": [
+      "proposal_title"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "executive_summary_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_054",
+    "capacity_items": 4,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Executive Summary 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token executive_summary_4.",
+    "required": false,
+    "required_facts": [
+      "proposal_title"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "executive_summary_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_055",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_1.",
+    "required": true,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_056",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_2.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_057",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_3.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_058",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_4.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_059",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_5.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_060",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_6.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_061",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Expected Economic Strategic Impact 7",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token expected_economic_strategic_impact_7.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "expected_economic_strategic_impact_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_062",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_1.",
+    "required": true,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_063",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_2.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_064",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_3.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_065",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_4.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_066",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_5.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_067",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_6.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_068",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Maritime Amrit Kaal Vision 2047 7",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token maritime_amrit_kaal_vision_2047_7.",
+    "required": false,
+    "required_facts": [
+      "strategic_value_facts"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "maritime_amrit_kaal_vision_2047_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_069",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 1"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_070",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 2"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_2.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_071",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 3"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 3",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_3.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_072",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 4"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 4",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_4.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.4"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_073",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 5"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 5",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_5.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.5"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_074",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 6"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 6",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_6.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.6"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_075",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "metric value 7"
+    ],
+    "depends_on": [],
+    "display_name": "Metric Value 7",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token metric_value_7.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.7"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "metric_value_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_076",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Partnership Sought From The Government O 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_1.",
+    "required": true,
+    "required_facts": [
+      "collaboration_objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "partnership_sought_from_the_government_o_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_077",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Partnership Sought From The Government O 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_2.",
+    "required": false,
+    "required_facts": [
+      "collaboration_objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "partnership_sought_from_the_government_o_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_078",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Partnership Sought From The Government O 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_3.",
+    "required": false,
+    "required_facts": [
+      "collaboration_objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "partnership_sought_from_the_government_o_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_079",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Partnership Sought From The Government O 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_4.",
+    "required": false,
+    "required_facts": [
+      "collaboration_objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "partnership_sought_from_the_government_o_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_080",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Partnership Sought From The Government O 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_5.",
+    "required": false,
+    "required_facts": [
+      "collaboration_objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "partnership_sought_from_the_government_o_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_081",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Partnership Sought From The Government O 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token partnership_sought_from_the_government_o_6.",
+    "required": false,
+    "required_facts": [
+      "collaboration_objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "partnership_sought_from_the_government_o_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_092",
+    "capacity_items": 1,
+    "collection_path": "shipping_facts.proposed_locations",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "preferred locations 1"
+    ],
+    "depends_on": [],
+    "display_name": "Preferred Locations 1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token preferred_locations_1.",
+    "required": false,
+    "required_facts": [
+      "shipping_facts.proposed_locations.0"
+    ],
+    "row_index": 0,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "preferred_locations_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_093",
+    "capacity_items": 1,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Project Vision 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token project_vision_1.",
+    "required": true,
+    "required_facts": [
+      "purpose"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "project_vision_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_097",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 1"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_0"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_098",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 10"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 10",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_10.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_9"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_10"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_099",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 2"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_2.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_100",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 3"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 3",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_3.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_101",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 4"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 4",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_4.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_102",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 5"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 5",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_5.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_4"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_103",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 6"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 6",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_6.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_5"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_104",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 7"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 7",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_7.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_6"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_105",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 8"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 8",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_8.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_7"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_8"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_106",
+    "capacity_items": 10,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "shipyard facilities equipment 9"
+    ],
+    "depends_on": [],
+    "display_name": "Shipyard Facilities Equipment 9",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token shipyard_facilities_equipment_9.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.facilities.proposed_8"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "shipyard_facilities_equipment_9"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_107",
+    "capacity_items": 1,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Site Infrastructure Partnership Ask 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token site_infrastructure_partnership_ask_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.partnership"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_infrastructure_partnership_ask_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_108",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 1"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_109",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 2"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_2.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_110",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 3"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 3",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_3.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_111",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 4"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 4",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_4.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.4"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_112",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 5"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 5",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_5.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.5"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_113",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 6"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 6",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_6.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.6"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_114",
+    "capacity_items": 7,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "site requirement 7"
+    ],
+    "depends_on": [],
+    "display_name": "Site Requirement 7",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token site_requirement_7.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.site_requirement_values.7"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "site_requirement_7"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_115",
+    "capacity_items": 3,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "stat value 1"
+    ],
+    "depends_on": [],
+    "display_name": "Stat Value 1",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token stat_value_1.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.1"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "stat_value_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_116",
+    "capacity_items": 3,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "stat value 2"
+    ],
+    "depends_on": [],
+    "display_name": "Stat Value 2",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token stat_value_2.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.2"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "stat_value_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_117",
+    "capacity_items": 3,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "stat value 3"
+    ],
+    "depends_on": [],
+    "display_name": "Stat Value 3",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token stat_value_3.",
+    "required": true,
+    "required_facts": [
+      "shipping_facts.metrics.3"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "stat_value_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_118",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Strategic Objectives 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token strategic_objectives_1.",
+    "required": true,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "strategic_objectives_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_119",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Strategic Objectives 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token strategic_objectives_2.",
+    "required": false,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "strategic_objectives_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_120",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Strategic Objectives 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token strategic_objectives_3.",
+    "required": false,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "strategic_objectives_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_121",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Strategic Objectives 4",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token strategic_objectives_4.",
+    "required": false,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "strategic_objectives_4"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_122",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Strategic Objectives 5",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token strategic_objectives_5.",
+    "required": false,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "strategic_objectives_5"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_123",
+    "capacity_items": 6,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "Strategic Objectives 6",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token strategic_objectives_6.",
+    "required": false,
+    "required_facts": [
+      "objective"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "strategic_objectives_6"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_166",
+    "capacity_items": 3,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "The Project A Greenfield Smart Anchor Sh 1",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token the_project_a_greenfield_smart_anchor_sh_1.",
+    "required": true,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "the_project_a_greenfield_smart_anchor_sh_1"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_167",
+    "capacity_items": 3,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "The Project A Greenfield Smart Anchor Sh 2",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token the_project_a_greenfield_smart_anchor_sh_2.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "the_project_a_greenfield_smart_anchor_sh_2"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_168",
+    "capacity_items": 3,
+    "collection_path": null,
+    "content_type": "narrative",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [],
+    "depends_on": [],
+    "display_name": "The Project A Greenfield Smart Anchor Sh 3",
+    "length": {
+      "max_words": 250,
+      "min_words": 0,
+      "preferred_words": 80
+    },
+    "omission_policy": "BLANK_IF_MISSING",
+    "paragraphs": {
+      "max": 4,
+      "min": 1,
+      "preferred": 2
+    },
+    "purpose": "DRAFT destination for physical token the_project_a_greenfield_smart_anchor_sh_3.",
+    "required": false,
+    "required_facts": [
+      "scope"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "executive_summary",
+    "slot_id": "the_project_a_greenfield_smart_anchor_sh_3"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_094",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "recipient channel"
+    ],
+    "depends_on": [],
+    "display_name": "Recipient Channel",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token recipient_channel.",
+    "required": true,
+    "required_facts": [
+      "recipient_channel"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "recipient_channel"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_095",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "recipient jurisdiction"
+    ],
+    "depends_on": [],
+    "display_name": "Recipient Jurisdiction",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token recipient_jurisdiction.",
+    "required": true,
+    "required_facts": [
+      "recipient_jurisdiction"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "recipient_jurisdiction"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_096",
+    "capacity_items": null,
+    "collection_path": null,
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "recipient name title"
+    ],
+    "depends_on": [],
+    "display_name": "Recipient Name Title",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "NEEDS_INPUT",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token recipient_name_title.",
+    "required": true,
+    "required_facts": [
+      "recipient_name_title"
+    ],
+    "row_index": null,
+    "scalar_separator": null,
+    "semantic_role": "document_identity",
+    "slot_id": "recipient_name_title"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_124",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 10 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 10 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_10_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.9.designation"
+    ],
+    "row_index": 9,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_10_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_125",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 10 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 10 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_10_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.9.experience"
+    ],
+    "row_index": 9,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_10_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_126",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 10 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 10 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_10_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.9.name"
+    ],
+    "row_index": 9,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_10_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_127",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 11 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 11 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_11_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.10.designation"
+    ],
+    "row_index": 10,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_11_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_128",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 11 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 11 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_11_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.10.experience"
+    ],
+    "row_index": 10,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_11_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_129",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 11 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 11 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_11_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.10.name"
+    ],
+    "row_index": 10,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_11_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_130",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 12 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 12 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_12_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.11.designation"
+    ],
+    "row_index": 11,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_12_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_131",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 12 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 12 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_12_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.11.experience"
+    ],
+    "row_index": 11,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_12_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_132",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 12 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 12 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_12_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.11.name"
+    ],
+    "row_index": 11,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_12_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_133",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 13 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 13 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_13_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.12.designation"
+    ],
+    "row_index": 12,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_13_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_134",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 13 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 13 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_13_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.12.experience"
+    ],
+    "row_index": 12,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_13_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_135",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 13 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 13 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_13_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.12.name"
+    ],
+    "row_index": 12,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_13_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_136",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 14 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 14 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_14_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.13.designation"
+    ],
+    "row_index": 13,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_14_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_137",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 14 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 14 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_14_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.13.experience"
+    ],
+    "row_index": 13,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_14_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_138",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 14 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 14 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_14_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.13.name"
+    ],
+    "row_index": 13,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_14_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_139",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 1 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 1 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_1_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.0.designation"
+    ],
+    "row_index": 0,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_1_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_140",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 1 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 1 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_1_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.0.experience"
+    ],
+    "row_index": 0,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_1_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_141",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 1 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 1 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_1_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.0.name"
+    ],
+    "row_index": 0,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_1_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_142",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 2 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 2 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_2_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.1.designation"
+    ],
+    "row_index": 1,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_2_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_143",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 2 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 2 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_2_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.1.experience"
+    ],
+    "row_index": 1,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_2_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_144",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 2 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 2 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_2_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.1.name"
+    ],
+    "row_index": 1,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_2_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_145",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 3 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 3 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_3_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.2.designation"
+    ],
+    "row_index": 2,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_3_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_146",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 3 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 3 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_3_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.2.experience"
+    ],
+    "row_index": 2,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_3_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_147",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 3 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 3 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_3_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.2.name"
+    ],
+    "row_index": 2,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_3_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_148",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 4 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 4 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_4_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.3.designation"
+    ],
+    "row_index": 3,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_4_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_149",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 4 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 4 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_4_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.3.experience"
+    ],
+    "row_index": 3,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_4_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_150",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 4 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 4 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_4_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.3.name"
+    ],
+    "row_index": 3,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_4_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_151",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 5 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 5 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_5_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.4.designation"
+    ],
+    "row_index": 4,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_5_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_152",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 5 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 5 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_5_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.4.experience"
+    ],
+    "row_index": 4,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_5_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_153",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 5 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 5 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_5_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.4.name"
+    ],
+    "row_index": 4,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_5_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_154",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 6 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 6 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_6_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.5.designation"
+    ],
+    "row_index": 5,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_6_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_155",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 6 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 6 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_6_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.5.experience"
+    ],
+    "row_index": 5,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_6_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_156",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 6 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 6 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_6_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.5.name"
+    ],
+    "row_index": 5,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_6_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_157",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 7 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 7 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_7_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.6.designation"
+    ],
+    "row_index": 6,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_7_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_158",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 7 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 7 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_7_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.6.experience"
+    ],
+    "row_index": 6,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_7_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_159",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 7 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 7 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_7_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.6.name"
+    ],
+    "row_index": 6,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_7_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_160",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 8 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 8 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_8_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.7.designation"
+    ],
+    "row_index": 7,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_8_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_161",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 8 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 8 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_8_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.7.experience"
+    ],
+    "row_index": 7,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_8_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_162",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 8 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 8 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_8_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.7.name"
+    ],
+    "row_index": 7,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_8_name"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_163",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 9 designation"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 9 Designation",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_9_designation.",
+    "required": false,
+    "required_facts": [
+      "team_members.8.designation"
+    ],
+    "row_index": 8,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_9_designation"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_164",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 9 experience years"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 9 Experience Years",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_9_experience_years.",
+    "required": false,
+    "required_facts": [
+      "team_members.8.experience"
+    ],
+    "row_index": 8,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_9_experience_years"
+  },
+  {
+    "additional_binding_ids": [],
+    "allow_na": false,
+    "application_value": null,
+    "authoring_family": "shipping_policy_proposal",
+    "binding_id": "binding_165",
+    "capacity_items": 14,
+    "collection_path": "team_members",
+    "content_type": "scalar",
+    "coverage_evidence_paths": {},
+    "coverage_provenance": {},
+    "coverage_requirements": [
+      "team member 9 name"
+    ],
+    "depends_on": [],
+    "display_name": "Team Member 9 Name",
+    "length": {
+      "max_words": 40,
+      "min_words": 0,
+      "preferred_words": 8
+    },
+    "omission_policy": "BLANK_UNUSED_ROW",
+    "paragraphs": {
+      "max": 1,
+      "min": 1,
+      "preferred": 1
+    },
+    "purpose": "DRAFT destination for physical token team_member_9_name.",
+    "required": false,
+    "required_facts": [
+      "team_members.8.name"
+    ],
+    "row_index": 8,
+    "scalar_separator": null,
+    "semantic_role": "strategic_alignment",
+    "slot_id": "team_member_9_name"
+  }
+]

@@ -1,0 +1,13 @@
+.venv
+.env
+.env.*
+!.env.example
+output
+_t
+_rollback
+docs
+tests
+**/__pycache__
+**/*.pyc
+**/*.egg-info
+.git

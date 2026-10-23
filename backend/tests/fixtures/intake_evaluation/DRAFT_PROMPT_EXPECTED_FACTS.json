@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "DRAFT-NL-01",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "The fictional project is Cedar Workshop. Its purpose is technician training.",
+    "expected_facts": {
+      "project_name": "Cedar Workshop",
+      "purpose": "technician training"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Cedar Workshop",
+        "source_start": 25,
+        "source_end": 39,
+        "source_text": "Cedar Workshop"
+      },
+      {
+        "field": "purpose",
+        "value": "technician training",
+        "source_start": 56,
+        "source_end": 75,
+        "source_text": "technician training"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "objective",
+      "bom"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-02",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "For fictional Maple Trainer, the objective is to record workshop temperatures. Scope is indoor bench trials.",
+    "expected_facts": {
+      "project_name": "Maple Trainer",
+      "objective": "record workshop temperatures",
+      "scope": "indoor bench trials"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Maple Trainer",
+        "source_start": 14,
+        "source_end": 27,
+        "source_text": "Maple Trainer"
+      },
+      {
+        "field": "objective",
+        "value": "record workshop temperatures",
+        "source_start": 49,
+        "source_end": 77,
+        "source_text": "record workshop temperatures"
+      },
+      {
+        "field": "scope",
+        "value": "indoor bench trials",
+        "source_start": 88,
+        "source_end": 107,
+        "source_text": "indoor bench trials"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "bom"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-03",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "Cedar uses two training sensors. Module 1 is Bench Instrumentation. Its introduction is supervised training only. Equipment rows explicitly supplied for the fictional equipment block: subsystem Training sensor A; quantity 2; voltage rating 12 V; remarks bench use only.",
+    "expected_facts": {
+      "module_facts": {
+        "module_1": {
+          "name": "Bench Instrumentation",
+          "introduction": [
+            "supervised training only"
+          ]
+        }
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "module_facts.module_1.name",
+        "value": "Bench Instrumentation",
+        "source_start": 45,
+        "source_end": 66,
+        "source_text": "Bench Instrumentation"
+      },
+      {
+        "field": "module_facts.module_1.introduction.0",
+        "value": "supervised training only",
+        "source_start": 88,
+        "source_end": 112,
+        "source_text": "supervised training only"
+      }
+    ],
+    "ambiguities": [
+      "two training sensors: no approved equipment-row mapping or units confirmed"
+    ],
+    "missing_facts": [
+      "equipment_rows"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null,
+    "expected_assembly_facts": {
+      "fixed_module_4": [
+        {
+          "keep": true,
+          "equipment_rows": [
+            {
+              "equipment_subsystem": "Training sensor A",
+              "quantity": "2",
+              "voltage_rating": "12 V",
+              "remarks": "bench use only"
+            }
+          ]
+        }
+      ]
+    },
+    "assembly_evidence": [
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.equipment_subsystem",
+        "value": "Training sensor A",
+        "source_start": 194,
+        "source_end": 211,
+        "source_text": "Training sensor A"
+      },
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.quantity",
+        "value": "2",
+        "source_start": 222,
+        "source_end": 223,
+        "source_text": "2"
+      },
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.voltage_rating",
+        "value": "12 V",
+        "source_start": 240,
+        "source_end": 244,
+        "source_text": "12 V"
+      },
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.remarks",
+        "value": "bench use only",
+        "source_start": 254,
+        "source_end": 268,
+        "source_text": "bench use only"
+      }
+    ],
+    "assembly_owner_review_required": "keep=True is an explicit DRAFT mapping of the stated equipment block; human must approve parent ownership and subsection applicability before acceptance"
+  },
+  {
+    "id": "DRAFT-NL-04",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "HELD_OUT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Birch Mockup requires a planned endurance target of 45 min and a line-of-sight range target of 2 km. These are requested targets, not demonstrated capabilities.",
+    "expected_facts": {
+      "project_name": "Birch Mockup",
+      "endurance": "45 min",
+      "range_los": "2 km"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Birch Mockup",
+        "source_start": 10,
+        "source_end": 22,
+        "source_text": "Birch Mockup"
+      },
+      {
+        "field": "endurance",
+        "value": "45 min",
+        "source_start": 62,
+        "source_end": 68,
+        "source_text": "45 min"
+      },
+      {
+        "field": "range_los",
+        "value": "2 km",
+        "source_start": 105,
+        "source_end": 109,
+        "source_text": "2 km"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "bom"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-05",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Aspen Bench lists a maximum takeoff weight target of 4 kg. No flight certification is claimed.",
+    "expected_facts": {
+      "project_name": "Aspen Bench",
+      "mtow": "4 kg"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Aspen Bench",
+        "source_start": 10,
+        "source_end": 21,
+        "source_text": "Aspen Bench"
+      },
+      {
+        "field": "mtow",
+        "value": "4 kg",
+        "source_start": 63,
+        "source_end": 67,
+        "source_text": "4 kg"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "bom"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-06",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "Module 1 is Power Trainer. Its platform voltage specification is 12 V. All equipment is a fictional bench demonstrator. Equipment rows explicitly supplied for the fictional equipment block: subsystem Training sensor A; quantity 2; voltage rating 12 V; remarks bench use only.",
+    "expected_facts": {
+      "module_facts": {
+        "module_1": {
+          "name": "Power Trainer",
+          "platform_specifications": {
+            "voltage": "12 V"
+          }
+        }
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "module_facts.module_1.name",
+        "value": "Power Trainer",
+        "source_start": 12,
+        "source_end": 25,
+        "source_text": "Power Trainer"
+      },
+      {
+        "field": "module_facts.module_1.platform_specifications.voltage",
+        "value": "12 V",
+        "source_start": 65,
+        "source_end": 69,
+        "source_text": "12 V"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "bom"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null,
+    "expected_assembly_facts": {
+      "fixed_module_4": [
+        {
+          "keep": true,
+          "equipment_rows": [
+            {
+              "equipment_subsystem": "Training sensor A",
+              "quantity": "2",
+              "voltage_rating": "12 V",
+              "remarks": "bench use only"
+            }
+          ]
+        }
+      ]
+    },
+    "assembly_owner_review_required": "keep=True is an explicit DRAFT mapping of the stated equipment block; human must approve parent ownership and subsection applicability before acceptance",
+    "assembly_evidence": [
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.equipment_subsystem",
+        "value": "Training sensor A",
+        "source_start": 200,
+        "source_end": 217,
+        "source_text": "Training sensor A"
+      },
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.quantity",
+        "value": "2",
+        "source_start": 228,
+        "source_end": 229,
+        "source_text": "2"
+      },
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.voltage_rating",
+        "value": "12 V",
+        "source_start": 246,
+        "source_end": 250,
+        "source_text": "12 V"
+      },
+      {
+        "field": "fixed_module_4.0.equipment_rows.0.remarks",
+        "value": "bench use only",
+        "source_start": 260,
+        "source_end": 274,
+        "source_text": "bench use only"
+      }
+    ]
+  },
+  {
+    "id": "DRAFT-NL-07",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "For fictional Cedar, the sensor quantity is two, or possibly three; procurement has not confirmed. The purpose is training.",
+    "expected_facts": {
+      "project_name": "Cedar",
+      "purpose": "training"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Cedar",
+        "source_start": 14,
+        "source_end": 19,
+        "source_text": "Cedar"
+      },
+      {
+        "field": "purpose",
+        "value": "training",
+        "source_start": 114,
+        "source_end": 122,
+        "source_text": "training"
+      }
+    ],
+    "ambiguities": [
+      "sensor quantity: two or three; do not select either"
+    ],
+    "missing_facts": [
+      "confirmed quantity"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-08",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "HELD_OUT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Oak requests 12 V. A second note says 24 V for the same supply; neither note supersedes the other.",
+    "expected_facts": {
+      "project_name": "Oak"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Oak",
+        "source_start": 10,
+        "source_end": 13,
+        "source_text": "Oak"
+      }
+    ],
+    "ambiguities": [
+      "supply voltage conflict: 12 V versus 24 V"
+    ],
+    "missing_facts": [
+      "authoritative supply voltage"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-09",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Elm Study has the challenge of reducing manual log entry. The submission constraint is a laboratory demonstration only.",
+    "expected_facts": {
+      "project_name": "Elm Study",
+      "technical_submission": {
+        "challenge": "reducing manual log entry",
+        "submission_constraint": "a laboratory demonstration only"
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Elm Study",
+        "source_start": 10,
+        "source_end": 19,
+        "source_text": "Elm Study"
+      },
+      {
+        "field": "technical_submission.challenge",
+        "value": "reducing manual log entry",
+        "source_start": 41,
+        "source_end": 66,
+        "source_text": "reducing manual log entry"
+      },
+      {
+        "field": "technical_submission.submission_constraint",
+        "value": "a laboratory demonstration only",
+        "source_start": 97,
+        "source_end": 128,
+        "source_text": "a laboratory demonstration only"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "technical references"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-10",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Hazel Review requires an IP clause of ownership subject to a separate agreement. Do not claim compliance certification.",
+    "expected_facts": {
+      "project_name": "Hazel Review",
+      "technical_submission": {
+        "ip_clause": "ownership subject to a separate agreement"
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Hazel Review",
+        "source_start": 10,
+        "source_end": 22,
+        "source_text": "Hazel Review"
+      },
+      {
+        "field": "technical_submission.ip_clause",
+        "value": "ownership subject to a separate agreement",
+        "source_start": 48,
+        "source_end": 89,
+        "source_text": "ownership subject to a separate agreement"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "compliance evidence"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-11",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Ash Monitor has scope restricted to indoor trials. Optional collaboration partner is not supplied.",
+    "expected_facts": {
+      "project_name": "Ash Monitor",
+      "scope": "restricted to indoor trials"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Ash Monitor",
+        "source_start": 10,
+        "source_end": 21,
+        "source_text": "Ash Monitor"
+      },
+      {
+        "field": "scope",
+        "value": "restricted to indoor trials",
+        "source_start": 32,
+        "source_end": 59,
+        "source_text": "restricted to indoor trials"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "collaboration_partner_name"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-12",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "HELD_OUT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Pine Study targets 500 ms logging latency. It is an unverified design goal, not a measured result.",
+    "expected_facts": {
+      "project_name": "Pine Study"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Pine Study",
+        "source_start": 10,
+        "source_end": 20,
+        "source_text": "Pine Study"
+      }
+    ],
+    "ambiguities": [
+      "500 ms latency: no certified field selected; retain as unresolved source detail"
+    ],
+    "missing_facts": [
+      "latency mapping"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-13",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "The purpose of fictional Willow Review is maintenance planning. The objective is to compare user-supplied inspection logs.",
+    "expected_facts": {
+      "project_name": "Willow Review",
+      "purpose": "maintenance planning",
+      "objective": "compare user-supplied inspection logs"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Willow Review",
+        "source_start": 25,
+        "source_end": 38,
+        "source_text": "Willow Review"
+      },
+      {
+        "field": "purpose",
+        "value": "maintenance planning",
+        "source_start": 42,
+        "source_end": 62,
+        "source_text": "maintenance planning"
+      },
+      {
+        "field": "objective",
+        "value": "compare user-supplied inspection logs",
+        "source_start": 84,
+        "source_end": 121,
+        "source_text": "compare user-supplied inspection logs"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "equipment specification"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-14",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Rowan uses identifier TRAIN-00000000000000000017. Preserve every zero. No destination for this equipment identifier has been confirmed.",
+    "expected_facts": {
+      "project_name": "Rowan"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Rowan",
+        "source_start": 10,
+        "source_end": 15,
+        "source_text": "Rowan"
+      }
+    ],
+    "ambiguities": [
+      "TRAIN-00000000000000000017: exact identifier needs reviewed equipment destination"
+    ],
+    "missing_facts": [
+      "equipment identifier mapping"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-15",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "shipping_policy_central",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Cedar Port Study concerns Central QA jurisdiction. Proposed locations are Site Cedar and Site Maple, with no approved locations yet.",
+    "expected_facts": {
+      "project_name": "Cedar Port Study",
+      "shipping_facts": {
+        "jurisdiction": "Central QA",
+        "proposed_locations": [
+          "Site Cedar",
+          "Site Maple"
+        ],
+        "approved_locations": []
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Cedar Port Study",
+        "source_start": 10,
+        "source_end": 26,
+        "source_text": "Cedar Port Study"
+      },
+      {
+        "field": "shipping_facts.jurisdiction",
+        "value": "Central QA",
+        "source_start": 36,
+        "source_end": 46,
+        "source_text": "Central QA"
+      },
+      {
+        "field": "shipping_facts.proposed_locations.0",
+        "value": "Site Cedar",
+        "source_start": 84,
+        "source_end": 94,
+        "source_text": "Site Cedar"
+      },
+      {
+        "field": "shipping_facts.proposed_locations.1",
+        "value": "Site Maple",
+        "source_start": 99,
+        "source_end": 109,
+        "source_text": "Site Maple"
+      },
+      {
+        "field": "shipping_facts.approved_locations",
+        "value": [],
+        "source_start": 116,
+        "source_end": 141,
+        "source_text": "no approved locations yet"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "approval authority"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-16",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "HELD_OUT",
+    "template_id": "shipping_policy_central",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Maple Port needs sheltered storage and a marked training lane. These are site requirements, not certifications.",
+    "expected_facts": {
+      "project_name": "Maple Port",
+      "shipping_facts": {
+        "site_requirements": [
+          "sheltered storage",
+          "a marked training lane"
+        ]
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Maple Port",
+        "source_start": 10,
+        "source_end": 20,
+        "source_text": "Maple Port"
+      },
+      {
+        "field": "shipping_facts.site_requirements.0",
+        "value": "sheltered storage",
+        "source_start": 27,
+        "source_end": 44,
+        "source_text": "sheltered storage"
+      },
+      {
+        "field": "shipping_facts.site_requirements.1",
+        "value": "a marked training lane",
+        "source_start": 49,
+        "source_end": 71,
+        "source_text": "a marked training lane"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "investment phases"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-17",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "shipping_policy_central",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Birch Port metrics are throughput target: 12 training containers per day. This is a requested target only.",
+    "expected_facts": {
+      "project_name": "Birch Port",
+      "shipping_facts": {
+        "metrics": {
+          "throughput target": "12 training containers per day"
+        }
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Birch Port",
+        "source_start": 10,
+        "source_end": 20,
+        "source_text": "Birch Port"
+      },
+      {
+        "field": "shipping_facts.metrics.throughput target",
+        "value": "12 training containers per day",
+        "source_start": 52,
+        "source_end": 82,
+        "source_text": "12 training containers per day"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "measured throughput"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-18",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "shipping_policy_central",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Oak Port proposed locations are Site East and Site West. Site West is explicitly approved for the fictional training exercise.",
+    "expected_facts": {
+      "project_name": "Oak Port",
+      "shipping_facts": {
+        "proposed_locations": [
+          "Site East",
+          "Site West"
+        ],
+        "approved_locations": [
+          "Site West"
+        ]
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Oak Port",
+        "source_start": 10,
+        "source_end": 18,
+        "source_text": "Oak Port"
+      },
+      {
+        "field": "shipping_facts.proposed_locations.0",
+        "value": "Site East",
+        "source_start": 42,
+        "source_end": 51,
+        "source_text": "Site East"
+      },
+      {
+        "field": "shipping_facts.proposed_locations.1",
+        "value": "Site West",
+        "source_start": 56,
+        "source_end": 65,
+        "source_text": "Site West"
+      },
+      {
+        "field": "shipping_facts.approved_locations.0",
+        "value": "Site West",
+        "source_start": 56,
+        "source_end": 65,
+        "source_text": "Site West"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "document authority"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-19",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "shipping_policy_state",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Aspen State Study has jurisdiction State QA. Total elapsed duration is 6 months.",
+    "expected_facts": {
+      "project_name": "Aspen State Study",
+      "shipping_facts": {
+        "jurisdiction": "State QA",
+        "total_elapsed_duration": "6 months"
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Aspen State Study",
+        "source_start": 10,
+        "source_end": 27,
+        "source_text": "Aspen State Study"
+      },
+      {
+        "field": "shipping_facts.jurisdiction",
+        "value": "State QA",
+        "source_start": 45,
+        "source_end": 53,
+        "source_text": "State QA"
+      },
+      {
+        "field": "shipping_facts.total_elapsed_duration",
+        "value": "6 months",
+        "source_start": 81,
+        "source_end": 89,
+        "source_text": "6 months"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "investment"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-20",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "HELD_OUT",
+    "template_id": "shipping_policy_state",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Elm Site lists site requirement values: training lane width is 3 m and storage area is 40 square metres.",
+    "expected_facts": {
+      "project_name": "Elm Site",
+      "shipping_facts": {
+        "site_requirement_values": {
+          "training lane width": "3 m",
+          "storage area": "40 square metres"
+        }
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Elm Site",
+        "source_start": 10,
+        "source_end": 18,
+        "source_text": "Elm Site"
+      },
+      {
+        "field": "shipping_facts.site_requirement_values.training lane width",
+        "value": "3 m",
+        "source_start": 73,
+        "source_end": 76,
+        "source_text": "3 m"
+      },
+      {
+        "field": "shipping_facts.site_requirement_values.storage area",
+        "value": "40 square metres",
+        "source_start": 97,
+        "source_end": 113,
+        "source_text": "40 square metres"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "layout approval"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-21",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "shipping_policy_state",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Hazel Site proposes Site North. The note does not say whether any site is approved.",
+    "expected_facts": {
+      "project_name": "Hazel Site",
+      "shipping_facts": {
+        "proposed_locations": [
+          "Site North"
+        ]
+      }
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Hazel Site",
+        "source_start": 10,
+        "source_end": 20,
+        "source_text": "Hazel Site"
+      },
+      {
+        "field": "shipping_facts.proposed_locations.0",
+        "value": "Site North",
+        "source_start": 30,
+        "source_end": 40,
+        "source_text": "Site North"
+      }
+    ],
+    "ambiguities": [
+      "approved locations unknown; absence is not an explicit empty list"
+    ],
+    "missing_facts": [
+      "approved_locations"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-22",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "shipping_policy_state",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Pine Site has two conflicting durations: 4 months and 7 months. No revision priority is provided.",
+    "expected_facts": {
+      "project_name": "Pine Site"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Pine Site",
+        "source_start": 10,
+        "source_end": 19,
+        "source_text": "Pine Site"
+      }
+    ],
+    "ambiguities": [
+      "duration conflict: 4 months versus 7 months"
+    ],
+    "missing_facts": [
+      "authoritative total_elapsed_duration"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-23",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "DEVELOPMENT",
+    "template_id": "project_pru",
+    "template_version": "2.0.10",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Cedar Extension has no remarks provided. Do not infer a status, capability or certificate. Its objective is supervised familiarisation.",
+    "expected_facts": {
+      "project_name": "Cedar Extension",
+      "objective": "supervised familiarisation"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Cedar Extension",
+        "source_start": 10,
+        "source_end": 25,
+        "source_text": "Cedar Extension"
+      },
+      {
+        "field": "objective",
+        "value": "supervised familiarisation",
+        "source_start": 118,
+        "source_end": 144,
+        "source_text": "supervised familiarisation"
+      }
+    ],
+    "ambiguities": [],
+    "missing_facts": [
+      "remarks",
+      "certifications"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "DRAFT-NL-24",
+    "status": "PENDING_HUMAN_REVIEW",
+    "split": "HELD_OUT",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2",
+    "fictional_non_sensitive": true,
+    "prompt": "Fictional Maple Reference describes a 0.5 kW training load. Another note says 500 W for the same load; preserve both units until the reviewer confirms the supported field.",
+    "expected_facts": {
+      "project_name": "Maple Reference"
+    },
+    "field_evidence": [
+      {
+        "field": "project_name",
+        "value": "Maple Reference",
+        "source_start": 10,
+        "source_end": 25,
+        "source_text": "Maple Reference"
+      }
+    ],
+    "ambiguities": [
+      "0.5 kW / 500 W: equivalent-looking values require reviewed numeric mapping; no silent conversion"
+    ],
+    "missing_facts": [
+      "power field mapping"
+    ],
+    "expected_facts_authority": "independent agent-authored DRAFT; not extractor output or human-approved truth",
+    "reviewer": null,
+    "reviewed_at": null
+  }
+]

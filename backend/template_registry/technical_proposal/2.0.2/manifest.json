@@ -1,0 +1,27 @@
+{
+  "artifact_hashes": {
+    "bindings.json": "c141d388710b36b841c2fa99c581bb7cf173b4397b76f455c4071726ca5c0f59",
+    "requirements.json": "0d651b5423d762e6cbb35edb78366ad92ea448cf0a227b0566bc3e9a88f93c4c",
+    "semantic_ir.json": "6cf2c6edb819115d9c36404f8248c90405250a04181ee0a55c464e5315e1c6a0",
+    "slots.json": "28ae7fbcf056f1bbc1a3fbb8b94914be8b044e78eaa489daf43cc233e528b326",
+    "structural_ir.json": "116963654cb0d6d38b8feb693b33e5e8a77753c5012d0f2d7a8b51cca986c359",
+    "template.docx": "51ef7807113ca427d484e778ddb5e488873767d61d2c2327388dd7e4909da55d"
+  },
+  "coverage_resolution": {
+    "decision_hash": "3f626ecabb987485ef2cbcda7d73e74be94e8fc4582606d4029221a0010a113f",
+    "decision_path": "artifacts/certification/current_templates_coverage_resolution.json",
+    "replaces_version": "2.0.0"
+  },
+  "identity": {
+    "created_at": "2026-09-01T11:12:42.254Z",
+    "registration_status": "DRAFT",
+    "review_version": "coverage_provenance_correction_v2",
+    "source_template_filename": "template.docx",
+    "template_hash": "51ef7807113ca427d484e778ddb5e488873767d61d2c2327388dd7e4909da55d",
+    "template_id": "technical_proposal",
+    "template_version": "2.0.2"
+  },
+  "package_hash": "be5981c7a151e38cf2adbb0731b03ced18c267ba93ca47e282a6bf602c0d9500",
+  "package_hash_version": "2",
+  "prompt_contract_version": "1"
+}

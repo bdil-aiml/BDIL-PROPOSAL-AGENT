@@ -1,0 +1,23 @@
+{
+  "snapshot": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\_rollback\\20261023_113519",
+  "files": 390,
+  "startup_red": 1,
+  "git_present": false,
+  "moved": [
+    ".env.example",
+    ".gitignore",
+    "artifacts",
+    "deploy",
+    "docs",
+    "examples",
+    "pyproject.toml",
+    "README.md",
+    "requirements.lock",
+    "requirements.txt",
+    "runtime_plans",
+    "scripts",
+    "src",
+    "template_registry",
+    "tests"
+  ]
+}

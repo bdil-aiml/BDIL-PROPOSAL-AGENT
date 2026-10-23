@@ -1,0 +1,23 @@
+FIELD:
+{{ section_display_name }}
+
+PURPOSE:
+{{ semantic_purpose }}
+
+REQUIRED COVERAGE:
+{% for item in required_coverage -%}
+- {{ item }}
+{% endfor %}
+
+VERIFIED PROJECT FACTS:
+{% for fact in verified_facts -%}
+- {{ fact.label }}: {{ fact.value }}
+{% else -%}
+- None supplied
+{% endfor %}
+
+OUTPUT REQUIREMENTS:
+- {{ output_preamble }}
+{% for requirement in output_style_requirements -%}
+- {{ requirement }}
+{% endfor %}

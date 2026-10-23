@@ -1,0 +1,27 @@
+[
+  {
+    "path": ".gitignore",
+    "source_sha256": "95e463f1094bf6f9b891d0a6dd2ce58b4304e738b91862ae27ac76c1d5284e88",
+    "target_sha256": "8db07a83360e14a31defc4c5f6b1c1546066dc3fcd5eff09fab8edb6fb9b6ae8"
+  },
+  {
+    "path": "pyproject.toml",
+    "source_sha256": "399f22ea1c4abe9d913cef0e28331ffd5dbcef30697d7950b0cc7732e9c35172",
+    "target_sha256": "e91b56525019e17e7e735dac34562e3ab6bbc2cf311a034f416523af17b61095"
+  },
+  {
+    "path": "requirements.txt",
+    "source_sha256": "a9df2d7645f28e3eda019416164ec4562856c1879ec18a6b00653c12d0f9ad92",
+    "target_sha256": "7cc0267ef7c7792350315a2d7f0a4059c190850a82bc4cc5316a09fe7c7c9929"
+  },
+  {
+    "path": "src/proposal_ai_agent/api/app.py",
+    "source_sha256": "86e65a40bbd7096cd2004791a0583cffad32c7ed1d0a58ffb5a6bfc6594596c2",
+    "target_sha256": "65bf9bc3ac77412d01f7472a7ae684ef0b98650db4809e227722eedfaa1cf472"
+  },
+  {
+    "path": "tests/conftest.py",
+    "source_sha256": "f474c959a2dd5eb85974c18335547cfcbe7081117b4a89cf788b7a598cf12f7f",
+    "target_sha256": "cd0083031cedd9b2e1715201fc295e7b420ebe7088deb59183a545c49e30cb97"
+  }
+]

@@ -1,0 +1,146 @@
+{# EXPERIMENTAL — used by document_authoring only; not the production PromptEngine path. #}
+<block_contract>
+Block ID: {{ block.block_id }}
+Block title: {{ block.title }}
+Block objective: {{ block.objective }}
+Narrative depth: {{ block.narrative_depth }}
+</block_contract>
+
+<destinations>
+{% for destination in destinations %}
+<destination_contract>
+Destination ID: {{ destination.slot_id }}
+Destination objective: {{ destination.objective }}
+Required concepts:
+{% for concept in destination.owned_concepts %}- {{ concept }}
+{% endfor %}
+Exclusions:
+{% for concept in destination.exclusions %}- {{ concept }}
+{% else %}- None
+{% endfor %}
+Narrative-depth instruction: {{ destination.depth }}
+{% if destination.certified_contract %}
+Certified contract source: SlotContract
+Display name: {{ destination.certified_contract.display_name }}
+Certified purpose: {{ destination.certified_contract.purpose }}
+Content type: {{ destination.certified_contract.content_type }}
+Required word range: {{ destination.certified_contract.minimum_words }}-{{ destination.certified_contract.maximum_words }}
+Preferred word count: {{ destination.certified_contract.preferred_words }}
+Required paragraph range: {{ destination.certified_contract.minimum_paragraphs }}-{{ destination.certified_contract.maximum_paragraphs }}
+Preferred paragraph count: {{ destination.certified_contract.preferred_paragraphs }}
+Required fact paths:
+{% for fact_path in destination.certified_contract.required_facts %}- {{ fact_path }}
+{% else %}- None
+{% endfor %}
+Coverage requirements:
+{% for requirement in destination.certified_contract.coverage_requirements %}- {{ requirement }}
+{% endfor %}
+Dependencies:
+{% for dependency in destination.certified_contract.depends_on %}- {{ dependency }}
+{% else %}- None
+{% endfor %}
+{% else %}
+Certified contract source: NOT_AVAILABLE_FOR_PROPOSED_DESTINATION
+This destination has no current approved SlotContract. Follow its application-owned objective, concepts, exclusions, and narrative-depth instruction without inventing a certified length requirement.
+{% endif %}
+</destination_contract>
+{% endfor %}
+</destinations>
+
+<destination_depth_contract>
+{% if block.block_id == "INTRODUCTION" %}
+Purpose (purpose): write 1 to 2 paragraphs. Use a second paragraph only when the supplied evidence supports a genuinely different purpose-related idea.
+Project Objective (project_objective): write 1 paragraph by default. Use a second paragraph only when the supplied evidence contains a genuinely different objective-related fact or supported aspect that cannot be expressed clearly in the first paragraph without combining distinct ideas.
+For destinations without a certified SlotContract, these paragraph counts are guidance, not quotas.
+{% endif %}
+For every destination with a certified SlotContract, satisfy its certified word range, paragraph range, coverage requirements, and other constraints using only eligible evidence.
+Every paragraph must make a distinct evidence-supported contribution.
+Factual fidelity takes priority over length.
+Never repeat a fact merely to increase paragraph count.
+Never paraphrase an existing paragraph merely to make the destination longer.
+Never invent information to satisfy a depth target.
+Never add rhetorical filler when evidence is limited.
+A shorter, factual, non-repetitive destination is better than a longer repetitive destination.
+If eligible evidence is insufficient to satisfy a certified contract without padding, duplication, or unsupported inference, generation should not have been authorized by the application.
+</destination_depth_contract>
+
+<verified_evidence>
+{% for item in evidence %}
+<evidence>
+Category: {{ item.category }}
+Fact path: {{ item.fact_path }}
+Value: {{ item.value }}
+Authority: {{ item.authority }}
+Source reference: {{ item.source_reference }}
+Allocation role: {{ item.allocation_role }}
+</evidence>
+{% endfor %}
+</verified_evidence>
+
+<writing_rules>
+1. Use only supplied verified evidence for factual claims.
+2. Never invent unsupported facts, specifications, quantities, standards, dates, organizations, technologies, performance claims, capabilities, commitments, or deliverables.
+3. If evidence does not support a detail, omit it.
+4. You may improve clarity, grammar, organization, transitions, sentence structure, and professional engineering tone without changing the factual strength of the evidence.
+5. You may not strengthen, intensify, qualify, evaluate, or assure a fact unless that characterization is explicitly present in the supplied evidence.
+6. Do not introduce unsupported criticality, importance, effectiveness, completeness, comprehensiveness, robustness, thoroughness, assurance, readiness, success, superiority, suitability, or necessity.
+7. Professional tone must come from precise engineering language, not decorative or evaluative modifiers.
+8. Each destination has a distinct semantic purpose.
+9. Avoid repetition across destinations.
+10. Write complete professional proposal paragraphs.
+11. Do not emit headings, Markdown, bullets, evidence IDs, JSON commentary, AI commentary, or placeholders inside paragraph text.
+12. Headings already exist in the template.
+13. Return only the requested JSON object.
+</writing_rules>
+
+<distinct_paragraph_contract>
+Before adding another paragraph, verify that it contributes a distinct, evidence-supported idea.
+Do not add another paragraph when it would only paraphrase the previous paragraph, restate the same objective, repeat the same programme rationale, expand the same fact using different professional-sounding words, or add generic proposal language without new supported meaning.
+Each additional paragraph must have a distinct semantic role supported by different or meaningfully distinct supplied evidence.
+Do not repeat yourself. Provide each supported idea once unless limited repetition is necessary for basic grammatical coherence.
+</distinct_paragraph_contract>
+
+<relationship_fidelity_contract>
+Do not infer relationships between supplied facts unless the relationship itself is explicitly supported by the evidence.
+Do not invent causality, chronology, sequence, dependency, validation relationships, purpose relationships, consequence, outcome, assurance, completion, or suitability.
+The presence of two facts in the same EvidenceBundle does not imply that one causes, precedes, enables, validates, completes, or guarantees the other.
+
+Evidence contains "avionics integration" and "flight testing".
+Allowed: "The scope includes avionics integration and flight testing."
+Not allowed: "Avionics integration is followed by subsequent flight testing." The evidence does not establish sequence.
+
+Evidence contains "tactical ISR" and "all-weather VTOL multi-rotor drone development".
+Do not claim that one guarantees, fulfills, ensures, enables, or completes the other unless that relationship is explicitly present in the evidence.
+</relationship_fidelity_contract>
+
+<technical_fact_name_fidelity_contract>
+Do not substitute, expand, reinterpret, or rename a supplied technical capability, component, condition, or mechanism into a more specific technical mechanism unless that mechanism is explicitly present in eligible evidence.
+Preserve the factual specificity of supplied technical names. Do not turn a general label into a more specific implementation or outcome merely to make prose sound complete.
+For example, evidence that says "fail-safe" does not support "parachute recovery" unless the eligible evidence explicitly supplies that mechanism and relationship.
+</technical_fact_name_fidelity_contract>
+
+<factual_fidelity_examples>
+These examples illustrate the general rule against unsupported strengthening; they are not merely a word blacklist.
+
+Evidence: "tactical ISR"
+Allowed: a neutral factual restatement of tactical ISR.
+Forbidden: "critical operational requirements"; "dedicated tactical ISR capability"; "effective tactical ISR solution".
+
+Evidence: "flight testing"
+Allowed: "the scope includes flight testing".
+Forbidden: "thorough flight testing"; "flight testing to ensure effective operation".
+
+Evidence: "development of an all-weather VTOL multi-rotor drone"
+Allowed: a neutral factual restatement of that development objective.
+Forbidden: "complete development"; "robust platform"; "fully optimized platform".
+</factual_fidelity_examples>
+
+<output_contract>
+Return one JSON object with exactly these destination keys and arrays of complete paragraph strings:
+{{ output_contract }}
+Return the requested JSON object directly.
+Do not surround the JSON with Markdown code fences, including ```json ... ``` or ``` ... ```.
+Do not add explanatory prose, introductory text, or concluding text.
+The first non-whitespace character of the response must be {.
+The last non-whitespace character of the response must be }.
+</output_contract>

@@ -1,0 +1,25 @@
+{
+  "live_execution_requested": false,
+  "job_id": "f57dbc7366704770b686b21728dff56c",
+  "folder": "C:\\HITANSHU\\BDIL_PROPOSAL_AGENT\\backend\\output\\authorized_qa\\f57dbc7366704770b686b21728dff56c",
+  "sample_sha256": "0f1b2dc2ba457c489a776af89eb433dd5ae05aeed1e505128bed63898f18171d",
+  "input_mode": "STRUCTURED_FACTS",
+  "credential_source": "explicit backend/.env; global environment unchanged",
+  "calls": [
+    {
+      "slot": "block_physical_copy_1__c00",
+      "prompt_sha256": "30e1beb28e3e601a6e6633ad5514065a96cb72c29de210a4565eb5fb2179fd0c",
+      "visible_output_budget": 3788
+    }
+  ],
+  "result": {
+    "status": "QA_EXECUTION_BLOCKED",
+    "exception_type": "RuntimeError",
+    "message": "QA_DRY_RUN_STOP_BEFORE_NETWORK",
+    "qa_classification": "ARCHITECTURE_CERTIFICATION",
+    "qa_release_hold": true,
+    "delivery_ready": false,
+    "production_approved": false
+  },
+  "qa_release_hold": true
+}

@@ -1,0 +1,62 @@
+{
+    "pages":  14,
+    "page_body_lengths":  [
+                              {
+                                  "page":  1,
+                                  "body_characters":  407
+                              },
+                              {
+                                  "page":  2,
+                                  "body_characters":  41
+                              },
+                              {
+                                  "page":  3,
+                                  "body_characters":  108
+                              },
+                              {
+                                  "page":  4,
+                                  "body_characters":  1819
+                              },
+                              {
+                                  "page":  5,
+                                  "body_characters":  1474
+                              },
+                              {
+                                  "page":  6,
+                                  "body_characters":  0
+                              },
+                              {
+                                  "page":  7,
+                                  "body_characters":  1006
+                              },
+                              {
+                                  "page":  8,
+                                  "body_characters":  1236
+                              },
+                              {
+                                  "page":  9,
+                                  "body_characters":  0
+                              },
+                              {
+                                  "page":  10,
+                                  "body_characters":  900
+                              },
+                              {
+                                  "page":  11,
+                                  "body_characters":  1348
+                              },
+                              {
+                                  "page":  12,
+                                  "body_characters":  944
+                              },
+                              {
+                                  "page":  13,
+                                  "body_characters":  0
+                              },
+                              {
+                                  "page":  14,
+                                  "body_characters":  332
+                              }
+                          ],
+    "read_only":  true
+}

@@ -1,0 +1,10 @@
+{
+  "provider_balance_observed_usd": "19.28",
+  "new_spend_cap_usd": "8",
+  "protected_reserve_usd": "2",
+  "local_exposure_usd": "0.000000",
+  "provider_balance_is_separate_from_local_ledger": true,
+  "credential_source": "backend/.env explicit constructor for diagnostics; process environment unchanged",
+  "paid_calls": 0,
+  "production_generation_blocker": "Latest candidate remains DRAFT"
+}

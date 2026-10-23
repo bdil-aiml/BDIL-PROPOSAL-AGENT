@@ -1,0 +1,3164 @@
+{
+  "headings": [
+    {
+      "heading_id": "heading_001",
+      "text": "1. Problem Statement & Strategic Rationale",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 15,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_002",
+      "text": "1.1 What \"Quantum Radar\" Means, Technically",
+      "level": 2,
+      "parent_heading_id": "heading_001",
+      "body_index": 16,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_003",
+      "text": "1.2 Quantum Radar vs. Classical Radar — the Precise Claim",
+      "level": 2,
+      "parent_heading_id": "heading_001",
+      "body_index": 22,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_004",
+      "text": "1.3 Why \"Sovereign\" (Indigenous) Capability Matters Here",
+      "level": 2,
+      "parent_heading_id": "heading_001",
+      "body_index": 25,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_005",
+      "text": "1.3.1 Export-control exposure of the underlying components",
+      "level": 3,
+      "parent_heading_id": "heading_004",
+      "body_index": 27,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_006",
+      "text": "1.3.2 Strategic-autonomy and technology-denial risk",
+      "level": 3,
+      "parent_heading_id": "heading_004",
+      "body_index": 29,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_007",
+      "text": "1.3.3 Alignment with India's own quantum-technology investment",
+      "level": 3,
+      "parent_heading_id": "heading_004",
+      "body_index": 31,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_008",
+      "text": "1.4 The Specific Operational Gap",
+      "level": 2,
+      "parent_heading_id": "heading_001",
+      "body_index": 33,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_009",
+      "text": "2. Technical Background & State of the Art",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 38,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_010",
+      "text": "2.1 Global Research Status — Comparative Summary",
+      "level": 2,
+      "parent_heading_id": "heading_009",
+      "body_index": 39,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_011",
+      "text": "2.2 {{ core_physics_heading }}",
+      "level": 2,
+      "parent_heading_id": "heading_009",
+      "body_index": 43,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_012",
+      "text": "2.2.1 {{ heading_2_2_1 }}",
+      "level": 3,
+      "parent_heading_id": "heading_011",
+      "body_index": 45,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_013",
+      "text": "2.2.2 {{ heading_2_2_2 }}",
+      "level": 3,
+      "parent_heading_id": "heading_011",
+      "body_index": 47,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_014",
+      "text": "2.2.3 {{ heading_2_2_3 }}",
+      "level": 3,
+      "parent_heading_id": "heading_011",
+      "body_index": 49,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_015",
+      "text": "2.3 {{ heading_2_3 }}",
+      "level": 2,
+      "parent_heading_id": "heading_009",
+      "body_index": 53,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_016",
+      "text": "2.3.1 {{ heading_2_3_1 }}",
+      "level": 3,
+      "parent_heading_id": "heading_015",
+      "body_index": 54,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_017",
+      "text": "2.3.2 {{ heading_2_3_2 }}",
+      "level": 3,
+      "parent_heading_id": "heading_015",
+      "body_index": 56,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_018",
+      "text": "2.3.3 {{ heading_2_3_3 }}",
+      "level": 3,
+      "parent_heading_id": "heading_015",
+      "body_index": 58,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_019",
+      "text": "2.4 {{ heading_2_4 }}",
+      "level": 2,
+      "parent_heading_id": "heading_009",
+      "body_index": 60,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_020",
+      "text": "3. Proposed Technical Approach",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 63,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_021",
+      "text": "3.1 System Architecture",
+      "level": 2,
+      "parent_heading_id": "heading_020",
+      "body_index": 64,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_022",
+      "text": "3.2 {{ heading_3_2 }}",
+      "level": 2,
+      "parent_heading_id": "heading_020",
+      "body_index": 68,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_023",
+      "text": "3.3 {{ heading_3_3 }}",
+      "level": 2,
+      "parent_heading_id": "heading_020",
+      "body_index": 73,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_024",
+      "text": "3.4 {{ heading_3_4 }}",
+      "level": 2,
+      "parent_heading_id": "heading_020",
+      "body_index": 76,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_025",
+      "text": "4. Development Roadmap & TRL Progression",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 80,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_026",
+      "text": "4.1 Where This Proposal's Scope Ends",
+      "level": 2,
+      "parent_heading_id": "heading_025",
+      "body_index": 84,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_027",
+      "text": "4.2 Metrics Discipline",
+      "level": 2,
+      "parent_heading_id": "heading_025",
+      "body_index": 86,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_028",
+      "text": "5. Work Breakdown Structure",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 88,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_029",
+      "text": "5.1 Skill-Mix Observation",
+      "level": 2,
+      "parent_heading_id": "heading_028",
+      "body_index": 92,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_030",
+      "text": "6. Risk Assessment",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 94,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_031",
+      "text": "6.1 Technical Risks",
+      "level": 2,
+      "parent_heading_id": "heading_030",
+      "body_index": 95,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_032",
+      "text": "6.2 Schedule and Cost Risks",
+      "level": 2,
+      "parent_heading_id": "heading_030",
+      "body_index": 98,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_033",
+      "text": "6.3 Fallback Position: Hybrid Quantum-Classical Mode",
+      "level": 2,
+      "parent_heading_id": "heading_030",
+      "body_index": 102,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_034",
+      "text": "7. Resource & Infrastructure Requirements",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 104,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_035",
+      "text": "7.1 Specialised Laboratory Equipment",
+      "level": 2,
+      "parent_heading_id": "heading_034",
+      "body_index": 105,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_036",
+      "text": "7.2 Testing Infrastructure",
+      "level": 2,
+      "parent_heading_id": "heading_034",
+      "body_index": 109,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_037",
+      "text": "7.3 Manpower Plan",
+      "level": 2,
+      "parent_heading_id": "heading_034",
+      "body_index": 114,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_038",
+      "text": "8. Indigenization & IP",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 118,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_039",
+      "text": "8.1 Domestic vs. Import-Dependent Components",
+      "level": 2,
+      "parent_heading_id": "heading_038",
+      "body_index": 119,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_040",
+      "text": "8.1.1 SCOMET / export-control handling for imported components",
+      "level": 3,
+      "parent_heading_id": "heading_039",
+      "body_index": 122,
+      "style": "Heading3"
+    },
+    {
+      "heading_id": "heading_041",
+      "text": "8.2 IP Ownership Structure and Patent Landscape",
+      "level": 2,
+      "parent_heading_id": "heading_038",
+      "body_index": 124,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_042",
+      "text": "9. Budget Estimate",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 128,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_043",
+      "text": "9.1 Phase-wise Cost Breakdown",
+      "level": 2,
+      "parent_heading_id": "heading_042",
+      "body_index": 130,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_044",
+      "text": "9.2 {{ heading_9_2 }}",
+      "level": 2,
+      "parent_heading_id": "heading_042",
+      "body_index": 133,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_045",
+      "text": "9.3 {{ heading_9_3 }}",
+      "level": 2,
+      "parent_heading_id": "heading_042",
+      "body_index": 135,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_046",
+      "text": "10. Dual-Use & Broader Applications",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 137,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_047",
+      "text": "10.1 Quantum-Secure Communication Synergy",
+      "level": 2,
+      "parent_heading_id": "heading_046",
+      "body_index": 139,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_048",
+      "text": "10.2 Scientific Instrumentation",
+      "level": 2,
+      "parent_heading_id": "heading_046",
+      "body_index": 141,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_049",
+      "text": "10.3 Commercialisation Framing",
+      "level": 2,
+      "parent_heading_id": "heading_046",
+      "body_index": 145,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_050",
+      "text": "11. Compliance & Alignment",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 147,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_051",
+      "text": "11.1 Mapping to ADITI 4.0 Problem Statement 9",
+      "level": 2,
+      "parent_heading_id": "heading_050",
+      "body_index": 148,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_052",
+      "text": "11.2 Timeline Compliance — Flagged as a Blocking Issue",
+      "level": 2,
+      "parent_heading_id": "heading_050",
+      "body_index": 152,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_053",
+      "text": "11.3 Primary-Source Gap — Also Flagged",
+      "level": 2,
+      "parent_heading_id": "heading_050",
+      "body_index": 154,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_054",
+      "text": "11.4 Export Control (SCOMET) Implications",
+      "level": 2,
+      "parent_heading_id": "heading_050",
+      "body_index": 156,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_055",
+      "text": "Annexure A: Consolidated References",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 160,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_056",
+      "text": "Annexure B: Open Placeholders Requiring Company / Programme Data",
+      "level": 1,
+      "parent_heading_id": null,
+      "body_index": 164,
+      "style": "Heading1"
+    },
+    {
+      "heading_id": "heading_057",
+      "text": "B.1 Company Identifiers (Cover Page, Section 8.2)",
+      "level": 2,
+      "parent_heading_id": "heading_056",
+      "body_index": 166,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_058",
+      "text": "B.2 Programme Decisions",
+      "level": 2,
+      "parent_heading_id": "heading_056",
+      "body_index": 174,
+      "style": "Heading2"
+    },
+    {
+      "heading_id": "heading_059",
+      "text": "B.3 Submission-Blocking Items (also flagged inline in Section 11)",
+      "level": 2,
+      "parent_heading_id": "heading_056",
+      "body_index": 179,
+      "style": "Heading2"
+    }
+  ],
+  "paragraph_regions": [
+    {
+      "region_id": "paragraph_0000",
+      "package_part": "word/document.xml",
+      "body_index": 0,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "6c5691d613472230d07e4e9e3dcc056c90e1116b33d7114ed7cd9b8d1d44bd75"
+    },
+    {
+      "region_id": "paragraph_0001",
+      "package_part": "word/document.xml",
+      "body_index": 1,
+      "text": "TECHNICAL PROPOSAL",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "83868a5c30c13cfdd285fc92dc037b1de90e77e00fbd74b2f23d2f5e292ec783"
+    },
+    {
+      "region_id": "paragraph_0002",
+      "package_part": "word/document.xml",
+      "body_index": 2,
+      "text": "{{ project_title }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "ee7390c34ae04d0303e18eb26bf91bc63a15b1aa3c72f717f8c1807c5086d86c"
+    },
+    {
+      "region_id": "paragraph_0003",
+      "package_part": "word/document.xml",
+      "body_index": 3,
+      "text": "{{ submission_reference }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "dd33de85ff4afbcdd99679b8486eadcae7cd4283eb996ba890eb2cc543d54d58"
+    },
+    {
+      "region_id": "paragraph_0004",
+      "package_part": "word/document.xml",
+      "body_index": 4,
+      "text": "Defence Innovation Organisation (DIO) / Innovations for Defence Excellence (iDEX), Ministry of Defence, Government of India",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "cde1bccf8443fa0cb9930697e27c9dcb8516b331d195b55593da4ea8b724633b"
+    },
+    {
+      "region_id": "paragraph_0005",
+      "package_part": "word/document.xml",
+      "body_index": 5,
+      "text": "Submitted by: [COMPANY_NAME] (Bharati Defence and Infrastructure Limited)",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "bb95e8aadcf48e0c793aa4a2eedae8274816fd528b12b953c7182881f4c9bc4c"
+    },
+    {
+      "region_id": "paragraph_0006",
+      "package_part": "word/document.xml",
+      "body_index": 6,
+      "text": "CIN: [CIN]  |  GSTIN: [GSTIN]  |  PAN: [PAN]  |  Udyam Reg. No.: [UDYAM_REGISTRATION_NUMBER, IF APPLICABLE]",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "0ad6c259a9b2b0033c6d4f23fee2787f13cad7026c75f2c51d8f0ded5501ee6b"
+    },
+    {
+      "region_id": "paragraph_0007",
+      "package_part": "word/document.xml",
+      "body_index": 7,
+      "text": "Document ID: [DOCUMENT_ID]   |   Version: [VERSION_NUMBER]   |   Date: 01 September 2026",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "3e34bbf784b5d772fd8458f99d50c55949af9a520613b194f9810f73c7b21793"
+    },
+    {
+      "region_id": "paragraph_0008",
+      "package_part": "word/document.xml",
+      "body_index": 8,
+      "text": "Classification: [SECURITY_CLASSIFICATION — e.g., Restricted / Company Confidential]",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "47f9fb3d204f3c8dd7b86d4699f9fe49c385faa6d2f453b92e5544b3de95fd8a"
+    },
+    {
+      "region_id": "paragraph_0009",
+      "package_part": "word/document.xml",
+      "body_index": 9,
+      "text": "IMPORTANT SUBMISSION-TIMING NOTE",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "ddd891e003980477aad4ab17f6d7d092f3398428c439196254a1c4af7d98f326"
+    },
+    {
+      "region_id": "paragraph_0010",
+      "package_part": "word/document.xml",
+      "body_index": 10,
+      "text": "{{ cover_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "4f9b5ea464718037b00173b194862a9dd4b8f614e5d61343d10c59f998c78f31"
+    },
+    {
+      "region_id": "paragraph_0011",
+      "package_part": "word/document.xml",
+      "body_index": 11,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "91c34f9c4d65e98538dfd97cdba3ebb189dc51a9c2d9e6ced5950ab6125b21a2"
+    },
+    {
+      "region_id": "paragraph_0012",
+      "package_part": "word/document.xml",
+      "body_index": 12,
+      "text": "Table of Contents",
+      "style": "TOCHeading",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "2a790e347575776bb6c7e87e0d8aaf2c3981192b1beab55b36f3c2dfbff9e86f"
+    },
+    {
+      "region_id": "paragraph_0013",
+      "package_part": "word/document.xml",
+      "body_index": 13,
+      "text": "Update this TOC in Microsoft Word.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "4b398c126b5de906b7f3d9538e6ab2ec62579d9412f12f327ccfd21e76a0858b"
+    },
+    {
+      "region_id": "paragraph_0014",
+      "package_part": "word/document.xml",
+      "body_index": 14,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": null,
+      "fingerprint": "91c34f9c4d65e98538dfd97cdba3ebb189dc51a9c2d9e6ced5950ab6125b21a2"
+    },
+    {
+      "region_id": "paragraph_0015",
+      "package_part": "word/document.xml",
+      "body_index": 15,
+      "text": "1. Problem Statement & Strategic Rationale",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_001",
+      "fingerprint": "38c8812c5169876327b488543a08180f7fbfbb61b17f5e6227a4c0ea9a87bb77"
+    },
+    {
+      "region_id": "paragraph_0016",
+      "package_part": "word/document.xml",
+      "body_index": 16,
+      "text": "1.1 What \"Quantum Radar\" Means, Technically",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "7efdea4e4912b52aad51f29721d58a80a428e5bcd78d9c2456cd743cc431009a"
+    },
+    {
+      "region_id": "paragraph_0017",
+      "package_part": "word/document.xml",
+      "body_index": 17,
+      "text": "{{ 1_1_what_quantum_radar_means_technically_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "149d606e299a3b645b293da16ca6958a58aa37caabe0815fe141aa5f90d5de40"
+    },
+    {
+      "region_id": "paragraph_0018",
+      "package_part": "word/document.xml",
+      "body_index": 18,
+      "text": "{{ 1_1_what_quantum_radar_means_technically_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "35ed458a1c4e8d474e99917b404bdfc245e49f11c1a042e6b8988ca2b42a521d"
+    },
+    {
+      "region_id": "paragraph_0019",
+      "package_part": "word/document.xml",
+      "body_index": 19,
+      "text": "{{ 1_1_what_quantum_radar_means_technically_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "d1d65b3e2586c0d839c3ee0c5c91d3caaf21114db9a409bc346044149f1daed7"
+    },
+    {
+      "region_id": "paragraph_0020",
+      "package_part": "word/document.xml",
+      "body_index": 20,
+      "text": "{{ 1_1_what_quantum_radar_means_technically_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "d183889593f0a1baa52e3c2fb983b1237b93ca0bfb7dfcc4eb689b74f7bb9d7d"
+    },
+    {
+      "region_id": "paragraph_0021",
+      "package_part": "word/document.xml",
+      "body_index": 21,
+      "text": "{{ 1_1_what_quantum_radar_means_technically_5 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_002",
+      "fingerprint": "f4c645599804895edad3cdf1a2d6fd35dcd8cb6b1970bc62e776ba1cc73f7654"
+    },
+    {
+      "region_id": "paragraph_0022",
+      "package_part": "word/document.xml",
+      "body_index": 22,
+      "text": "1.2 Quantum Radar vs. Classical Radar — the Precise Claim",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "35acf56517ca72bb665b1ec980684ce0ee262930c4376e5db0b1e2e1cdf6df09"
+    },
+    {
+      "region_id": "paragraph_0023",
+      "package_part": "word/document.xml",
+      "body_index": 23,
+      "text": "{{ 1_2_quantum_radar_vs_classical_radar_the_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "5d3181989f1677d8220722e85be6c218b6fe73b571000768616ce5d64346593a"
+    },
+    {
+      "region_id": "paragraph_0024",
+      "package_part": "word/document.xml",
+      "body_index": 24,
+      "text": "{{ 1_2_quantum_radar_vs_classical_radar_the_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_003",
+      "fingerprint": "dcf91304b576a4ba625558949cab789a44c26512159188e78edeb3e3e704ea5f"
+    },
+    {
+      "region_id": "paragraph_0025",
+      "package_part": "word/document.xml",
+      "body_index": 25,
+      "text": "1.3 Why \"Sovereign\" (Indigenous) Capability Matters Here",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "36830d8c30c92898973a91c8a00b1fa9d89828d079b359e512c1cae4068a1340"
+    },
+    {
+      "region_id": "paragraph_0026",
+      "package_part": "word/document.xml",
+      "body_index": 26,
+      "text": "{{ 1_3_why_sovereign_indigenous_capability__1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_004",
+      "fingerprint": "c79f242d0c1e1ccfaee845f775d5777cf3ed2de7f30f03b65611501edba3d1ef"
+    },
+    {
+      "region_id": "paragraph_0027",
+      "package_part": "word/document.xml",
+      "body_index": 27,
+      "text": "1.3.1 Export-control exposure of the underlying components",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "09118ccfa70676fb54338d2a9687e2ecaa3495cf9412c3164ef1905459760b90"
+    },
+    {
+      "region_id": "paragraph_0028",
+      "package_part": "word/document.xml",
+      "body_index": 28,
+      "text": "{{ 1_3_1_export_control_exposure_of_the_und_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_005",
+      "fingerprint": "9a00bdae0c5340e80fc461d685f07063da1dd9c97df945c11aa9b6f55b1f78ce"
+    },
+    {
+      "region_id": "paragraph_0029",
+      "package_part": "word/document.xml",
+      "body_index": 29,
+      "text": "1.3.2 Strategic-autonomy and technology-denial risk",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_006",
+      "fingerprint": "4d0299b2c221e14f3bb6554e37857e5f9383206d165707e57a09d72b5ab06c3b"
+    },
+    {
+      "region_id": "paragraph_0030",
+      "package_part": "word/document.xml",
+      "body_index": 30,
+      "text": "{{ 1_3_2_strategic_autonomy_and_technology__1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_006",
+      "fingerprint": "6eecc6d00330bee6c8c9808768aa98ab06df48fe7391be9cfa69464f4ddc8daa"
+    },
+    {
+      "region_id": "paragraph_0031",
+      "package_part": "word/document.xml",
+      "body_index": 31,
+      "text": "1.3.3 Alignment with India's own quantum-technology investment",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "6aaa52ef1fff5428f22a471e91ce5e20987256fd0c987fccd1aac19e95c934ec"
+    },
+    {
+      "region_id": "paragraph_0032",
+      "package_part": "word/document.xml",
+      "body_index": 32,
+      "text": "{{ 1_3_3_alignment_with_india_s_own_quantum_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_007",
+      "fingerprint": "8a3dba1dbd65d26b23f5def988db15ad2264493002ad9ba148852e4fdced9970"
+    },
+    {
+      "region_id": "paragraph_0033",
+      "package_part": "word/document.xml",
+      "body_index": 33,
+      "text": "1.4 The Specific Operational Gap",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "b6ed9817e3ed1d9a4689fdd9f4ee331de5aac475393238ffc67900c7d73a0288"
+    },
+    {
+      "region_id": "paragraph_0034",
+      "package_part": "word/document.xml",
+      "body_index": 34,
+      "text": "{{ 1_4_the_specific_operational_gap_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "e344e4211beb3927f87f113678a66e9584ed415ea34da80936cab3d0dc09a26f"
+    },
+    {
+      "region_id": "paragraph_0035",
+      "package_part": "word/document.xml",
+      "body_index": 35,
+      "text": "{{ 1_4_the_specific_operational_gap_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "a4ef73f1e06a3dbd3919580f58892a2b919477c8be46eeaa36eea55e1aae17a2"
+    },
+    {
+      "region_id": "paragraph_0036",
+      "package_part": "word/document.xml",
+      "body_index": 36,
+      "text": "{{ 1_4_the_specific_operational_gap_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "7a9f85176669152abbe70f66b382fd0a5cd6eda3762b4255a492ba733ce8f1fb"
+    },
+    {
+      "region_id": "paragraph_0037",
+      "package_part": "word/document.xml",
+      "body_index": 37,
+      "text": "{{ 1_4_the_specific_operational_gap_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_008",
+      "fingerprint": "c3f02cf39f2b61961dde3fca943e3fdef87d1e9bc995d7905f04834db1aec475"
+    },
+    {
+      "region_id": "paragraph_0038",
+      "package_part": "word/document.xml",
+      "body_index": 38,
+      "text": "2. Technical Background & State of the Art",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_009",
+      "fingerprint": "5067a142a642fb9f02a86f11408e3588c1ddc527c2e1852ef76baeefb7de1146"
+    },
+    {
+      "region_id": "paragraph_0039",
+      "package_part": "word/document.xml",
+      "body_index": 39,
+      "text": "2.1 Global Research Status — Comparative Summary",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "f01a6d31bb8509263a60beed3f6d007bee021038b59c94ec50f95f940a2bc4cf"
+    },
+    {
+      "region_id": "paragraph_0040",
+      "package_part": "word/document.xml",
+      "body_index": 40,
+      "text": "{{ 2_1_global_research_status_comparative_s_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "b02ba6ae38963974bcfeff5ca7955c7a12b66684e2bedba27da175bb03df7294"
+    },
+    {
+      "region_id": "paragraph_0042",
+      "package_part": "word/document.xml",
+      "body_index": 42,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_010",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0043",
+      "package_part": "word/document.xml",
+      "body_index": 43,
+      "text": "2.2 {{ core_physics_heading }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "ea5fcf3e7ab26d3a1f327a85141fb075b1da55cc149cfc101eb2269b263c20a7"
+    },
+    {
+      "region_id": "paragraph_0044",
+      "package_part": "word/document.xml",
+      "body_index": 44,
+      "text": "{{ 2_2_core_physics_of_the_quantum_illumina_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_011",
+      "fingerprint": "3d224becc7cdd006d225caf4fff5b766c8ab3f0b97475a6f166358a8cbd9bb1b"
+    },
+    {
+      "region_id": "paragraph_0045",
+      "package_part": "word/document.xml",
+      "body_index": 45,
+      "text": "2.2.1 {{ heading_2_2_1 }}",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_012",
+      "fingerprint": "bbc45605a33c4335698af4569d838ee054cd5a8c6ff62541537ff0d42ee80ead"
+    },
+    {
+      "region_id": "paragraph_0046",
+      "package_part": "word/document.xml",
+      "body_index": 46,
+      "text": "{{ 2_2_1_entangled_pair_generation_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_012",
+      "fingerprint": "1256da76e57e69a69297f963f17aef22721cf266d73e3c65f8f5246b430fb3d2"
+    },
+    {
+      "region_id": "paragraph_0047",
+      "package_part": "word/document.xml",
+      "body_index": 47,
+      "text": "2.2.2 {{ heading_2_2_2 }}",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "16892cc8e0b33e892925ae5a125ee46ea903a4e0d3ed8c62234b12b40e6beaa7"
+    },
+    {
+      "region_id": "paragraph_0048",
+      "package_part": "word/document.xml",
+      "body_index": 48,
+      "text": "{{ 2_2_2_idler_retention_and_receiver_archi_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_013",
+      "fingerprint": "4fd218aefd3740b30d26ee9a9a6aacc9b6835a573f53a2dfb75e1f0593c7b799"
+    },
+    {
+      "region_id": "paragraph_0049",
+      "package_part": "word/document.xml",
+      "body_index": 49,
+      "text": "2.2.3 {{ heading_2_2_3 }}",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "149062ef55131becc9aa75b1b0303221e4eeb097aa1a72ef2a343db3a585f2ed"
+    },
+    {
+      "region_id": "paragraph_0050",
+      "package_part": "word/document.xml",
+      "body_index": 50,
+      "text": "{{ 2_2_3_detector_technology_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "c7806a11b77a615aed42b71cd05f43fba2335a6ebed7fe5727985b0d90841ff7"
+    },
+    {
+      "region_id": "paragraph_0051",
+      "package_part": "word/document.xml",
+      "body_index": 51,
+      "text": "{{ 2_2_3_detector_technology_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "b20e19cf3a2909cbd52856b3023d4335510f460237af2ee17b07cbd006aaf9cc"
+    },
+    {
+      "region_id": "paragraph_0052",
+      "package_part": "word/document.xml",
+      "body_index": 52,
+      "text": "{{ 2_2_3_detector_technology_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_014",
+      "fingerprint": "27b5f11c2faba99d1709367ebafa914c9e242aab0ab0def7c1034a1eec765f6b"
+    },
+    {
+      "region_id": "paragraph_0053",
+      "package_part": "word/document.xml",
+      "body_index": 53,
+      "text": "2.3 {{ heading_2_3 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_015",
+      "fingerprint": "631b3b7fd50a9cc8f9c463bfda2877e3fdcf6a04e1c19a1fc0ea9ac5fd5c9ff6"
+    },
+    {
+      "region_id": "paragraph_0054",
+      "package_part": "word/document.xml",
+      "body_index": 54,
+      "text": "2.3.1 {{ heading_2_3_1 }}",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "d08d1cb997c7847a968681ff3393bc3aec891450eb8d851ce4b57606ae564c17"
+    },
+    {
+      "region_id": "paragraph_0055",
+      "package_part": "word/document.xml",
+      "body_index": 55,
+      "text": "{{ 2_3_1_entanglement_decoherence_over_prop_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_016",
+      "fingerprint": "450c5c282abf5bd0a44e6c83bbbda6e14091151a4bbdf36a355aea4d86f56357"
+    },
+    {
+      "region_id": "paragraph_0056",
+      "package_part": "word/document.xml",
+      "body_index": 56,
+      "text": "2.3.2 {{ heading_2_3_2 }}",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "bbc48b69392bb00da2e222cf5e0986b929f971258d79d2d878404e4682b06d72"
+    },
+    {
+      "region_id": "paragraph_0057",
+      "package_part": "word/document.xml",
+      "body_index": 57,
+      "text": "{{ 2_3_2_demonstrated_range_lab_vs_field_a__1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_017",
+      "fingerprint": "af77667d43cf64fb92e2f38837e5ba0c6864a02cda09f695c7a6bffeb5bc308d"
+    },
+    {
+      "region_id": "paragraph_0058",
+      "package_part": "word/document.xml",
+      "body_index": 58,
+      "text": "2.3.3 {{ heading_2_3_3 }}",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "02c57e6fb9727eab5e16746a6a30426593f7d6bef2a3ccc274cb0ffd62213639"
+    },
+    {
+      "region_id": "paragraph_0059",
+      "package_part": "word/document.xml",
+      "body_index": 59,
+      "text": "{{ 2_3_3_signal_processing_and_hardware_com_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_018",
+      "fingerprint": "4dd257bd1007d4e9770184d36edbcbe7e3881eeb586546117ef61303cf9fd07d"
+    },
+    {
+      "region_id": "paragraph_0060",
+      "package_part": "word/document.xml",
+      "body_index": 60,
+      "text": "2.4 {{ heading_2_4 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_019",
+      "fingerprint": "b6718ae7a2df058c22e2adf077f003757dce13fd84da3f3b3b46397df4102ee9"
+    },
+    {
+      "region_id": "paragraph_0061",
+      "package_part": "word/document.xml",
+      "body_index": 61,
+      "text": "{{ 2_4_honest_technology_readiness_level_tr_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_019",
+      "fingerprint": "10e42534e8eec7b3d82e1cbd665d559bfa1071d3cd0cd7541076a3ec878f1f7a"
+    },
+    {
+      "region_id": "paragraph_0062",
+      "package_part": "word/document.xml",
+      "body_index": 62,
+      "text": "{{ 2_4_honest_technology_readiness_level_tr_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_019",
+      "fingerprint": "5d6e6a379a00e5579b7ed2a4992a9924badb1a31f8c5b0665a799a39bbebe14d"
+    },
+    {
+      "region_id": "paragraph_0063",
+      "package_part": "word/document.xml",
+      "body_index": 63,
+      "text": "3. Proposed Technical Approach",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_020",
+      "fingerprint": "41d961a00448822a80faf6021d42a3edf31be0b5069c141de4545da0d725969d"
+    },
+    {
+      "region_id": "paragraph_0064",
+      "package_part": "word/document.xml",
+      "body_index": 64,
+      "text": "3.1 System Architecture",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "b19a57694344ba39b234556938b33db6bdc241922b5bf815bdb339de46a96e6a"
+    },
+    {
+      "region_id": "paragraph_0065",
+      "package_part": "word/document.xml",
+      "body_index": 65,
+      "text": "{{ 3_1_system_architecture_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "f545dbd46b9b3e45a51d5f0a3e2ba16e5a033e1cc9f6be13fc285ce7c8d7916c"
+    },
+    {
+      "region_id": "paragraph_0067",
+      "package_part": "word/document.xml",
+      "body_index": 67,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_021",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0068",
+      "package_part": "word/document.xml",
+      "body_index": 68,
+      "text": "3.2 {{ heading_3_2 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "28d861976bfed21188e83a7d4dd3dc9eb939ae122bfa38e1b9016e7326057ec0"
+    },
+    {
+      "region_id": "paragraph_0069",
+      "package_part": "word/document.xml",
+      "body_index": 69,
+      "text": "{{ 3_2_choice_of_scheme_justification_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "bf93fda67c6d5df6ed371c31905d52e86b28df5351fcb52ed8a8ebaed32810d0"
+    },
+    {
+      "region_id": "paragraph_0070",
+      "package_part": "word/document.xml",
+      "body_index": 70,
+      "text": "{{ 3_2_choice_of_scheme_justification_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "b477cde7261392389708b0d325a55671d32d810b147392b9ad04c1135080d600"
+    },
+    {
+      "region_id": "paragraph_0071",
+      "package_part": "word/document.xml",
+      "body_index": 71,
+      "text": "{{ 3_2_choice_of_scheme_justification_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "fb311c83ad57f244fd8e2850e879b0b80d218bbe15c9d886014bdff5581aee1c"
+    },
+    {
+      "region_id": "paragraph_0072",
+      "package_part": "word/document.xml",
+      "body_index": 72,
+      "text": "{{ 3_2_choice_of_scheme_justification_4 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_022",
+      "fingerprint": "2d71456a4ca96d37b9f7166a03895a963f0dd0fcc9d6cff15fc7a16f3e8425e9"
+    },
+    {
+      "region_id": "paragraph_0073",
+      "package_part": "word/document.xml",
+      "body_index": 73,
+      "text": "3.3 {{ heading_3_3 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_023",
+      "fingerprint": "7d9eb06248e6214ec1aa812d97178209f0d8375445a075f1422fbf982bcc6a6f"
+    },
+    {
+      "region_id": "paragraph_0074",
+      "package_part": "word/document.xml",
+      "body_index": 74,
+      "text": "{{ 3_3_frequency_band_and_infrastructure_in_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_023",
+      "fingerprint": "c853e58d2e60fe9981cbd6f757be7ba6a9606841c3193ef69d8120cd3099e1e2"
+    },
+    {
+      "region_id": "paragraph_0075",
+      "package_part": "word/document.xml",
+      "body_index": 75,
+      "text": "{{ 3_3_frequency_band_and_infrastructure_in_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_023",
+      "fingerprint": "626d585afde51cbaa4467fa3adcdbaaa2121361f74acbe777a6a2e3c04f688cb"
+    },
+    {
+      "region_id": "paragraph_0076",
+      "package_part": "word/document.xml",
+      "body_index": 76,
+      "text": "3.4 {{ heading_3_4 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_024",
+      "fingerprint": "36630bdb781e964009e0e5d9ea95afe40f10c61634f92df9933ba7f994f2eb52"
+    },
+    {
+      "region_id": "paragraph_0077",
+      "package_part": "word/document.xml",
+      "body_index": 77,
+      "text": "{{ 3_4_software_and_signal_processing_1 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_024",
+      "fingerprint": "0d9b4eb100da823a6e924a27c8115523df4d88f81076971eecb6f5e013060b2c"
+    },
+    {
+      "region_id": "paragraph_0078",
+      "package_part": "word/document.xml",
+      "body_index": 78,
+      "text": "{{ 3_4_software_and_signal_processing_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_024",
+      "fingerprint": "92a55f36c23f93bfa4df3246d758f00d3c81cef0fd38cfa7ecc5cabba6acc14e"
+    },
+    {
+      "region_id": "paragraph_0079",
+      "package_part": "word/document.xml",
+      "body_index": 79,
+      "text": "{{ 3_4_software_and_signal_processing_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_024",
+      "fingerprint": "5f5626dac5565d6921eb2f69f9713ade34260fd9bd38f9602d74dc438b1c8b52"
+    },
+    {
+      "region_id": "paragraph_0080",
+      "package_part": "word/document.xml",
+      "body_index": 80,
+      "text": "4. Development Roadmap & TRL Progression",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_025",
+      "fingerprint": "4e75abd30d80d3edfb8778ae426b60fc47efbcf97a610c3d2659bf33be624fb8"
+    },
+    {
+      "region_id": "paragraph_0081",
+      "package_part": "word/document.xml",
+      "body_index": 81,
+      "text": "{{ 4_development_roadmap_trl_progression_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_025",
+      "fingerprint": "1f56227f0383dffa40e090ee29655c1b20d3d50a167e97dabf976f94b23a27c9"
+    },
+    {
+      "region_id": "paragraph_0083",
+      "package_part": "word/document.xml",
+      "body_index": 83,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_025",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0084",
+      "package_part": "word/document.xml",
+      "body_index": 84,
+      "text": "4.1 Where This Proposal's Scope Ends",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_026",
+      "fingerprint": "d1ffded53d2f78324f625e2f7d91277b5a06d3256464d419e45649222e0eeac7"
+    },
+    {
+      "region_id": "paragraph_0085",
+      "package_part": "word/document.xml",
+      "body_index": 85,
+      "text": "{{ 4_1_where_this_proposal_s_scope_ends_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_026",
+      "fingerprint": "414f053b3295e48d75e2cee8381e3bdae5e8fe821274bb1beb7d4aaaf34adff4"
+    },
+    {
+      "region_id": "paragraph_0086",
+      "package_part": "word/document.xml",
+      "body_index": 86,
+      "text": "4.2 Metrics Discipline",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_027",
+      "fingerprint": "00f40990b6d1d9059e2d527a2a69c975efc531cd2ada6d55d7a36d6157d46f3b"
+    },
+    {
+      "region_id": "paragraph_0087",
+      "package_part": "word/document.xml",
+      "body_index": 87,
+      "text": "{{ 4_2_metrics_discipline_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_027",
+      "fingerprint": "55a199f5e9ef80678b4347fa058f02794b43cdf92ab8638b74829ab906ce27cf"
+    },
+    {
+      "region_id": "paragraph_0088",
+      "package_part": "word/document.xml",
+      "body_index": 88,
+      "text": "5. Work Breakdown Structure",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_028",
+      "fingerprint": "4f25bf2bf8eef3f6a60a49084a848f0e45a6b28ce641bd08aaefd61a3bf91acd"
+    },
+    {
+      "region_id": "paragraph_0089",
+      "package_part": "word/document.xml",
+      "body_index": 89,
+      "text": "{{ 5_work_breakdown_structure_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_028",
+      "fingerprint": "4910e64a2c9ee63fd1cb2fdc4980c77905541bced4a8688c5bad171317e5d62f"
+    },
+    {
+      "region_id": "paragraph_0091",
+      "package_part": "word/document.xml",
+      "body_index": 91,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_028",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0092",
+      "package_part": "word/document.xml",
+      "body_index": 92,
+      "text": "5.1 Skill-Mix Observation",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_029",
+      "fingerprint": "c793f65d9b049c8752914cff7f7b95eeb9c2615f9af6a69eb125a1e65232674b"
+    },
+    {
+      "region_id": "paragraph_0093",
+      "package_part": "word/document.xml",
+      "body_index": 93,
+      "text": "{{ 5_1_skill_mix_observation_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_029",
+      "fingerprint": "932b1d451332a4e641db88de8678baeb3bac6d56f9f8979da84d4c43b2cbba5a"
+    },
+    {
+      "region_id": "paragraph_0094",
+      "package_part": "word/document.xml",
+      "body_index": 94,
+      "text": "6. Risk Assessment",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_030",
+      "fingerprint": "628981deac73a29f6286a4b11e73446f719eae6bf8bed1327d9cc930796770f5"
+    },
+    {
+      "region_id": "paragraph_0095",
+      "package_part": "word/document.xml",
+      "body_index": 95,
+      "text": "6.1 Technical Risks",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_031",
+      "fingerprint": "42fb2c5106164c58ffcb9c455b2d31a27f23226b199845e70714134c1208cc14"
+    },
+    {
+      "region_id": "paragraph_0097",
+      "package_part": "word/document.xml",
+      "body_index": 97,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_031",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0098",
+      "package_part": "word/document.xml",
+      "body_index": 98,
+      "text": "6.2 Schedule and Cost Risks",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_032",
+      "fingerprint": "98a40c093cf3b6df5936669c1881c4ead2271b296cc636542aaa4fa08eb86c69"
+    },
+    {
+      "region_id": "paragraph_0099",
+      "package_part": "word/document.xml",
+      "body_index": 99,
+      "text": "{{ 6_2_schedule_and_cost_risks_1 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_032",
+      "fingerprint": "a6a76ad2ba5d15c207b0c490f467100d6e7b677790e9a38b541ef457d2fd623c"
+    },
+    {
+      "region_id": "paragraph_0100",
+      "package_part": "word/document.xml",
+      "body_index": 100,
+      "text": "{{ 6_2_schedule_and_cost_risks_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_032",
+      "fingerprint": "489f916309f38ed2855c9e354b5893f324016bbfbf452689713737d1d9cef536"
+    },
+    {
+      "region_id": "paragraph_0101",
+      "package_part": "word/document.xml",
+      "body_index": 101,
+      "text": "{{ 6_2_schedule_and_cost_risks_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_032",
+      "fingerprint": "ee113058ad2c06b7d4e36acad8eb397ca5f221912973adc65a2f93de0b2cfc3f"
+    },
+    {
+      "region_id": "paragraph_0102",
+      "package_part": "word/document.xml",
+      "body_index": 102,
+      "text": "6.3 Fallback Position: Hybrid Quantum-Classical Mode",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_033",
+      "fingerprint": "ecadd173b83cd7c5fbda7c213460bf64e1b40be4b3a1d2118a94823e3cbeee61"
+    },
+    {
+      "region_id": "paragraph_0103",
+      "package_part": "word/document.xml",
+      "body_index": 103,
+      "text": "{{ 6_3_fallback_position_hybrid_quantum_cla_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_033",
+      "fingerprint": "3533ace850cd14d9146e7802bed7f22e978bd9849870f04995a21483d9c69714"
+    },
+    {
+      "region_id": "paragraph_0104",
+      "package_part": "word/document.xml",
+      "body_index": 104,
+      "text": "7. Resource & Infrastructure Requirements",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_034",
+      "fingerprint": "d59525290f45063aacaa26343fc617c5a74c4b007614c7263755e8d9a51e7231"
+    },
+    {
+      "region_id": "paragraph_0105",
+      "package_part": "word/document.xml",
+      "body_index": 105,
+      "text": "7.1 Specialised Laboratory Equipment",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_035",
+      "fingerprint": "a70be58ec0c85887e4e8be608ee3e866f9b9eeaa945f9d3803a15f02ddf2c759"
+    },
+    {
+      "region_id": "paragraph_0107",
+      "package_part": "word/document.xml",
+      "body_index": 107,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_035",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0108",
+      "package_part": "word/document.xml",
+      "body_index": 108,
+      "text": "{{ 7_1_specialised_laboratory_equipment_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_035",
+      "fingerprint": "dd40f78ce09249c58aaa49b947e6d2cc51dd565a755563057ea8b71f2907f662"
+    },
+    {
+      "region_id": "paragraph_0109",
+      "package_part": "word/document.xml",
+      "body_index": 109,
+      "text": "7.2 Testing Infrastructure",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_036",
+      "fingerprint": "d2c23b459b1b28199d9ebacd365b4cd725ad73df9d7521d15da1619c72feddd7"
+    },
+    {
+      "region_id": "paragraph_0110",
+      "package_part": "word/document.xml",
+      "body_index": 110,
+      "text": "{{ 7_2_testing_infrastructure_1 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_036",
+      "fingerprint": "f15beb27f9a02f47179fa85c812c75d520eba9d4cc4768c0e75a8453b0623ba8"
+    },
+    {
+      "region_id": "paragraph_0111",
+      "package_part": "word/document.xml",
+      "body_index": 111,
+      "text": "{{ 7_2_testing_infrastructure_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_036",
+      "fingerprint": "c903da35f7b92cc3b6b658d4f443a7e2d816d95d250f0903950e9bef6f13da4f"
+    },
+    {
+      "region_id": "paragraph_0112",
+      "package_part": "word/document.xml",
+      "body_index": 112,
+      "text": "{{ 7_2_testing_infrastructure_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_036",
+      "fingerprint": "5fd070782bf1a2c47ee82adf4b240a6ef1530891f3692e18985761d61a1ba524"
+    },
+    {
+      "region_id": "paragraph_0113",
+      "package_part": "word/document.xml",
+      "body_index": 113,
+      "text": "{{ 7_2_testing_infrastructure_4 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_036",
+      "fingerprint": "0d191b2686373a2f7b6f162da60cefc3c87611eb2add3b451e41b9fcc335567e"
+    },
+    {
+      "region_id": "paragraph_0114",
+      "package_part": "word/document.xml",
+      "body_index": 114,
+      "text": "7.3 Manpower Plan",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_037",
+      "fingerprint": "806c531fc9a75dcbb1128bfa6c1e163901430b773eb65c291838ad91634ed751"
+    },
+    {
+      "region_id": "paragraph_0116",
+      "package_part": "word/document.xml",
+      "body_index": 116,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_037",
+      "fingerprint": "c393d62ae51421afcf9b0c5ae5321703d1b9ecb72185209420c6e4d7a069d14f"
+    },
+    {
+      "region_id": "paragraph_0117",
+      "package_part": "word/document.xml",
+      "body_index": 117,
+      "text": "{{ 7_3_manpower_plan_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_037",
+      "fingerprint": "4b4142e9f50cb6212820a60a50e443acdb208432ef07907fc474bf6d7e1598af"
+    },
+    {
+      "region_id": "paragraph_0118",
+      "package_part": "word/document.xml",
+      "body_index": 118,
+      "text": "8. Indigenization & IP",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_038",
+      "fingerprint": "10fe8fe845b2cf814f8f4c813001ff85311d4ca16bc8eaae15961821d1d5b06a"
+    },
+    {
+      "region_id": "paragraph_0119",
+      "package_part": "word/document.xml",
+      "body_index": 119,
+      "text": "8.1 Domestic vs. Import-Dependent Components",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_039",
+      "fingerprint": "1abeff8b89020606fbd293c7389ed997048cbccc76cc71ef9c8928d2afe83f51"
+    },
+    {
+      "region_id": "paragraph_0121",
+      "package_part": "word/document.xml",
+      "body_index": 121,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_039",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0122",
+      "package_part": "word/document.xml",
+      "body_index": 122,
+      "text": "8.1.1 SCOMET / export-control handling for imported components",
+      "style": "Heading3",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_040",
+      "fingerprint": "f09cb734045979befee1734686dfa423a2254f2061ebaab2bb4716d44b331eb8"
+    },
+    {
+      "region_id": "paragraph_0123",
+      "package_part": "word/document.xml",
+      "body_index": 123,
+      "text": "{{ 8_1_1_scomet_export_control_handling_for_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_040",
+      "fingerprint": "86ca3711e7400ee5aee98606b6f69bed0ad442c8149428a5d6ee87afeb3cb337"
+    },
+    {
+      "region_id": "paragraph_0124",
+      "package_part": "word/document.xml",
+      "body_index": 124,
+      "text": "8.2 IP Ownership Structure and Patent Landscape",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_041",
+      "fingerprint": "f446a400d91a218fd07ab924c167ad15e06715934d4c8e23ffd85c8ffa210fe6"
+    },
+    {
+      "region_id": "paragraph_0125",
+      "package_part": "word/document.xml",
+      "body_index": 125,
+      "text": "{{ 8_2_ip_ownership_structure_and_patent_la_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_041",
+      "fingerprint": "f21d5bd291f9c004c2380bd28c10a8beaf5f7d44b3b0d6843f2cec0e6941755a"
+    },
+    {
+      "region_id": "paragraph_0126",
+      "package_part": "word/document.xml",
+      "body_index": 126,
+      "text": "{{ 8_2_ip_ownership_structure_and_patent_la_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_041",
+      "fingerprint": "aeaa9ae552c8011a7c8d405594ac95b44ab30cc16bca2dbc502c61ba7191701d"
+    },
+    {
+      "region_id": "paragraph_0127",
+      "package_part": "word/document.xml",
+      "body_index": 127,
+      "text": "{{ 8_2_ip_ownership_structure_and_patent_la_3 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_041",
+      "fingerprint": "e6bb55f4e04c3fdfc03373e3729eaa5f3a4c2f32999c36330888520ee65997ce"
+    },
+    {
+      "region_id": "paragraph_0128",
+      "package_part": "word/document.xml",
+      "body_index": 128,
+      "text": "9. Budget Estimate",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_042",
+      "fingerprint": "a7ad01a2d173bf29b3443f33220607ea83c7219d5f2a5c161536ceddac9d1ff0"
+    },
+    {
+      "region_id": "paragraph_0129",
+      "package_part": "word/document.xml",
+      "body_index": 129,
+      "text": "{{ 9_budget_estimate_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_042",
+      "fingerprint": "2da118ea6843f8427e84815b78f098f061c2c225bf9494e3bead4c99bf792251"
+    },
+    {
+      "region_id": "paragraph_0130",
+      "package_part": "word/document.xml",
+      "body_index": 130,
+      "text": "9.1 Phase-wise Cost Breakdown",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_043",
+      "fingerprint": "ec7bdbc97e9d4b5f9de0c47b505e986f1c36537aa49e0cd7a9b6ee5032a93ffc"
+    },
+    {
+      "region_id": "paragraph_0132",
+      "package_part": "word/document.xml",
+      "body_index": 132,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_043",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0133",
+      "package_part": "word/document.xml",
+      "body_index": 133,
+      "text": "9.2 {{ heading_9_2 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_044",
+      "fingerprint": "5aecddd7cac111e3dca8078e1eb81c9b19514558ab0254d08f8a7c7ce342ff14"
+    },
+    {
+      "region_id": "paragraph_0134",
+      "package_part": "word/document.xml",
+      "body_index": 134,
+      "text": "{{ 9_2_comparison_against_idex_disc_grant_t_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_044",
+      "fingerprint": "cf83b526ea876a8eb94fd32d30e67be2ad417d65977f9532971736b971172d0b"
+    },
+    {
+      "region_id": "paragraph_0135",
+      "package_part": "word/document.xml",
+      "body_index": 135,
+      "text": "9.3 {{ heading_9_3 }}",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_045",
+      "fingerprint": "8cae4923280525af7cd6dc8a9286f41e0e9ae750039d29b32c8b4d5b22d095e5"
+    },
+    {
+      "region_id": "paragraph_0136",
+      "package_part": "word/document.xml",
+      "body_index": 136,
+      "text": "{{ 9_3_funding_ceiling_tension_flagged_expl_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_045",
+      "fingerprint": "5f86ee590c2f13b40e20ddaf98f879fb9f403b5bdd1c27ee810f68b48f1eabb6"
+    },
+    {
+      "region_id": "paragraph_0137",
+      "package_part": "word/document.xml",
+      "body_index": 137,
+      "text": "10. Dual-Use & Broader Applications",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_046",
+      "fingerprint": "607cedf6fb5e7066196c5d1e2bcaa3f1c6b314433b4a81b6f34867c7e9e97fdb"
+    },
+    {
+      "region_id": "paragraph_0138",
+      "package_part": "word/document.xml",
+      "body_index": 138,
+      "text": "{{ 10_dual_use_broader_applications_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_046",
+      "fingerprint": "10f41c12375ccef4aa6506b3e3f920e86fc8125a7b5605e946da3367834c073c"
+    },
+    {
+      "region_id": "paragraph_0139",
+      "package_part": "word/document.xml",
+      "body_index": 139,
+      "text": "10.1 Quantum-Secure Communication Synergy",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_047",
+      "fingerprint": "011a5f049d84ebac930601c61c3be71d14ba018ab94d751819ecb91d360dc830"
+    },
+    {
+      "region_id": "paragraph_0140",
+      "package_part": "word/document.xml",
+      "body_index": 140,
+      "text": "{{ 10_1_quantum_secure_communication_synerg_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_047",
+      "fingerprint": "be4d83f08bee48e049fe42958f5a935f5acd7dca0ff9fdf33cc00362c36bde42"
+    },
+    {
+      "region_id": "paragraph_0141",
+      "package_part": "word/document.xml",
+      "body_index": 141,
+      "text": "10.2 Scientific Instrumentation",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_048",
+      "fingerprint": "2a1f6dd210316745a060b69ecc39641623a73513f9fe642e0febc542c2369674"
+    },
+    {
+      "region_id": "paragraph_0142",
+      "package_part": "word/document.xml",
+      "body_index": 142,
+      "text": "{{ 10_2_scientific_instrumentation_1 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_048",
+      "fingerprint": "dc48080fce3caeb6e6269160dc5fe23ec68b045a25303d2103aa74fcb3b6ce80"
+    },
+    {
+      "region_id": "paragraph_0143",
+      "package_part": "word/document.xml",
+      "body_index": 143,
+      "text": "{{ 10_2_scientific_instrumentation_2 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_048",
+      "fingerprint": "9c0d4c3c6944c5ce9cbf97b5f51d9d277b7bf03abb75f43de893483843ffb4c6"
+    },
+    {
+      "region_id": "paragraph_0144",
+      "package_part": "word/document.xml",
+      "body_index": 144,
+      "text": "{{ 10_2_scientific_instrumentation_3 }}",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_048",
+      "fingerprint": "eb8ce68f1501383c12508e1c8dd50e3c53e9532ef1ab9b51c1a20827f727ba81"
+    },
+    {
+      "region_id": "paragraph_0145",
+      "package_part": "word/document.xml",
+      "body_index": 145,
+      "text": "10.3 Commercialisation Framing",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_049",
+      "fingerprint": "c23714f9d8af2af8027af284f65c26217d230ae2af8863527a8d1cefee6a9b5e"
+    },
+    {
+      "region_id": "paragraph_0146",
+      "package_part": "word/document.xml",
+      "body_index": 146,
+      "text": "{{ 10_3_commercialisation_framing_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_049",
+      "fingerprint": "1aa8ffd5d3ff4e513c1b330c66133910334a450f76f571e28f48e3bd630886e7"
+    },
+    {
+      "region_id": "paragraph_0147",
+      "package_part": "word/document.xml",
+      "body_index": 147,
+      "text": "11. Compliance & Alignment",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_050",
+      "fingerprint": "4d16a2823c9a171f7c03456c87c7984cf289c0ef55e82db63823298d12b57791"
+    },
+    {
+      "region_id": "paragraph_0148",
+      "package_part": "word/document.xml",
+      "body_index": 148,
+      "text": "11.1 Mapping to ADITI 4.0 Problem Statement 9",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_051",
+      "fingerprint": "264ea2aac4a3697376a7aafd0ae6f6c8ea95310551794f593037f72895c9faec"
+    },
+    {
+      "region_id": "paragraph_0149",
+      "package_part": "word/document.xml",
+      "body_index": 149,
+      "text": "{{ 11_1_mapping_to_aditi_4_0_problem_statem_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_051",
+      "fingerprint": "de941e055703c5d4b09791ee5b9ba0c29e2342f52243fccc83a7b270f820ee1d"
+    },
+    {
+      "region_id": "paragraph_0151",
+      "package_part": "word/document.xml",
+      "body_index": 151,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_051",
+      "fingerprint": "046f13d48512d1989eb4f4356f3eefb339c006f1383e8f16edc6be48a2575bf3"
+    },
+    {
+      "region_id": "paragraph_0152",
+      "package_part": "word/document.xml",
+      "body_index": 152,
+      "text": "11.2 Timeline Compliance — Flagged as a Blocking Issue",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_052",
+      "fingerprint": "4ddd90396ce44c7b667ca2708f0ebd4175134919d60831c38f18e37c8437b091"
+    },
+    {
+      "region_id": "paragraph_0153",
+      "package_part": "word/document.xml",
+      "body_index": 153,
+      "text": "{{ 11_2_timeline_compliance_flagged_as_a_bl_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_052",
+      "fingerprint": "3a566dffd07df525a99b5fecd14b088bec66ab60e910c8cac15a2013a66d17f8"
+    },
+    {
+      "region_id": "paragraph_0154",
+      "package_part": "word/document.xml",
+      "body_index": 154,
+      "text": "11.3 Primary-Source Gap — Also Flagged",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_053",
+      "fingerprint": "cf0b79ab7b3dbfb45db1f5ba155be4f0b7021196ba04577bacf046d58ce75998"
+    },
+    {
+      "region_id": "paragraph_0155",
+      "package_part": "word/document.xml",
+      "body_index": 155,
+      "text": "{{ 11_3_primary_source_gap_also_flagged_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_053",
+      "fingerprint": "3e6c8c21ae3745a4e443a023f2b6d1159ab7dc0915207b2bca1ec20a3a86f9d8"
+    },
+    {
+      "region_id": "paragraph_0156",
+      "package_part": "word/document.xml",
+      "body_index": 156,
+      "text": "11.4 Export Control (SCOMET) Implications",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_054",
+      "fingerprint": "a736964ec7b61a18c29f22d85886b4402521929d80ea8d2268686e1d0dd696a8"
+    },
+    {
+      "region_id": "paragraph_0157",
+      "package_part": "word/document.xml",
+      "body_index": 157,
+      "text": "{{ 11_4_export_control_scomet_implications_1 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_054",
+      "fingerprint": "0fd0b5c81d311ed3362b17a19a333275e9ef740f868c55f51cbe82e5296628a5"
+    },
+    {
+      "region_id": "paragraph_0158",
+      "package_part": "word/document.xml",
+      "body_index": 158,
+      "text": "{{ 11_4_export_control_scomet_implications_2 }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_054",
+      "fingerprint": "6e05e0941b7be80edd5bc843b3f8a2de0a1ff66dca98611ec71e770ed0433f4f"
+    },
+    {
+      "region_id": "paragraph_0159",
+      "package_part": "word/document.xml",
+      "body_index": 159,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_054",
+      "fingerprint": "91c34f9c4d65e98538dfd97cdba3ebb189dc51a9c2d9e6ced5950ab6125b21a2"
+    },
+    {
+      "region_id": "paragraph_0160",
+      "package_part": "word/document.xml",
+      "body_index": 160,
+      "text": "Annexure A: Consolidated References",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_055",
+      "fingerprint": "063191e644fd4c923f67dab2e28a13758e99063305b595cb74aef5e07de45c81"
+    },
+    {
+      "region_id": "paragraph_0161",
+      "package_part": "word/document.xml",
+      "body_index": 161,
+      "text": "All sources below were retrieved and reviewed during preparation of this proposal (research window: August-September 2026). Where a source is journalistic/secondary reporting rather than a primary government or peer-reviewed document, this is noted, consistent with this proposal's practice of distinguishing verified fact from reported claim throughout.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_055",
+      "fingerprint": "c770ddb913bff48893a864286db0acd402cad784a7cad0b1a10b5e5aae8ef101"
+    },
+    {
+      "region_id": "paragraph_0162",
+      "package_part": "word/document.xml",
+      "body_index": 162,
+      "text": "{{ consolidated_references_list }}",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_055",
+      "fingerprint": "3264d9ed9fc6cf7e6467b778e8ccf2ebeddd3fafff16512defe16cdaa5c2e0e0"
+    },
+    {
+      "region_id": "paragraph_0163",
+      "package_part": "word/document.xml",
+      "body_index": 163,
+      "text": "",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_055",
+      "fingerprint": "91c34f9c4d65e98538dfd97cdba3ebb189dc51a9c2d9e6ced5950ab6125b21a2"
+    },
+    {
+      "region_id": "paragraph_0164",
+      "package_part": "word/document.xml",
+      "body_index": 164,
+      "text": "Annexure B: Open Placeholders Requiring Company / Programme Data",
+      "style": "Heading1",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_056",
+      "fingerprint": "9471b3d3937d66ffc591e57b8920f275c91b83af4011c9f62672f47493ec1708"
+    },
+    {
+      "region_id": "paragraph_0165",
+      "package_part": "word/document.xml",
+      "body_index": 165,
+      "text": "This proposal was drafted from published, cited technical and policy sources. It deliberately does not invent company-specific registration numbers, financial figures, or internal decisions. The items below must be filled in — or the corresponding open questions resolved — before this document is submitted anywhere.",
+      "style": null,
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_056",
+      "fingerprint": "f3833fd87fa53bf2544483c88917a63397524eeb09a179954d84f04f19595f6f"
+    },
+    {
+      "region_id": "paragraph_0166",
+      "package_part": "word/document.xml",
+      "body_index": 166,
+      "text": "B.1 Company Identifiers (Cover Page, Section 8.2)",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "f36f8c72d9a5ad1de41f47eee20b8bb96598785c335995d6f62ad2c632ac0892"
+    },
+    {
+      "region_id": "paragraph_0167",
+      "package_part": "word/document.xml",
+      "body_index": 167,
+      "text": "[COMPANY_NAME] — confirm full registered legal name of the submitting entity",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "aa95590d500a0645d292abbfc6e49c30b98b6a219a5510b6a2b67ab08a79dfd9"
+    },
+    {
+      "region_id": "paragraph_0168",
+      "package_part": "word/document.xml",
+      "body_index": 168,
+      "text": "[CIN] — Corporate Identification Number",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "6e97f3c2ce2bf92bb1c75b9e6fcfdd12d01cfbebe2802d62ea8b7a5068804f4e"
+    },
+    {
+      "region_id": "paragraph_0169",
+      "package_part": "word/document.xml",
+      "body_index": 169,
+      "text": "[GSTIN] — GST registration number",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "89959d022f19c0c0732122a30becf44b1a18a395bc1e3bb33d101bacec42b76f"
+    },
+    {
+      "region_id": "paragraph_0170",
+      "package_part": "word/document.xml",
+      "body_index": 170,
+      "text": "[PAN] — Permanent Account Number",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "f96b8bdddb1c2ed73138fe9666abd17e18e4d08496aa5e84ea0304fb0ac6ab28"
+    },
+    {
+      "region_id": "paragraph_0171",
+      "package_part": "word/document.xml",
+      "body_index": 171,
+      "text": "[UDYAM_REGISTRATION_NUMBER, IF APPLICABLE]",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "25b487223e755391f6b87e86d34d4e70540f74934c67f42b0daaf8d069188499"
+    },
+    {
+      "region_id": "paragraph_0172",
+      "package_part": "word/document.xml",
+      "body_index": 172,
+      "text": "[DOCUMENT_ID], [VERSION_NUMBER] — for audit traceability per standing company convention",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "1eda51682409d12bc6ec819ff1b853791f794f2b54cb031f84d10341cc29b95f"
+    },
+    {
+      "region_id": "paragraph_0173",
+      "package_part": "word/document.xml",
+      "body_index": 173,
+      "text": "[SECURITY_CLASSIFICATION] — confirm the correct classification marking for this submission",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_057",
+      "fingerprint": "d22c2e4fc4fe3512356548a975d6426ed74579ca24a9dfcfb1ecf280bc90f629"
+    },
+    {
+      "region_id": "paragraph_0174",
+      "package_part": "word/document.xml",
+      "body_index": 174,
+      "text": "B.2 Programme Decisions",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_058",
+      "fingerprint": "c4df0f19e156af18c8a8bee83340dd5cbc34eeb94642d67af41b8ec36ba4379b"
+    },
+    {
+      "region_id": "paragraph_0175",
+      "package_part": "word/document.xml",
+      "body_index": 175,
+      "text": "Section 9.3 — which of the three funding-ceiling options (descope to TRL 5, seek NQM co-funding, or split into a Phase 4 follow-on ask) the company wishes to put to the DIO",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_058",
+      "fingerprint": "5f899bca7932ac149e6ca83fa6c9ab97c79f3bc16c1b7b9aac47c95a1bebcbd9"
+    },
+    {
+      "region_id": "paragraph_0176",
+      "package_part": "word/document.xml",
+      "body_index": 176,
+      "text": "Section 8.2 — outcome of the freedom-to-operate patent analysis (Phase 0 deliverable, not yet performed) and the confirmed IP-rights clause from the current ADITI 4.0 contract template [IP_CLAUSE_REFERENCE]",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_058",
+      "fingerprint": "143621fc6bf87ce2ef072ac1bd7f9ae02c80be8882409ed365f4a1db063a2474"
+    },
+    {
+      "region_id": "paragraph_0177",
+      "package_part": "word/document.xml",
+      "body_index": 177,
+      "text": "Section 7.2 — confirmation of which specific DRDO laboratory/Navy range the company intends to approach for anechoic-chamber (Phase 2) and open-range (Phase 3) access, and whether any existing relationship can be leveraged",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_058",
+      "fingerprint": "b816391f6c8eb0a58ba92e082a36cec54f0d56593fabf9b28f2a139264da1365"
+    },
+    {
+      "region_id": "paragraph_0178",
+      "package_part": "word/document.xml",
+      "body_index": 178,
+      "text": "Section 5.1 — confirmation of which academic partner (RRI QuIC Lab, an NQM T-Hub, or another institution) the company intends to formalise a collaboration with, and current status of any such discussion",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_058",
+      "fingerprint": "08da889c915e892e766f7c895e42b5941b9d9c95ca246eea9edbc7ea08731555"
+    },
+    {
+      "region_id": "paragraph_0179",
+      "package_part": "word/document.xml",
+      "body_index": 179,
+      "text": "B.3 Submission-Blocking Items (also flagged inline in Section 11)",
+      "style": "Heading2",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_059",
+      "fingerprint": "8a0357a46fc511b029475ff86ecc9911164daacc112e31e125ef2dacbb9e51ef"
+    },
+    {
+      "region_id": "paragraph_0180",
+      "package_part": "word/document.xml",
+      "body_index": 180,
+      "text": "Confirmation from the DIO on the current status of ADITI 4.0 Problem Statement 9 (the published 04 May 2026 deadline has already passed as of this document's date)",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_059",
+      "fingerprint": "a5b6702d05de58423898077bf5e2ff932732c82e49aab5f1393326a3621ac60f"
+    },
+    {
+      "region_id": "paragraph_0181",
+      "package_part": "word/document.xml",
+      "body_index": 181,
+      "text": "Retrieval of the DIO's primary problem-statement PDF document, and re-verification of the Section 11.1 compliance matrix against its exact wording (this proposal's compliance mapping was built from secondary press reporting, cross-checked across four outlets, in the absence of direct access to that PDF)",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_059",
+      "fingerprint": "492dfa8f70a85b3c6b2a68113eb1f7a6c75c55ce17e0e59ae255eeea526cd584"
+    },
+    {
+      "region_id": "paragraph_0182",
+      "package_part": "word/document.xml",
+      "body_index": 182,
+      "text": "A formal SCOMET Category 7 classification review of both the imported components this programme requires and the finished prototype/IP itself (Section 11.4)",
+      "style": "ListParagraph",
+      "section_index": 0,
+      "fixed": true,
+      "writable_candidate": false,
+      "preceding_heading_id": "heading_059",
+      "fingerprint": "36cd160dbea68efe3f8922ff4747b1c8b7caeb7ba08d720c9e7bbc45942178b7"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "table_001",
+      "package_part": "word/document.xml",
+      "body_index": 41,
+      "rows": 10,
+      "columns": 5,
+      "cell_text": [
+        [
+          "Actor",
+          "Key Institution(s)",
+          "Approach / Result",
+          "Demonstrated Regime",
+          "Verification Status"
+        ],
+        [
+          "{{ table0_r1_c0 }}",
+          "{{ table0_r1_c1 }}",
+          "{{ table0_r1_c2 }}",
+          "{{ table0_r1_c3 }}",
+          "{{ table0_r1_c4 }}"
+        ],
+        [
+          "{{ table0_r2_c0 }}",
+          "{{ table0_r2_c1 }}",
+          "{{ table0_r2_c2 }}",
+          "{{ table0_r2_c3 }}",
+          "{{ table0_r2_c4 }}"
+        ],
+        [
+          "{{ table0_r3_c0 }}",
+          "{{ table0_r3_c1 }}",
+          "{{ table0_r3_c2 }}",
+          "{{ table0_r3_c3 }}",
+          "{{ table0_r3_c4 }}"
+        ],
+        [
+          "{{ table0_r4_c0 }}",
+          "{{ table0_r4_c1 }}",
+          "{{ table0_r4_c2 }}",
+          "{{ table0_r4_c3 }}",
+          "{{ table0_r4_c4 }}"
+        ],
+        [
+          "{{ table0_r5_c0 }}",
+          "{{ table0_r5_c1 }}",
+          "{{ table0_r5_c2 }}",
+          "{{ table0_r5_c3 }}",
+          "{{ table0_r5_c4 }}"
+        ],
+        [
+          "{{ table0_r6_c0 }}",
+          "{{ table0_r6_c1 }}",
+          "{{ table0_r6_c2 }}",
+          "{{ table0_r6_c3 }}",
+          "{{ table0_r6_c4 }}"
+        ],
+        [
+          "{{ table0_r7_c0 }}",
+          "{{ table0_r7_c1 }}",
+          "{{ table0_r7_c2 }}",
+          "{{ table0_r7_c3 }}",
+          "{{ table0_r7_c4 }}"
+        ],
+        [
+          "{{ table0_r8_c0 }}",
+          "{{ table0_r8_c1 }}",
+          "{{ table0_r8_c2 }}",
+          "{{ table0_r8_c3 }}",
+          "{{ table0_r8_c4 }}"
+        ],
+        [
+          "{{ table0_r9_c0 }}",
+          "{{ table0_r9_c1 }}",
+          "{{ table0_r9_c2 }}",
+          "{{ table0_r9_c3 }}",
+          "{{ table0_r9_c4 }}"
+        ]
+      ],
+      "fingerprint": "d8aeafa7b3ce736966e2fbaa4870d76c3204046459043fb228ebfe015fadd990"
+    },
+    {
+      "table_id": "table_002",
+      "package_part": "word/document.xml",
+      "body_index": 66,
+      "rows": 6,
+      "columns": 4,
+      "cell_text": [
+        [
+          "Stage",
+          "Function",
+          "Baseline Technology Choice",
+          "Rationale"
+        ],
+        [
+          "{{ table1_r1_c0 }}",
+          "{{ table1_r1_c1 }}",
+          "{{ table1_r1_c2 }}",
+          "{{ table1_r1_c3 }}"
+        ],
+        [
+          "{{ table1_r2_c0 }}",
+          "{{ table1_r2_c1 }}",
+          "{{ table1_r2_c2 }}",
+          "{{ table1_r2_c3 }}"
+        ],
+        [
+          "{{ table1_r3_c0 }}",
+          "{{ table1_r3_c1 }}",
+          "{{ table1_r3_c2 }}",
+          "{{ table1_r3_c3 }}"
+        ],
+        [
+          "{{ table1_r4_c0 }}",
+          "{{ table1_r4_c1 }}",
+          "{{ table1_r4_c2 }}",
+          "{{ table1_r4_c3 }}"
+        ],
+        [
+          "{{ table1_r5_c0 }}",
+          "{{ table1_r5_c1 }}",
+          "{{ table1_r5_c2 }}",
+          "{{ table1_r5_c3 }}"
+        ]
+      ],
+      "fingerprint": "56624d5f1ab1e13caff19788167d4b3412f91167816603e8c3b4443514d06709"
+    },
+    {
+      "table_id": "table_003",
+      "package_part": "word/document.xml",
+      "body_index": 82,
+      "rows": 6,
+      "columns": 5,
+      "cell_text": [
+        [
+          "Phase",
+          "Indicative Duration",
+          "Key Activities",
+          "Exit TRL",
+          "Key Metrics to Report (not pre-committed targets)"
+        ],
+        [
+          "{{ table2_r1_c0 }}",
+          "{{ table2_r1_c1 }}",
+          "{{ table2_r1_c2 }}",
+          "{{ table2_r1_c3 }}",
+          "{{ table2_r1_c4 }}"
+        ],
+        [
+          "{{ table2_r2_c0 }}",
+          "{{ table2_r2_c1 }}",
+          "{{ table2_r2_c2 }}",
+          "{{ table2_r2_c3 }}",
+          "{{ table2_r2_c4 }}"
+        ],
+        [
+          "{{ table2_r3_c0 }}",
+          "{{ table2_r3_c1 }}",
+          "{{ table2_r3_c2 }}",
+          "{{ table2_r3_c3 }}",
+          "{{ table2_r3_c4 }}"
+        ],
+        [
+          "{{ table2_r4_c0 }}",
+          "{{ table2_r4_c1 }}",
+          "{{ table2_r4_c2 }}",
+          "{{ table2_r4_c3 }}",
+          "{{ table2_r4_c4 }}"
+        ],
+        [
+          "{{ table2_r5_c0 }}",
+          "{{ table2_r5_c1 }}",
+          "{{ table2_r5_c2 }}",
+          "{{ table2_r5_c3 }}",
+          "{{ table2_r5_c4 }}"
+        ]
+      ],
+      "fingerprint": "f8bef0af0fe37fd53ff963fd89a591a66468c9a40d2de17b5b5840b4ce0c3ebe"
+    },
+    {
+      "table_id": "table_004",
+      "package_part": "word/document.xml",
+      "body_index": 90,
+      "rows": 11,
+      "columns": 5,
+      "cell_text": [
+        [
+          "Subsystem / WP",
+          "Key Tasks",
+          "Core Skills Required",
+          "Indicative Peak FTE",
+          "Primary Phase(s)"
+        ],
+        [
+          "{{ table3_r1_c0 }}",
+          "{{ table3_r1_c1 }}",
+          "{{ table3_r1_c2 }}",
+          "{{ table3_r1_c3 }}",
+          "{{ table3_r1_c4 }}"
+        ],
+        [
+          "{{ table3_r2_c0 }}",
+          "{{ table3_r2_c1 }}",
+          "{{ table3_r2_c2 }}",
+          "{{ table3_r2_c3 }}",
+          "{{ table3_r2_c4 }}"
+        ],
+        [
+          "{{ table3_r3_c0 }}",
+          "{{ table3_r3_c1 }}",
+          "{{ table3_r3_c2 }}",
+          "{{ table3_r3_c3 }}",
+          "{{ table3_r3_c4 }}"
+        ],
+        [
+          "{{ table3_r4_c0 }}",
+          "{{ table3_r4_c1 }}",
+          "{{ table3_r4_c2 }}",
+          "{{ table3_r4_c3 }}",
+          "{{ table3_r4_c4 }}"
+        ],
+        [
+          "{{ table3_r5_c0 }}",
+          "{{ table3_r5_c1 }}",
+          "{{ table3_r5_c2 }}",
+          "{{ table3_r5_c3 }}",
+          "{{ table3_r5_c4 }}"
+        ],
+        [
+          "{{ table3_r6_c0 }}",
+          "{{ table3_r6_c1 }}",
+          "{{ table3_r6_c2 }}",
+          "{{ table3_r6_c3 }}",
+          "{{ table3_r6_c4 }}"
+        ],
+        [
+          "{{ table3_r7_c0 }}",
+          "{{ table3_r7_c1 }}",
+          "{{ table3_r7_c2 }}",
+          "{{ table3_r7_c3 }}",
+          "{{ table3_r7_c4 }}"
+        ],
+        [
+          "{{ table3_r8_c0 }}",
+          "{{ table3_r8_c1 }}",
+          "{{ table3_r8_c2 }}",
+          "{{ table3_r8_c3 }}",
+          "{{ table3_r8_c4 }}"
+        ],
+        [
+          "{{ table3_r9_c0 }}",
+          "{{ table3_r9_c1 }}",
+          "{{ table3_r9_c2 }}",
+          "{{ table3_r9_c3 }}",
+          "{{ table3_r9_c4 }}"
+        ],
+        [
+          "{{ table3_r10_c0 }}",
+          "{{ table3_r10_c1 }}",
+          "{{ table3_r10_c2 }}",
+          "{{ table3_r10_c3 }}",
+          "{{ table3_r10_c4 }}"
+        ]
+      ],
+      "fingerprint": "eb67df0bb0f4118cffef5726f54a37b13b48239a7ea024b3c299229c2751c224"
+    },
+    {
+      "table_id": "table_005",
+      "package_part": "word/document.xml",
+      "body_index": 96,
+      "rows": 6,
+      "columns": 4,
+      "cell_text": [
+        [
+          "Risk",
+          "Likelihood",
+          "Impact",
+          "Mitigation"
+        ],
+        [
+          "{{ table4_r1_c0 }}",
+          "{{ table4_r1_c1 }}",
+          "{{ table4_r1_c2 }}",
+          "{{ table4_r1_c3 }}"
+        ],
+        [
+          "{{ table4_r2_c0 }}",
+          "{{ table4_r2_c1 }}",
+          "{{ table4_r2_c2 }}",
+          "{{ table4_r2_c3 }}"
+        ],
+        [
+          "{{ table4_r3_c0 }}",
+          "{{ table4_r3_c1 }}",
+          "{{ table4_r3_c2 }}",
+          "{{ table4_r3_c3 }}"
+        ],
+        [
+          "{{ table4_r4_c0 }}",
+          "{{ table4_r4_c1 }}",
+          "{{ table4_r4_c2 }}",
+          "{{ table4_r4_c3 }}"
+        ],
+        [
+          "{{ table4_r5_c0 }}",
+          "{{ table4_r5_c1 }}",
+          "{{ table4_r5_c2 }}",
+          "{{ table4_r5_c3 }}"
+        ]
+      ],
+      "fingerprint": "1afaa3c3fdfbc85d741b744a3aa1768c743db9172c91d034fef74f72bc78766d"
+    },
+    {
+      "table_id": "table_006",
+      "package_part": "word/document.xml",
+      "body_index": 106,
+      "rows": 7,
+      "columns": 4,
+      "cell_text": [
+        [
+          "Equipment",
+          "Purpose",
+          "Sourcing Outlook",
+          "Indicative Capex (INR)"
+        ],
+        [
+          "{{ table5_r1_c0 }}",
+          "{{ table5_r1_c1 }}",
+          "{{ table5_r1_c2 }}",
+          "{{ table5_r1_c3 }}"
+        ],
+        [
+          "{{ table5_r2_c0 }}",
+          "{{ table5_r2_c1 }}",
+          "{{ table5_r2_c2 }}",
+          "{{ table5_r2_c3 }}"
+        ],
+        [
+          "{{ table5_r3_c0 }}",
+          "{{ table5_r3_c1 }}",
+          "{{ table5_r3_c2 }}",
+          "{{ table5_r3_c3 }}"
+        ],
+        [
+          "{{ table5_r4_c0 }}",
+          "{{ table5_r4_c1 }}",
+          "{{ table5_r4_c2 }}",
+          "{{ table5_r4_c3 }}"
+        ],
+        [
+          "{{ table5_r5_c0 }}",
+          "{{ table5_r5_c1 }}",
+          "{{ table5_r5_c2 }}",
+          "{{ table5_r5_c3 }}"
+        ],
+        [
+          "{{ table5_r6_c0 }}",
+          "{{ table5_r6_c1 }}",
+          "{{ table5_r6_c2 }}",
+          "{{ table5_r6_c3 }}"
+        ]
+      ],
+      "fingerprint": "6491f5dc2201f4d41a5ef208f0db814378e09a7179a75770bd7163fe74ce8877"
+    },
+    {
+      "table_id": "table_007",
+      "package_part": "word/document.xml",
+      "body_index": 115,
+      "rows": 7,
+      "columns": 3,
+      "cell_text": [
+        [
+          "Role Category",
+          "Indicative Count (peak)",
+          "Sourcing Approach"
+        ],
+        [
+          "{{ table6_r1_c0 }}",
+          "{{ table6_r1_c1 }}",
+          "{{ table6_r1_c2 }}"
+        ],
+        [
+          "{{ table6_r2_c0 }}",
+          "{{ table6_r2_c1 }}",
+          "{{ table6_r2_c2 }}"
+        ],
+        [
+          "{{ table6_r3_c0 }}",
+          "{{ table6_r3_c1 }}",
+          "{{ table6_r3_c2 }}"
+        ],
+        [
+          "{{ table6_r4_c0 }}",
+          "{{ table6_r4_c1 }}",
+          "{{ table6_r4_c2 }}"
+        ],
+        [
+          "{{ table6_r5_c0 }}",
+          "{{ table6_r5_c1 }}",
+          "{{ table6_r5_c2 }}"
+        ],
+        [
+          "{{ table6_r6_c0 }}",
+          "{{ table6_r6_c1 }}",
+          "{{ table6_r6_c2 }}"
+        ]
+      ],
+      "fingerprint": "86ad013425f23f6a0924bf28d0d6613862ce28dc6f556aab2cc4d99920513b65"
+    },
+    {
+      "table_id": "table_008",
+      "package_part": "word/document.xml",
+      "body_index": 120,
+      "rows": 7,
+      "columns": 4,
+      "cell_text": [
+        [
+          "Component",
+          "Domestic Availability Today",
+          "Import Dependency",
+          "Substitution Roadmap"
+        ],
+        [
+          "{{ table7_r1_c0 }}",
+          "{{ table7_r1_c1 }}",
+          "{{ table7_r1_c2 }}",
+          "{{ table7_r1_c3 }}"
+        ],
+        [
+          "{{ table7_r2_c0 }}",
+          "{{ table7_r2_c1 }}",
+          "{{ table7_r2_c2 }}",
+          "{{ table7_r2_c3 }}"
+        ],
+        [
+          "{{ table7_r3_c0 }}",
+          "{{ table7_r3_c1 }}",
+          "{{ table7_r3_c2 }}",
+          "{{ table7_r3_c3 }}"
+        ],
+        [
+          "{{ table7_r4_c0 }}",
+          "{{ table7_r4_c1 }}",
+          "{{ table7_r4_c2 }}",
+          "{{ table7_r4_c3 }}"
+        ],
+        [
+          "{{ table7_r5_c0 }}",
+          "{{ table7_r5_c1 }}",
+          "{{ table7_r5_c2 }}",
+          "{{ table7_r5_c3 }}"
+        ],
+        [
+          "{{ table7_r6_c0 }}",
+          "{{ table7_r6_c1 }}",
+          "{{ table7_r6_c2 }}",
+          "{{ table7_r6_c3 }}"
+        ]
+      ],
+      "fingerprint": "100ab64f2130114dbb880e633a1f4b3e57d0598f83205e2dd46fe14624350fd4"
+    },
+    {
+      "table_id": "table_009",
+      "package_part": "word/document.xml",
+      "body_index": 131,
+      "rows": 9,
+      "columns": 6,
+      "cell_text": [
+        [
+          "Phase",
+          "Duration",
+          "Personnel (₹ crore)",
+          "Capital Equipment (₹ crore)",
+          "Testing/Facility/Travel (₹ crore)",
+          "Phase Total (₹ crore) [ESTIMATE]"
+        ],
+        [
+          "{{ table8_r1_c0 }}",
+          "{{ table8_r1_c1 }}",
+          "{{ table8_r1_c2 }}",
+          "{{ table8_r1_c3 }}",
+          "{{ table8_r1_c4 }}",
+          "{{ table8_r1_c5 }}"
+        ],
+        [
+          "{{ table8_r2_c0 }}",
+          "{{ table8_r2_c1 }}",
+          "{{ table8_r2_c2 }}",
+          "{{ table8_r2_c3 }}",
+          "{{ table8_r2_c4 }}",
+          "{{ table8_r2_c5 }}"
+        ],
+        [
+          "{{ table8_r3_c0 }}",
+          "{{ table8_r3_c1 }}",
+          "{{ table8_r3_c2 }}",
+          "{{ table8_r3_c3 }}",
+          "{{ table8_r3_c4 }}",
+          "{{ table8_r3_c5 }}"
+        ],
+        [
+          "{{ table8_r4_c0 }}",
+          "{{ table8_r4_c1 }}",
+          "{{ table8_r4_c2 }}",
+          "{{ table8_r4_c3 }}",
+          "{{ table8_r4_c4 }}",
+          "{{ table8_r4_c5 }}"
+        ],
+        [
+          "{{ table8_r5_c0 }}",
+          "{{ table8_r5_c1 }}",
+          "{{ table8_r5_c2 }}",
+          "{{ table8_r5_c3 }}",
+          "{{ table8_r5_c4 }}",
+          "{{ table8_r5_c5 }}"
+        ],
+        [
+          "{{ table8_r6_c0 }}",
+          "{{ table8_r6_c1 }}",
+          "{{ table8_r6_c2 }}",
+          "{{ table8_r6_c3 }}",
+          "{{ table8_r6_c4 }}",
+          "{{ table8_r6_c5 }}"
+        ],
+        [
+          "{{ table8_r7_c0 }}",
+          "{{ table8_r7_c1 }}",
+          "{{ table8_r7_c2 }}",
+          "{{ table8_r7_c3 }}",
+          "{{ table8_r7_c4 }}",
+          "{{ table8_r7_c5 }}"
+        ],
+        [
+          "{{ table8_r8_c0 }}",
+          "{{ table8_r8_c1 }}",
+          "{{ table8_r8_c2 }}",
+          "{{ table8_r8_c3 }}",
+          "{{ table8_r8_c4 }}",
+          "{{ table8_r8_c5 }}"
+        ]
+      ],
+      "fingerprint": "721e0fd45d46fa4d666487838f9c72e2eaf3463821c2383353dfeb574e349f7e"
+    },
+    {
+      "table_id": "table_010",
+      "package_part": "word/document.xml",
+      "body_index": 150,
+      "rows": 7,
+      "columns": 3,
+      "cell_text": [
+        [
+          "Required Capability (as reported from the published ADITI 4.0 PS-9 challenge)",
+          "Proposal Section Addressing It",
+          "Compliance Status"
+        ],
+        [
+          "{{ table9_r1_c0 }}",
+          "{{ table9_r1_c1 }}",
+          "{{ table9_r1_c2 }}"
+        ],
+        [
+          "{{ table9_r2_c0 }}",
+          "{{ table9_r2_c1 }}",
+          "{{ table9_r2_c2 }}"
+        ],
+        [
+          "{{ table9_r3_c0 }}",
+          "{{ table9_r3_c1 }}",
+          "{{ table9_r3_c2 }}"
+        ],
+        [
+          "{{ table9_r4_c0 }}",
+          "{{ table9_r4_c1 }}",
+          "{{ table9_r4_c2 }}"
+        ],
+        [
+          "{{ table9_r5_c0 }}",
+          "{{ table9_r5_c1 }}",
+          "{{ table9_r5_c2 }}"
+        ],
+        [
+          "{{ table9_r6_c0 }}",
+          "{{ table9_r6_c1 }}",
+          "{{ table9_r6_c2 }}"
+        ]
+      ],
+      "fingerprint": "68e6b6d9520722b3fe066535de6b846aa229acbb7005d09c0e55f17295c69c85"
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "section_001",
+      "start_body_index": 0,
+      "end_body_index": 183
+    }
+  ],
+  "headers_footers": [
+    {
+      "package_part": "word/header1.xml",
+      "kind": "header",
+      "text": "{{ project_title }} — Technical Proposal",
+      "fingerprint": "7fd965bcce7a510091ca58b3167b95657ab812faf6592c3193e422fd6941f6ac"
+    },
+    {
+      "package_part": "word/footer1.xml",
+      "kind": "footer",
+      "text": "Page  of    |   [COMPANY_NAME] — Company Confidential (Draft)",
+      "fingerprint": "3910288fcc9a6dea6b7fff31596a6bf943b096b05080eb0c94058ad70f60c792"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{# LEGACY_PROMPT_POLICY — not in DEFAULT_POLICIES. Production narrative uses narrative_v3.j2. #}
+SECTION:
+{{ section_display_name }}
+
+PURPOSE:
+{{ semantic_purpose }}
+
+REQUIRED COVERAGE:
+{% for item in required_coverage -%}
+- {{ item }}
+{% endfor %}
+
+VERIFIED PROJECT FACTS:
+{% for fact in verified_facts -%}
+- {{ fact.label }}: {{ fact.value }}
+{% else -%}
+- None supplied
+{% endfor %}
+
+OUTPUT REQUIREMENTS:
+- {{ output_preamble }}
+- Write {{ minimum_paragraphs }} to {{ maximum_paragraphs }} paragraphs (prefer {{ preferred_paragraphs }}).
+- Use {{ minimum_words }} to {{ maximum_words }} words (target approximately {{ preferred_words }}).
+{% for requirement in output_style_requirements -%}
+- {{ requirement }}
+{% endfor %}

@@ -1,0 +1,16 @@
+{
+  "destinations": 77,
+  "before_calls": 77,
+  "after_calls": 17,
+  "maximum_calls_with_repairs": 94,
+  "package_unchanged": true,
+  "bindings": 641,
+  "certified_residuals": 0,
+  "xml_valid": true,
+  "input_tokens": 2091,
+  "output_tokens": 765,
+  "thinking_tokens": 102,
+  "cached_tokens": 119,
+  "usage_source": "synthetic offline counters, not cost estimates",
+  "execution_chunking": true
+}

@@ -1,0 +1,7 @@
+{
+  "job_id": "cbd176f698b64ea78d380db70a3a4699",
+  "actual_qa_meta_production_review_blocked": true,
+  "error": "DOCUMENT_APPROVAL_BLOCKED: Certification artifacts cannot enter production review or release.",
+  "released_status_cannot_unlock_download": true,
+  "qa_is_outside_production_job_storage": true
+}

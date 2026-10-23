@@ -1,0 +1,3085 @@
+{
+  "status": "STAGED_DRAFT_NOT_REGISTERED_IN_ACTIVE_REGISTRY",
+  "template_id": "shipping_policy_central",
+  "version": "2.0.3",
+  "package_hash": "3e1041b783695efe76c79b06689b555d6b31853d90dd01b14ab972062f412ec2",
+  "human_certification": "PENDING",
+  "activation": false,
+  "report": {
+    "template_id": "shipping_policy_central",
+    "version": "2.0.3",
+    "template_hash": "13adc230575eab941aeecab04c1fbc1916d9ee2ad9fd8c612cf08187dc5dbb6f",
+    "detected_headings": [
+      "Executive Summary",
+      "About BDIL",
+      "Legacy and Transformation",
+      "An Integrated Defence & Maritime Ecosystem",
+      "Past Projects",
+      "Strategic Rationale & Alignment",
+      "Maritime Amrit Kaal Vision 2047",
+      "Preferred Locations",
+      "Project Vision",
+      "Strategic Objectives",
+      "Aligning with the Hon'ble Defence Minister's Vision",
+      "The Project \u2014 {{ project_name }}",
+      "Shipyard Facilities & Equipment",
+      "Ancillary & Ecosystem Units (100 Acres)",
+      "Phase I",
+      "a) Scope",
+      "b) Funding Plan",
+      "Execution Team & Leadership",
+      "Site, Infrastructure & Partnership Ask",
+      "Partnership Sought from the Government of India",
+      "Expected Economic & Strategic Impact",
+      "Conclusion"
+    ],
+    "detected_tables": 6,
+    "detected_writable_regions": 0,
+    "compiled_slots": [
+      {
+        "slot_id": "comparison_r0_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.0.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_023"
+      },
+      {
+        "slot_id": "comparison_r0_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.0.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_024"
+      },
+      {
+        "slot_id": "comparison_r10_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.10.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_025"
+      },
+      {
+        "slot_id": "comparison_r10_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.10.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_026"
+      },
+      {
+        "slot_id": "comparison_r11_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.11.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_027"
+      },
+      {
+        "slot_id": "comparison_r11_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.11.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_028"
+      },
+      {
+        "slot_id": "comparison_r1_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.1.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_029"
+      },
+      {
+        "slot_id": "comparison_r1_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.1.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_030"
+      },
+      {
+        "slot_id": "comparison_r2_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.2.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_031"
+      },
+      {
+        "slot_id": "comparison_r2_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.2.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_032"
+      },
+      {
+        "slot_id": "comparison_r3_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.3.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_033"
+      },
+      {
+        "slot_id": "comparison_r3_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.3.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_034"
+      },
+      {
+        "slot_id": "comparison_r4_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.4.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_035"
+      },
+      {
+        "slot_id": "comparison_r4_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.4.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_036"
+      },
+      {
+        "slot_id": "comparison_r5_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.5.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_037"
+      },
+      {
+        "slot_id": "comparison_r5_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.5.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_038"
+      },
+      {
+        "slot_id": "comparison_r6_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.6.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_039"
+      },
+      {
+        "slot_id": "comparison_r6_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.6.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_040"
+      },
+      {
+        "slot_id": "comparison_r7_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.7.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_041"
+      },
+      {
+        "slot_id": "comparison_r7_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.7.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_042"
+      },
+      {
+        "slot_id": "comparison_r8_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.8.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_043"
+      },
+      {
+        "slot_id": "comparison_r8_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.8.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_044"
+      },
+      {
+        "slot_id": "comparison_r9_c0",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.9.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_045"
+      },
+      {
+        "slot_id": "comparison_r9_c1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.comparison_matrix.9.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_046"
+      },
+      {
+        "slot_id": "project_name",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "project_name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_001"
+      },
+      {
+        "slot_id": "project_name_short_header",
+        "semantic_role": "document_identity",
+        "required_facts": [
+          "project_name_short"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_169"
+      },
+      {
+        "slot_id": "phase1_duration",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.0.duration"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_082"
+      },
+      {
+        "slot_id": "phase1_investment",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.0.investment"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_083"
+      },
+      {
+        "slot_id": "phase2_duration",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.1.duration"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_084"
+      },
+      {
+        "slot_id": "phase2_investment",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.1.investment"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_085"
+      },
+      {
+        "slot_id": "phase3_duration",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.2.duration"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_086"
+      },
+      {
+        "slot_id": "phase3_investment",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.2.investment"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_087"
+      },
+      {
+        "slot_id": "phase4_duration",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.3.duration"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_088"
+      },
+      {
+        "slot_id": "phase4_investment",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.investment_phases.3.investment"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_089"
+      },
+      {
+        "slot_id": "phase5_duration",
+        "semantic_role": "milestones",
+        "required_facts": [
+          "shipping_facts.total_elapsed_duration"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_090"
+      },
+      {
+        "slot_id": "investment_total",
+        "semantic_role": "milestones",
+        "required_facts": [],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_091"
+      },
+      {
+        "slot_id": "a_scope_1",
+        "semantic_role": "scope_body",
+        "required_facts": [
+          "scope"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_002"
+      },
+      {
+        "slot_id": "a_scope_2",
+        "semantic_role": "scope_body",
+        "required_facts": [
+          "scope"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_003"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_004"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_005"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_006"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_007"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_008"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_009"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_010"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_8",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_011"
+      },
+      {
+        "slot_id": "aligning_with_the_hon_ble_defence_minist_9",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "defence_application_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_012"
+      },
+      {
+        "slot_id": "ancillary_ecosystem_units_100_acres_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.ancillary"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_013"
+      },
+      {
+        "slot_id": "ancillary_ecosystem_units_100_acres_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.ancillary"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_014"
+      },
+      {
+        "slot_id": "b_funding_plan_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_015"
+      },
+      {
+        "slot_id": "b_funding_plan_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_016"
+      },
+      {
+        "slot_id": "b_funding_plan_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_017"
+      },
+      {
+        "slot_id": "b_funding_plan_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_018"
+      },
+      {
+        "slot_id": "b_funding_plan_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_019"
+      },
+      {
+        "slot_id": "b_funding_plan_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_020"
+      },
+      {
+        "slot_id": "b_funding_plan_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_021"
+      },
+      {
+        "slot_id": "b_funding_plan_8",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.funding_plan"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_022"
+      },
+      {
+        "slot_id": "conclusion_1",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "conclusion_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_047"
+      },
+      {
+        "slot_id": "conclusion_2",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "conclusion_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_048"
+      },
+      {
+        "slot_id": "execution_team_leadership_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_049"
+      },
+      {
+        "slot_id": "execution_team_leadership_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_050"
+      },
+      {
+        "slot_id": "executive_summary_1",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "proposal_title"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_051"
+      },
+      {
+        "slot_id": "executive_summary_2",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "proposal_title"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_052"
+      },
+      {
+        "slot_id": "executive_summary_3",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "proposal_title"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_053"
+      },
+      {
+        "slot_id": "executive_summary_4",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "proposal_title"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_054"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_055"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_056"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_057"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_058"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_059"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_060"
+      },
+      {
+        "slot_id": "expected_economic_strategic_impact_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_061"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_062"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_063"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_064"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_065"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_066"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_067"
+      },
+      {
+        "slot_id": "maritime_amrit_kaal_vision_2047_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "strategic_value_facts"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_068"
+      },
+      {
+        "slot_id": "metric_value_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_069"
+      },
+      {
+        "slot_id": "metric_value_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.2"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_070"
+      },
+      {
+        "slot_id": "metric_value_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.3"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_071"
+      },
+      {
+        "slot_id": "metric_value_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.4"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_072"
+      },
+      {
+        "slot_id": "metric_value_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.5"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_073"
+      },
+      {
+        "slot_id": "metric_value_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.6"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_074"
+      },
+      {
+        "slot_id": "metric_value_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.7"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_075"
+      },
+      {
+        "slot_id": "partnership_sought_from_the_government_o_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "collaboration_objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_076"
+      },
+      {
+        "slot_id": "partnership_sought_from_the_government_o_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "collaboration_objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_077"
+      },
+      {
+        "slot_id": "partnership_sought_from_the_government_o_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "collaboration_objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_078"
+      },
+      {
+        "slot_id": "partnership_sought_from_the_government_o_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "collaboration_objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_079"
+      },
+      {
+        "slot_id": "partnership_sought_from_the_government_o_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "collaboration_objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_080"
+      },
+      {
+        "slot_id": "partnership_sought_from_the_government_o_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "collaboration_objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_081"
+      },
+      {
+        "slot_id": "preferred_locations_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.proposed_locations.0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_092"
+      },
+      {
+        "slot_id": "project_vision_1",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "purpose"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_093"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_0"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_097"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_10",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_9"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_098"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_099"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_2"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_100"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_3"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_101"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_4"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_102"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_5"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_103"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_6"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_104"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_8",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_7"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_105"
+      },
+      {
+        "slot_id": "shipyard_facilities_equipment_9",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.facilities.proposed_8"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_106"
+      },
+      {
+        "slot_id": "site_infrastructure_partnership_ask_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.partnership"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_107"
+      },
+      {
+        "slot_id": "site_requirement_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_108"
+      },
+      {
+        "slot_id": "site_requirement_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.2"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_109"
+      },
+      {
+        "slot_id": "site_requirement_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.3"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_110"
+      },
+      {
+        "slot_id": "site_requirement_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.4"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_111"
+      },
+      {
+        "slot_id": "site_requirement_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.5"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_112"
+      },
+      {
+        "slot_id": "site_requirement_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.6"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_113"
+      },
+      {
+        "slot_id": "site_requirement_7",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.site_requirement_values.7"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_114"
+      },
+      {
+        "slot_id": "stat_value_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.1"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_115"
+      },
+      {
+        "slot_id": "stat_value_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.2"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_116"
+      },
+      {
+        "slot_id": "stat_value_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "shipping_facts.metrics.3"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_117"
+      },
+      {
+        "slot_id": "strategic_objectives_1",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_118"
+      },
+      {
+        "slot_id": "strategic_objectives_2",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_119"
+      },
+      {
+        "slot_id": "strategic_objectives_3",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_120"
+      },
+      {
+        "slot_id": "strategic_objectives_4",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_121"
+      },
+      {
+        "slot_id": "strategic_objectives_5",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_122"
+      },
+      {
+        "slot_id": "strategic_objectives_6",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "objective"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_123"
+      },
+      {
+        "slot_id": "the_project_a_greenfield_smart_anchor_sh_1",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "scope"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_166"
+      },
+      {
+        "slot_id": "the_project_a_greenfield_smart_anchor_sh_2",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "scope"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_167"
+      },
+      {
+        "slot_id": "the_project_a_greenfield_smart_anchor_sh_3",
+        "semantic_role": "executive_summary",
+        "required_facts": [
+          "scope"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 80,
+          "max_words": 250
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 2,
+          "max": 4
+        },
+        "binding": "binding_168"
+      },
+      {
+        "slot_id": "recipient_channel",
+        "semantic_role": "document_identity",
+        "required_facts": [
+          "recipient_channel"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_094"
+      },
+      {
+        "slot_id": "recipient_jurisdiction",
+        "semantic_role": "document_identity",
+        "required_facts": [
+          "recipient_jurisdiction"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_095"
+      },
+      {
+        "slot_id": "recipient_name_title",
+        "semantic_role": "document_identity",
+        "required_facts": [
+          "recipient_name_title"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_096"
+      },
+      {
+        "slot_id": "team_member_10_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.9.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_124"
+      },
+      {
+        "slot_id": "team_member_10_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.9.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_125"
+      },
+      {
+        "slot_id": "team_member_10_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.9.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_126"
+      },
+      {
+        "slot_id": "team_member_11_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.10.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_127"
+      },
+      {
+        "slot_id": "team_member_11_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.10.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_128"
+      },
+      {
+        "slot_id": "team_member_11_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.10.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_129"
+      },
+      {
+        "slot_id": "team_member_12_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.11.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_130"
+      },
+      {
+        "slot_id": "team_member_12_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.11.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_131"
+      },
+      {
+        "slot_id": "team_member_12_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.11.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_132"
+      },
+      {
+        "slot_id": "team_member_13_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.12.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_133"
+      },
+      {
+        "slot_id": "team_member_13_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.12.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_134"
+      },
+      {
+        "slot_id": "team_member_13_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.12.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_135"
+      },
+      {
+        "slot_id": "team_member_14_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.13.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_136"
+      },
+      {
+        "slot_id": "team_member_14_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.13.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_137"
+      },
+      {
+        "slot_id": "team_member_14_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.13.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_138"
+      },
+      {
+        "slot_id": "team_member_1_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.0.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_139"
+      },
+      {
+        "slot_id": "team_member_1_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.0.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_140"
+      },
+      {
+        "slot_id": "team_member_1_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.0.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_141"
+      },
+      {
+        "slot_id": "team_member_2_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.1.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_142"
+      },
+      {
+        "slot_id": "team_member_2_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.1.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_143"
+      },
+      {
+        "slot_id": "team_member_2_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.1.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_144"
+      },
+      {
+        "slot_id": "team_member_3_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.2.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_145"
+      },
+      {
+        "slot_id": "team_member_3_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.2.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_146"
+      },
+      {
+        "slot_id": "team_member_3_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.2.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_147"
+      },
+      {
+        "slot_id": "team_member_4_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.3.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_148"
+      },
+      {
+        "slot_id": "team_member_4_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.3.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_149"
+      },
+      {
+        "slot_id": "team_member_4_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.3.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_150"
+      },
+      {
+        "slot_id": "team_member_5_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.4.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_151"
+      },
+      {
+        "slot_id": "team_member_5_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.4.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_152"
+      },
+      {
+        "slot_id": "team_member_5_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.4.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_153"
+      },
+      {
+        "slot_id": "team_member_6_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.5.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_154"
+      },
+      {
+        "slot_id": "team_member_6_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.5.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_155"
+      },
+      {
+        "slot_id": "team_member_6_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.5.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_156"
+      },
+      {
+        "slot_id": "team_member_7_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.6.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_157"
+      },
+      {
+        "slot_id": "team_member_7_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.6.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_158"
+      },
+      {
+        "slot_id": "team_member_7_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.6.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_159"
+      },
+      {
+        "slot_id": "team_member_8_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.7.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_160"
+      },
+      {
+        "slot_id": "team_member_8_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.7.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_161"
+      },
+      {
+        "slot_id": "team_member_8_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.7.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_162"
+      },
+      {
+        "slot_id": "team_member_9_designation",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.8.designation"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_163"
+      },
+      {
+        "slot_id": "team_member_9_experience_years",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.8.experience"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_164"
+      },
+      {
+        "slot_id": "team_member_9_name",
+        "semantic_role": "strategic_alignment",
+        "required_facts": [
+          "team_members.8.name"
+        ],
+        "word_targets": {
+          "min_words": 0,
+          "preferred_words": 8,
+          "max_words": 40
+        },
+        "paragraph_targets": {
+          "min": 1,
+          "preferred": 1,
+          "max": 1
+        },
+        "binding": "binding_165"
+      }
+    ],
+    "registration_status": "DRAFT",
+    "candidate_block_plan_hash": "8151c982f03fcb60741c59de85b5eb726dbbe39886582942f280135479c74b25",
+    "candidate_block_plan_status": "CANDIDATE",
+    "candidate_generation_blocks": 14
+  }
+}

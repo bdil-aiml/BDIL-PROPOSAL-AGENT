@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "source_template_filename": "template.docx",
+    "registration_status": "DRAFT",
+    "template_version": "2.0.2",
+    "template_id": "shipping_policy_central",
+    "template_hash": "884549c09931a03b36da6a2d9e16ed1eb809f7f0bbb5a9c0c4e363f7415c87bd",
+    "review_version": "coverage_provenance_correction_v2",
+    "created_at": "2026-08-27T12:57:00Z"
+  },
+  "artifact_hashes": {
+    "template.docx": "884549c09931a03b36da6a2d9e16ed1eb809f7f0bbb5a9c0c4e363f7415c87bd",
+    "structural_ir.json": "a63ee6eb08164a5fc41f4aa78127e0bfe08976b0e0f98b7792121b3fd77d8530",
+    "semantic_ir.json": "c9fbf0747142249ec7112b50c8b8621ae131b5a8df5123aed79bd0281717f2c4",
+    "slots.json": "ca82f1ff4bbf3726d453ba0f77a3cebc198f40143f49121dce7339a8655a8911",
+    "bindings.json": "90e16c5bb5c3c9a351bb7b6d3f78b7b20891d91223d2620ad05cbae27dd3fd91",
+    "requirements.json": "39dc9eae870e14f3e889ee308daa44e78d3686ad73e90db81192faeb5659d0f6"
+  },
+  "package_hash_version": "2",
+  "prompt_contract_version": "1",
+  "coverage_resolution": {
+    "decision_hash": "3f626ecabb987485ef2cbcda7d73e74be94e8fc4582606d4029221a0010a113f",
+    "decision_path": "artifacts/certification/current_templates_coverage_resolution.json",
+    "replaces_version": "2.0.0"
+  },
+  "package_hash": "74205a62c6b91a5dbe7ec949462422d86f36b7b06dba6a16185b45045ff4ee37"
+}

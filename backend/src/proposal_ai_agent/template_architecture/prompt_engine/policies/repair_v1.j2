@@ -1,0 +1,45 @@
+SECTION:
+{{ section_display_name }}
+
+PURPOSE:
+{{ semantic_purpose }}
+
+REQUIRED COVERAGE:
+{% for item in required_coverage -%}
+- {{ item }}
+{% endfor %}
+
+VERIFIED RELEVANT FACTS:
+{% for fact in verified_facts -%}
+- {{ fact.label }}: {{ fact.value }}
+{% else -%}
+- None supplied
+{% endfor %}
+
+EXISTING FULL NARRATIVE:
+{{ existing_narrative }}
+
+EXACT VALIDATION FAILURES TO REPAIR:
+{% for failure in validation_failures -%}
+- {{ failure }}
+{% endfor %}
+
+WORD CONTRACT:
+- Minimum: {{ minimum_words }}
+- Preferred: {{ preferred_words }}
+- Maximum: {{ maximum_words }}
+
+PARAGRAPH CONTRACT:
+- Minimum: {{ minimum_paragraphs }}
+- Preferred: {{ preferred_paragraphs }}
+- Maximum: {{ maximum_paragraphs }}
+
+TARGETED REPAIR INSTRUCTIONS:
+- Preserve every supported fact, useful correct passage, professional wording, and coverage already achieved.
+- Change only what is required by the listed validation failures.
+- For WORD_COUNT_BELOW_MINIMUM, expand toward the preferred word count using verified facts, required coverage, and deeper explanation of supported facts.
+- For WORD_COUNT_ABOVE_MAXIMUM, remove repetition, redundant phrasing, and filler while preserving verified facts and required coverage.
+- For PARAGRAPH_COUNT_MISMATCH, reorganize existing supported content to meet the paragraph contract.
+- For MISSING_REQUIRED_COVERAGE, add the missing discussion only when it can be supported by the verified facts; otherwise do not fabricate it.
+- Never invent facts, numbers, dates, specifications, standards, commitments, capabilities, guarantees, or assurance language.
+- Return the full corrected narrative as plain text only. Do not return a patch, heading, Markdown, JSON, metadata, or reasoning.

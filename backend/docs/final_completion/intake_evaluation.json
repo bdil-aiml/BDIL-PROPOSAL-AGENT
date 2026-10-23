@@ -1,0 +1,291 @@
+{
+  "extractor_sha256": "9713a6f831317d17cc69db861a66e2f6ea5fe82b1b6949ea02bdb01e94564eb4",
+  "all_human_reviews": "PENDING_HUMAN_REVIEW",
+  "semantic_accuracy_certified": false,
+  "cases": [
+    {
+      "id": "DRAFT-NL-01",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "project_name": "Cedar Workshop",
+        "purpose": "technician training",
+        "provenance": {
+          "project_name": "{\"authority\": \"USER_SUPPLIED\", \"start\": 25, \"end\": 39, \"source_text\": \"Cedar Workshop\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "purpose": "{\"authority\": \"USER_SUPPLIED\", \"start\": 56, \"end\": 75, \"source_text\": \"technician training\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-02",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "project_name": "Maple Trainer",
+        "objective": "to record workshop temperatures",
+        "scope": "indoor bench trials",
+        "provenance": {
+          "objective": "{\"authority\": \"USER_SUPPLIED\", \"start\": 46, \"end\": 77, \"source_text\": \"to record workshop temperatures\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "scope": "{\"authority\": \"USER_SUPPLIED\", \"start\": 88, \"end\": 107, \"source_text\": \"indoor bench trials\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "project_name": "{\"authority\": \"USER_SUPPLIED\", \"start\": 14, \"end\": 27, \"source_text\": \"Maple Trainer\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-03",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "module_facts": {
+          "module_1": {
+            "name": "Bench Instrumentation",
+            "introduction": [
+              "supervised training only"
+            ]
+          }
+        },
+        "provenance": {
+          "module_facts.module_1.name": "{\"authority\": \"USER_SUPPLIED\", \"start\": 45, \"end\": 66, \"source_text\": \"Bench Instrumentation\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "module_facts.module_1.introduction": "{\"authority\": \"USER_SUPPLIED\", \"start\": 88, \"end\": 112, \"source_text\": \"supervised training only\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-04",
+      "split": "HELD_OUT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "endurance": "endurance target of 45 min",
+        "range_los": "line-of-sight range target of 2 km",
+        "provenance": {
+          "endurance": "{\"authority\": \"USER_SUPPLIED\", \"start\": 42, \"end\": 68, \"source_text\": \"endurance target of 45 min\", \"modality\": \"REQUESTED_TARGET\"}",
+          "range_los": "{\"authority\": \"USER_SUPPLIED\", \"start\": 75, \"end\": 109, \"source_text\": \"line-of-sight range target of 2 km\", \"modality\": \"REQUESTED_TARGET\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-05",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "mtow": "maximum takeoff weight target of 4 kg",
+        "provenance": {
+          "mtow": "{\"authority\": \"USER_SUPPLIED\", \"start\": 30, \"end\": 67, \"source_text\": \"maximum takeoff weight target of 4 kg\", \"modality\": \"REQUESTED_TARGET\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-06",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "module_facts": {
+          "module_1": {
+            "name": "Power Trainer",
+            "platform_specifications": {
+              "voltage": "12 V"
+            }
+          }
+        },
+        "provenance": {
+          "module_facts.module_1.name": "{\"authority\": \"USER_SUPPLIED\", \"start\": 12, \"end\": 25, \"source_text\": \"Power Trainer\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "module_facts.module_1.platform_specifications.voltage": "{\"authority\": \"USER_SUPPLIED\", \"start\": 65, \"end\": 69, \"source_text\": \"12 V\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-07",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "project_name": "Cedar",
+        "purpose": "training",
+        "provenance": {
+          "purpose": "{\"authority\": \"USER_SUPPLIED\", \"start\": 114, \"end\": 122, \"source_text\": \"training\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "project_name": "{\"authority\": \"USER_SUPPLIED\", \"start\": 14, \"end\": 19, \"source_text\": \"Cedar\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-08",
+      "split": "HELD_OUT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-09",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "technical_submission": {
+          "challenge": "reducing manual log entry",
+          "submission_constraint": "a laboratory demonstration only"
+        },
+        "provenance": {
+          "technical_submission.challenge": "{\"authority\": \"USER_SUPPLIED\", \"start\": 41, \"end\": 66, \"source_text\": \"reducing manual log entry\", \"modality\": \"EXPLICIT_STATEMENT\"}",
+          "technical_submission.submission_constraint": "{\"authority\": \"USER_SUPPLIED\", \"start\": 97, \"end\": 128, \"source_text\": \"a laboratory demonstration only\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-10",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "technical_submission": {
+          "ip_clause": "ownership subject to a separate agreement"
+        },
+        "provenance": {
+          "technical_submission.ip_clause": "{\"authority\": \"USER_SUPPLIED\", \"start\": 48, \"end\": 89, \"source_text\": \"ownership subject to a separate agreement\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-11",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "scope": "indoor trials",
+        "provenance": {
+          "scope": "{\"authority\": \"USER_SUPPLIED\", \"start\": 46, \"end\": 59, \"source_text\": \"indoor trials\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-12",
+      "split": "HELD_OUT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-13",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "objective": "to compare user-supplied inspection logs",
+        "provenance": {
+          "objective": "{\"authority\": \"USER_SUPPLIED\", \"start\": 81, \"end\": 121, \"source_text\": \"to compare user-supplied inspection logs\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-14",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-15",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-16",
+      "split": "HELD_OUT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-17",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-18",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-19",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-20",
+      "split": "HELD_OUT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-21",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-22",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    },
+    {
+      "id": "DRAFT-NL-23",
+      "split": "DEVELOPMENT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {
+        "objective": "supervised familiarisation",
+        "provenance": {
+          "objective": "{\"authority\": \"USER_SUPPLIED\", \"start\": 118, \"end\": 144, \"source_text\": \"supervised familiarisation\", \"modality\": \"EXPLICIT_STATEMENT\"}"
+        }
+      },
+      "mode": "FREEFORM_EXTRACTED",
+      "note": "Only explicit prose relations were extracted with source spans; all other details remain unresolved."
+    },
+    {
+      "id": "DRAFT-NL-24",
+      "split": "HELD_OUT",
+      "status": "PENDING_HUMAN_REVIEW",
+      "facts": {},
+      "mode": "FREEFORM_BRIEF_ONLY",
+      "note": "Free-form project brief stored as context only. Required structured information is still missing and is listed in preflight. The application will not invent it."
+    }
+  ]
+}
